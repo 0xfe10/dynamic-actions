@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e701c02d80b4d9537ec4ecb90a9b119e7af899c1"
+  sha: "1c948c6ce3ed51a012df3c0f9a41677137e1f803"
   ref_type: "branch"
-  ref_name: "feat/cosmos-ai-attachments"
-  run_id: 46199490453
+  ref_name: "fix/cosmos-740-assetlink"
+  run_id: 46201160917
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): remove unused attachment import"
+  message: "chore(orion): pin canonical creative asset client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T23:01:17Z"
+  created_at: "2026-11-28T23:21:11Z"
