@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "adc1f6a028b450afd567d790e43ada231e7233c0"
+  sha: "a01c733af523dc4aba492da5af0dc656b9d754c9"
   ref_type: "branch"
-  ref_name: "fix/cosmos-740-creative-links"
-  run_id: 46196085873
+  ref_name: "ao/orion-widgets-theme-audit/fix/shell-theme"
+  run_id: 46196537162
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): match creative asset links to Mercury contract"
+  message: "fix(shell): preserve action contrast and navigation palette"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T22:19:57Z"
+  created_at: "2026-11-28T22:25:16Z"
