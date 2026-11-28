@@ -73,12 +73,22 @@ jobs:
         run: |
           (cd build/web/assets/packages/rasto_image/assets/wasm && sha256sum --check SHA256SUMS)
           ln -s ../build/web/assets test/assets
-          trap 'unlink test/assets' EXIT
+          media_fixture_dir=$(mktemp -d)
+          dart run test/support/remote_media_redirect_server.dart "$media_fixture_dir/port" &
+          media_fixture_pid=$!
+          trap 'kill "$media_fixture_pid" 2>/dev/null || true; unlink test/assets; rm -r "$media_fixture_dir"' EXIT
+          for attempt in {1..50}; do
+            test -s "$media_fixture_dir/port" && break
+            sleep 0.2
+          done
+          media_fixture_port=$(cat "$media_fixture_dir/port")
           for suite in browser_contract_test browser_host_test; do
             flutter test --no-pub --platform chrome \
+              --dart-define="ORION_MEDIA_REDIRECT_PORT=$media_fixture_port" \
               --dart-define="ORION_BROWSER_RUN=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$suite" "test/$suite.dart"
           done
           flutter test --no-pub --platform chrome --wasm \
+            --dart-define="ORION_MEDIA_REDIRECT_PORT=$media_fixture_port" \
             test/browser_contract_test.dart test/browser_host_test.dart
 
   windows-just:
