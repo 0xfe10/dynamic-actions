@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dcc26fc4456f3ecd93abf5f7c09efcdeb91a9799"
+  sha: "20d230b1688239cf3163c37035b9869690554944"
   ref_type: "branch"
-  ref_name: "fix/mercury-740-generated-runtime"
-  run_id: 46172860876
+  ref_name: "main"
+  run_id: 46173090327
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): accept case-insensitive legacy asset hosts"
+  message: "refactor(utils): share playback and date formatting (#583)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:53:28Z"
+  created_at: "2026-11-28T17:56:09Z"
