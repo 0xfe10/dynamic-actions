@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "e604de83e72c8659372bf20fc416d98308c9f273"
+  sha: "640b5780943edda3543feae51e3e044c6d111111"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46166971216
+  ref_name: "feat/baseline-ci-fix"
+  run_id: 46167614278
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(bluetooth_ble): add Android GATT support with bluetooth_low_energy (#82)\n\n* feat(bluetooth_ble): support Android GATT through bluetooth_low_energy\n\n* test(bluetooth_ble): run Flutter adapter contracts in Dart CI\n\n* fix(bluetooth_ble): serialize native GATT operations during polling"
+  message: "fix(ci): clear baseline Dart analyze and Rust clippy failures\n\n- Switch hazardous_waste and psdk_fruit_cpcl off deprecated flutter/material imports via material_ui.\\n- Fix bluetooth_windows test Peripheral fakes and curly-brace lints.\\n- Harden BLE stopScan cleanup and normalize GATT UUID comparisons.\\n- Refactor cpcl CInverse rotation match for clippy needless_late_init."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:47:03Z"
+  created_at: "2026-11-28T16:54:26Z"
