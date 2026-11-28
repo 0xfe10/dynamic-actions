@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "276cb19f7d1b332fa149dffefb3d2b4ffb55e42a"
+  sha: "bf8db8d89d65b8e56f6dfd9ec2eb1579dd6bdf42"
   ref_type: "branch"
-  ref_name: "ao/orion-web-editor-fix/embedded-controls"
-  run_id: 46170401529
+  ref_name: "ao/orion-widgets-theme-audit/refactor/native-theme-primitives"
+  run_id: 46170625666
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web-editor): preserve compact previews and sharpen photo edges"
+  message: "fix(mellow): preserve the settings card inset"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:25:40Z"
+  created_at: "2026-11-28T17:28:17Z"
