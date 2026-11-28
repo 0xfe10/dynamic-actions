@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "df639c65c470184e8e359a49de1dace7b0ca31eb"
+  sha: "e69a7a903e05f9b822b054984f2cd89bcfe1cc2a"
   ref_type: "branch"
-  ref_name: "fix/cosmos-740-creative-links"
-  run_id: 46193790238
+  ref_name: "main"
+  run_id: 46194543631
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(runtime): reconcile asset link tests with main"
+  message: "fix(web-editor): restore embedded template editing (#573)\n\n* fix(web-editor): restore cutout and tool actions\n\n* test(web-editor): remove redundant null assertion\n\n* test(localization): cover offline editor title fallback\n\n* fix(web-editor): preserve compact previews and sharpen photo edges\n\n* fix(web-editor): fit rotation controls above the compact footer\n\n* test(web-editor): report compact interaction failures at the source\n\n* fix(web-editor): fit adjustment labels in short toolbars\n\n* fix(web-editor): constrain labels in compact rotation controls\n\n* fix(web-editor): match photo preview and export effects\n\n* test(web-editor): bound browser export parity checks\n\n* test(web-editor): load parity shaders outside widget time\n\n* test(web-editor): support void render steps in the parity test\n\n* fix(image-shaders): preserve cutout alpha through vignette"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T21:52:41Z"
+  created_at: "2026-11-28T22:01:56Z"
