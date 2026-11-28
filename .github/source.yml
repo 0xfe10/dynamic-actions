@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b309dc70742ff6657c17fd4d12e0abf0dc36975a"
+  sha: "5485a30d23badbfb58636882ae36a980d6dd1310"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/jigsaw-theme"
-  run_id: 46173176421
+  ref_name: "main"
+  run_id: 46174014494
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): restore contrast in light and dark editor hosts"
+  message: "feat(rigel): add unified Talker diagnostics (#570)\n\n* feat(rigel): add unified Talker diagnostics\n\n* fix(logging): satisfy Foundation lint checks\n\n* fix(developer): keep runtime controls visible\n\n* fix(logging): close redaction and startup review gaps\n\n* test(runtime-api): make photo ID redaction assertions deterministic"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:57:08Z"
+  created_at: "2026-11-28T18:06:30Z"
