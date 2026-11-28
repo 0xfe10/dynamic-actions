@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d1d6e016f7c349f59d1125479d3b6fcd1f8d47e9"
+  sha: "fb06ab4556f3dc8cb571ea4212e0b4ea70f3bdc4"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/shell-theme"
-  run_id: 46201757515
+  ref_name: "ao/orion-widgets-theme-audit/fix/photo-tool-theme"
+  run_id: 46203816468
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(shell): maximize status bar icon contrast"
+  message: "fix(crop): preserve caller-provided action icons"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T23:28:33Z"
+  created_at: "2026-11-28T23:54:35Z"
