@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a6335bc781daf7ecef70a8429a5d868e53bdf893"
+  sha: "db46e67914f5426d3f34cf7b2279362619214418"
   ref_type: "branch"
   ref_name: "ao/orion-web-editor-fix/embedded-controls"
-  run_id: 46187512739
+  run_id: 46187597400
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(web-editor): load parity shaders outside widget time"
+  message: "test(web-editor): support void render steps in the parity test"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T20:39:19Z"
+  created_at: "2026-11-28T20:40:20Z"
