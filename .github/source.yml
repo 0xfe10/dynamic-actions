@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "94db6ba6730a0b189f4de453a77b6a586861b816"
+  sha: "6966c179a0b7b10dad0e83e1e852cee019a0f758"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/native-theme-primitives"
-  run_id: 46176238255
+  ref_name: "ao/orion-widgets-theme-audit/refactor/jigsaw-theme"
+  run_id: 46176760242
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(theme): calculate contrast from composited colors"
+  message: "fix(jigsaw): improve dock icon and text action contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T18:30:49Z"
+  created_at: "2026-11-28T18:36:29Z"
