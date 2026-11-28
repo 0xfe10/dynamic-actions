@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "945460732270e58f6e99d9547a8c27b0e19713b8"
+  sha: "d7ec795835f6a7b9f53259742175282bd420cf6c"
   ref_type: "branch"
-  ref_name: "fix/cosmos-740-creative-links"
-  run_id: 46188188712
+  ref_name: "ao/orion-widgets-theme-audit/fix/canvas-editor-theme"
+  run_id: 46188794290
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(runtime-api): assert canonical creative grant string"
+  message: "fix(canvas): preserve handle contrast and drag capture fidelity"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T20:47:13Z"
+  created_at: "2026-11-28T20:54:22Z"
