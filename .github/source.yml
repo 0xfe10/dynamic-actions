@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "66e8c36fb693c08b7f76c62959d34853ac5adbeb"
+  sha: "87f379f848c92e78ee39308ad14e282b16911e35"
   ref_type: "branch"
-  ref_name: "ao/capabilities-catalog/refactor/orion-retire-runtime-registration"
-  run_id: 46167559576
+  ref_name: "ao/orion-572-media-cache/feat/remote-media-cache"
+  run_id: 46167771507
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(rigel-build): scope capabilities to Rigel"
+  message: "feat(runtime): unify remote media caching"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:53:52Z"
+  created_at: "2026-11-28T16:56:17Z"
