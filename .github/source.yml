@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7510755dc7da90a1da03984ed82edf0b14375efb"
+  sha: "749b9a77d3452bcc48de06b5a4dacbdc89a53e49"
   ref_type: "branch"
-  ref_name: "ao/orion-web-editor-fix/embedded-controls"
-  run_id: 46177714822
+  ref_name: "main"
+  run_id: 46178109304
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web-editor): constrain labels in compact rotation controls"
+  message: "fix(runtime-api): regenerate Mercury asset link models (#577)\n\n* fix(runtime-api): regenerate Mercury asset link models\n\n* fix(runtime-api): adapt consumers to asset URI references\n\n* fix(runtime): accept case-insensitive legacy asset hosts\n\n* fix(runtime): accept explicit default ports for legacy asset URLs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T18:47:18Z"
+  created_at: "2026-11-28T18:51:43Z"
