@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "31bd69d09c2a4b7999e419c7391b401ad2b54ba9"
+  sha: "b2de6b75ce035d6c86fb5bf7ca4363b8f4fb6ce8"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/shared-time-formatters"
-  run_id: 46171383685
+  ref_name: "ao/orion-widgets-theme-audit/refactor/native-theme-primitives"
+  run_id: 46172159255
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(utils): share playback and date formatting"
+  message: "fix(theme): preserve readable contrast and compact actions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:36:38Z"
+  created_at: "2026-11-28T17:45:34Z"
