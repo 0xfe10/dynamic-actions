@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "6ec460d1d9ca59d4335e54e5e164479607af55c9"
+  sha: "d7aca48bfe241edd1fe4aec672eff2207fa4e7f2"
   ref_type: "branch"
-  ref_name: "feat/baseline-ci-fix"
-  run_id: 46172084823
+  ref_name: "main"
+  run_id: 46173332658
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "style(analyze): use line-level deprecated_member_use ignores"
+  message: "fix(ci): clear baseline Dart analyze and Rust clippy failures\n\n* fix(ci): clear baseline Dart analyze and Rust clippy failures\n\n- Switch hazardous_waste and psdk_fruit_cpcl off deprecated flutter/material imports via material_ui.\\n- Fix bluetooth_windows test Peripheral fakes and curly-brace lints.\\n- Harden BLE stopScan cleanup and normalize GATT UUID comparisons.\\n- Refactor cpcl CInverse rotation match for clippy needless_late_init.\n\n* fix(ci): run bluetooth_windows under dart test and build color_core\n\n- Replace flutter_test with package:test in bluetooth_windows unit tests.\\n- Build libcolor_core.so in check-dart so color_core melos tests can load native code.\n\n* fix(bluetooth_windows): drop unused test fake import\n\n* fix(review): drop material_ui dep; harden stopScan sub cleanup\n\n- Restore flutter/material with ignore_for_file deprecated_member_use for SDK 3.10.x consumers.\\n- Remove material_ui from cpcl and hazardous_waste pubspecs.\\n- Clear BLE _scanSub via local capture before cancel in stopScan finally.\n\n* style(analyze): use line-level deprecated_member_use ignores"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:44:40Z"
+  created_at: "2026-11-28T17:59:05Z"
