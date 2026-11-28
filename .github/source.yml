@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6966c179a0b7b10dad0e83e1e852cee019a0f758"
+  sha: "911705d07dc4f977ba59f08c1bfa4add6628815b"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/jigsaw-theme"
-  run_id: 46176760242
+  ref_name: "ao/orion-572-media-cache/feat/remote-media-cache"
+  run_id: 46176977844
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): improve dock icon and text action contrast"
+  message: "fix(runtime): isolate private media and restore redirect compatibility"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T18:36:29Z"
+  created_at: "2026-11-28T18:38:57Z"
