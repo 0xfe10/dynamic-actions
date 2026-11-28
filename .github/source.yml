@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1c4908831c0e1145c0c9e5ba7e1926da7e99414a"
+  sha: "eba0010c601674e74a41441a849518004f4c973e"
   ref_type: "branch"
-  ref_name: "ao/orion-572-media-cache/feat/remote-media-cache"
-  run_id: 46182099905
+  ref_name: "ao/orion-web-editor-fix/embedded-controls"
+  run_id: 46182219162
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(web): isolate JavaScript and Wasm redirect observations"
+  message: "fix(web-editor): match photo preview and export effects"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T19:37:07Z"
+  created_at: "2026-11-28T19:38:32Z"
