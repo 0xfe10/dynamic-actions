@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3502d75351ff647b80d0270f1be30c2eeac4679f"
+  sha: "284db29262e7889fa923c6442f754af84ca717e6"
   ref_type: "branch"
-  ref_name: "fix/vega-template-studio-layout"
-  run_id: 46164251876
+  ref_name: "main"
+  run_id: 46165418111
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(vega): reflect template studio viewport defaults"
+  message: "feat(mercury): expose runtime printer model metadata (#737)\n\n* feat(mercury): expose runtime printer model metadata\n\n* fix(mercury): describe printer metadata JSON shapes\n\n* chore(orion): pin the printer metadata runtime client\n\n* fix(vega): bundle the editor with Orion\u2019s build entry point\n\n* fix(runtime): preserve generated parameter enum types"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:16:33Z"
+  created_at: "2026-11-28T16:29:43Z"
