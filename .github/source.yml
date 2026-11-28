@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "640b5780943edda3543feae51e3e044c6d111111"
+  sha: "b51e3f007fdfcce44479fdc617dece85fa1c1340"
   ref_type: "branch"
   ref_name: "feat/baseline-ci-fix"
-  run_id: 46167614278
+  run_id: 46168895014
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): clear baseline Dart analyze and Rust clippy failures\n\n- Switch hazardous_waste and psdk_fruit_cpcl off deprecated flutter/material imports via material_ui.\\n- Fix bluetooth_windows test Peripheral fakes and curly-brace lints.\\n- Harden BLE stopScan cleanup and normalize GATT UUID comparisons.\\n- Refactor cpcl CInverse rotation match for clippy needless_late_init."
+  message: "fix(ci): run bluetooth_windows under dart test and build color_core\n\n- Replace flutter_test with package:test in bluetooth_windows unit tests.\\n- Build libcolor_core.so in check-dart so color_core melos tests can load native code."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:54:26Z"
+  created_at: "2026-11-28T17:08:54Z"

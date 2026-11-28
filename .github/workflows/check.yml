@@ -153,6 +153,10 @@ jobs:
         working-directory: dart
         run: melos bootstrap
 
+      - name: Build color_core native library
+        working-directory: clang/color_core
+        run: ./scripts/build.sh
+
       - name: Check BLE adapter and Flutter contracts
         working-directory: dart/devices/bluetooth_ble
         run: |
