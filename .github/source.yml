@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6ca0e975314d917532abe2c761817082fbd26eb3"
+  sha: "7725abe5e0a8972530fbd7b6b8968bfd50d67d94"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46184308693
+  ref_name: "ao/orion-widgets-theme-audit/fix/canvas-editor-theme"
+  run_id: 46184691754
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Apply Orion theme tokens to shared widget defaults (#580)\n\n* refactor(theme): apply Orion tokens to shared widget defaults\n\n* fix(mellow): preserve the settings card inset\n\n* fix(theme): preserve readable contrast and compact actions\n\n* fix(theme): calculate contrast from composited colors\n\n* fix(theme): preserve filled button contrast across backdrops"
+  message: "fix(canvas): theme editing handles and barcode errors"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T20:03:07Z"
+  created_at: "2026-11-28T20:07:23Z"
