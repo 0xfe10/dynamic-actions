@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "b51e3f007fdfcce44479fdc617dece85fa1c1340"
+  sha: "5545f70964d536c316fa10066f1337beb86d045a"
   ref_type: "branch"
   ref_name: "feat/baseline-ci-fix"
-  run_id: 46168895014
+  run_id: 46169330429
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): run bluetooth_windows under dart test and build color_core\n\n- Replace flutter_test with package:test in bluetooth_windows unit tests.\\n- Build libcolor_core.so in check-dart so color_core melos tests can load native code."
+  message: "fix(bluetooth_windows): drop unused test fake import"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:08:54Z"
+  created_at: "2026-11-28T17:13:43Z"
