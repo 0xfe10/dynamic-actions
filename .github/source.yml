@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a01c733af523dc4aba492da5af0dc656b9d754c9"
+  sha: "87c372551b00dcb1d86bee8c570f5f795bd8dbc8"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/shell-theme"
-  run_id: 46196537162
+  ref_name: "ao/orion-widgets-theme-audit/fix/photo-tool-theme"
+  run_id: 46199392638
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(shell): preserve action contrast and navigation palette"
+  message: "fix(editor): tint photo tool icons for dark surfaces"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T22:25:16Z"
+  created_at: "2026-11-28T23:00:06Z"
