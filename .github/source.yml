@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6cc6f6baba77cb100e20933c564f92f3f350a09b"
+  sha: "2da03fd9da76c1109b67c09aeeee27942f6de159"
   ref_type: "branch"
-  ref_name: "ao/orion-web-editor-fix/embedded-controls"
-  run_id: 46164964202
+  ref_name: "ao/orion-569-talker-logging/talker-logging"
+  run_id: 46165062392
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(web-editor): remove redundant null assertion"
+  message: "fix(developer): keep runtime controls visible"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:24:24Z"
+  created_at: "2026-11-28T16:25:27Z"
