@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f980d2ee51b56aea2b24320b30e63bdbc3693e56"
+  sha: "2be10c72ff6075a764d746f9c242a1c9ebf5494d"
   ref_type: "branch"
-  ref_name: "ao/orion-569-talker-logging/talker-logging"
-  run_id: 46171059467
+  ref_name: "main"
+  run_id: 46171332401
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(runtime-api): make photo ID redaction assertions deterministic"
+  message: "fix(settings): load account security and social bindings together (#574)\n\n* fix(settings): load account security and social bindings together\n\n* fix(settings): publish security before loading pending closure"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:33:03Z"
+  created_at: "2026-11-28T17:36:03Z"
