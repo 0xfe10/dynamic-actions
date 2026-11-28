@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "87c372551b00dcb1d86bee8c570f5f795bd8dbc8"
+  sha: "a28c47fc7ee21cb90f52145966b5f757c30d834c"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/photo-tool-theme"
-  run_id: 46199392638
+  ref_name: "main"
+  run_id: 46200857421
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): tint photo tool icons for dark surfaces"
+  message: "fix(runtime): resolve canonical creative asset links (#585)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T23:00:06Z"
+  created_at: "2026-11-28T23:17:29Z"
