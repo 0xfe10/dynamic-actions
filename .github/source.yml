@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "50687db2664791ea168d26056f1c3ad87e25d3c6"
+  sha: "468e9c7b25ff2c586417140928367db759049c25"
   ref_type: "branch"
-  ref_name: "fix/staging-ai-baseline"
-  run_id: 46167633821
+  ref_name: "main"
+  run_id: 46167825337
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai): harden staging spec delivery and turn retry"
+  message: "Improve Vega Template Studio layout and viewport defaults (#739)\n\n* fix(vega): improve template studio layout and viewport defaults\n\n* test(vega): reflect template studio viewport defaults"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:54:43Z"
+  created_at: "2026-11-28T16:57:02Z"
