@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b998293b3cddf4674dc6eed0fc642e7d7baac21a"
+  sha: "d2d24c7270bca59e3e0e21b593a5b6c71211a035"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46162497723
+  ref_name: "ao/orion-569-talker-logging/talker-logging"
+  run_id: 46163527989
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime-api): restore Favorites enum compatibility (#568)"
+  message: "feat(rigel): add unified Talker diagnostics"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T15:56:52Z"
+  created_at: "2026-11-28T16:08:40Z"
