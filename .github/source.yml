@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "20d230b1688239cf3163c37035b9869690554944"
+  sha: "351e3b22c89947c44f43b921446fe40573085c18"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46173090327
+  ref_name: "ao/orion-web-editor-fix/embedded-controls"
+  run_id: 46173146033
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(utils): share playback and date formatting (#583)"
+  message: "test(web-editor): report compact interaction failures at the source"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:56:09Z"
+  created_at: "2026-11-28T17:56:45Z"
