@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "351e3b22c89947c44f43b921446fe40573085c18"
+  sha: "b309dc70742ff6657c17fd4d12e0abf0dc36975a"
   ref_type: "branch"
-  ref_name: "ao/orion-web-editor-fix/embedded-controls"
-  run_id: 46173146033
+  ref_name: "ao/orion-widgets-theme-audit/refactor/jigsaw-theme"
+  run_id: 46173176421
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(web-editor): report compact interaction failures at the source"
+  message: "fix(jigsaw): restore contrast in light and dark editor hosts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:56:45Z"
+  created_at: "2026-11-28T17:57:08Z"
