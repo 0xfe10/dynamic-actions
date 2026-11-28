@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "911705d07dc4f977ba59f08c1bfa4add6628815b"
+  sha: "7510755dc7da90a1da03984ed82edf0b14375efb"
   ref_type: "branch"
-  ref_name: "ao/orion-572-media-cache/feat/remote-media-cache"
-  run_id: 46176977844
+  ref_name: "ao/orion-web-editor-fix/embedded-controls"
+  run_id: 46177714822
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): isolate private media and restore redirect compatibility"
+  message: "fix(web-editor): constrain labels in compact rotation controls"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T18:38:57Z"
+  created_at: "2026-11-28T18:47:18Z"
