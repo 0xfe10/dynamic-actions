@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b2de6b75ce035d6c86fb5bf7ca4363b8f4fb6ce8"
+  sha: "5e31e64e442f6e6613e0651239611845bf433e1a"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/native-theme-primitives"
-  run_id: 46172159255
+  ref_name: "ao/orion-572-media-cache/feat/remote-media-cache"
+  run_id: 46172236170
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(theme): preserve readable contrast and compact actions"
+  message: "test(rigel): verify media cache lifecycle in app fixtures"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:45:34Z"
+  created_at: "2026-11-28T17:46:21Z"
