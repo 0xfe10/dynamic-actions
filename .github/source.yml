@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b5672a094c808e300a87ca6b9e9ba23e4fbd9877"
+  sha: "1d3b9f5a54ab5c927e4b86646011fce7586f719c"
   ref_type: "branch"
-  ref_name: "fix/cosmos-740-assetlink"
-  run_id: 46180373915
+  ref_name: "feat/cosmos-ai-attachments"
+  run_id: 46181707228
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): verify permanent redirects in integration tests"
+  message: "fix(mercury): harden AI attachment proxy and Vega upload flow\n\nStream bounded multipart uploads before upstream proxying, preserve gateway attachment error codes and response content-types, resolve model protocol and vision atomically, and keep Vega attachment chips through refetch with upload retry and draft limits.\n\nRefs prtmax/cosmos#744, prtmax/cosmos#745"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T19:17:30Z"
+  created_at: "2026-11-28T19:32:39Z"
