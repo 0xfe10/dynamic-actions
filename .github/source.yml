@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "005a2cb8d80e8a85684cab679701a76351a5b728"
+  sha: "2fc98d67d6b8a8482faf5617499813dc46f988c2"
   ref_type: "branch"
-  ref_name: "ao/orion-569-talker-logging/talker-logging"
-  run_id: 46163899168
+  ref_name: "ao/orion-web-editor-fix/embedded-controls"
+  run_id: 46164538014
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(logging): satisfy Foundation lint checks"
+  message: "fix(web-editor): restore cutout and tool actions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:12:41Z"
+  created_at: "2026-11-28T16:19:43Z"
