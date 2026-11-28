@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dcf0f5844d65fd5da43a2cfe667c68965d1689f3"
+  sha: "adc1f6a028b450afd567d790e43ada231e7233c0"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/photo-tool-theme"
-  run_id: 46195949791
+  ref_name: "fix/cosmos-740-creative-links"
+  run_id: 46196085873
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): preserve tool contrast and crop icon styling"
+  message: "fix(runtime): match creative asset links to Mercury contract"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T22:18:21Z"
+  created_at: "2026-11-28T22:19:57Z"
