@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "59bb66d96d1358f5394301c4512801378834cd27"
+  sha: "08111a490ece158c74ad24c4603b5ea059b20e56"
   ref_type: "branch"
-  ref_name: "feat/cosmos-ai-attachments"
-  run_id: 46198145543
+  ref_name: "fix/cosmos-740-assetlink"
+  run_id: 46199063895
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(cosmos): address prtmax-639 attachment review follow-ups"
+  message: "fix(mercury): enforce live business asset redirects"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T22:44:33Z"
+  created_at: "2026-11-28T22:55:52Z"
