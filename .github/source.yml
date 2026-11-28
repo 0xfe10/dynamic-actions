@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4ffc2b43d94ba84b82451d428b30e2106fa3bc30"
+  sha: "b998293b3cddf4674dc6eed0fc642e7d7baac21a"
   ref_type: "branch"
-  ref_name: "fix/runtime-favorites-enum-compat"
-  run_id: 46159512359
+  ref_name: "main"
+  run_id: 46162497723
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime-api): restore Favorites enum compatibility"
+  message: "fix(runtime-api): restore Favorites enum compatibility (#568)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T15:22:28Z"
+  created_at: "2026-11-28T15:56:52Z"
