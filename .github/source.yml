@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d0856c61a9bc339183b51e49d221c1426193ef57"
+  sha: "9019719de72a41ac1c8d3dcfe2877b44bc30fad1"
   ref_type: "branch"
   ref_name: "feat/cosmos-ai-attachments"
-  run_id: 46176987794
+  run_id: 46178300343
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): add AI chat attachments for gateway v1\n\nExpose multipart thread attachment uploads on the Platform AI BFF, forward\nattachment descriptors and vision-capable model settings to agent-gateway,\nand add Vega composer upload UX with focused Go/Vitest coverage.\n\nRefs prtmax/cosmos#744, prtmax/cosmos#745"
+  message: "chore(lyra): format AI chat attachment changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T18:39:07Z"
+  created_at: "2026-11-28T18:54:01Z"
