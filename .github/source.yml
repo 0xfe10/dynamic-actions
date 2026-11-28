@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "90692dad02a22c635b6c7a08540e058da5900913"
+  sha: "42e03d39991836d1e2355106b1b62fcd4e2a63a3"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/shell-theme"
-  run_id: 46192473945
+  ref_name: "fix/cosmos-740-creative-links"
+  run_id: 46192546815
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(shell): inherit the active Orion theme"
+  message: "fix(runtime): match creative asset links to Mercury contract"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T21:36:58Z"
+  created_at: "2026-11-28T21:37:53Z"
