@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d0a9e17605328328dc7846f471803d1e71737a56"
+  sha: "fd0776d9b98466bda65ca94ecb2de94c7e655437"
   ref_type: "branch"
   ref_name: "fix/staging-ai-baseline"
-  run_id: 46171647624
+  run_id: 46175633333
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai): address staging baseline review"
+  message: "fix(mercury): compare agent origin ports numerically"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:39:41Z"
+  created_at: "2026-11-28T18:24:06Z"
