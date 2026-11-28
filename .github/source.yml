@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "be06bb001c432103a3246196d8994508988715dd"
+  sha: "59582c79e56622acec40ea3e0e46ceefb0844b61"
   ref_type: "branch"
-  ref_name: "ao/orion-web-editor-fix/embedded-controls"
-  run_id: 46166068987
+  ref_name: "main"
+  run_id: 46166595930
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(localization): cover offline editor title fallback"
+  message: "fix(bluetooth): fix Android Classic SPP access, prefix matching, and BLE suffix filtering (#564)\n\n* fix(bluetooth): use Classic SPP for native Android access and upgrade ble_plugin to 1.5.2\n\n* fix(bluetooth): use case-insensitive prefix matching and filter BLE suffixes in Android SPP\n\n* fix(mellow): clip failure dialog corners to hide opaque header background"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:36:46Z"
+  created_at: "2026-11-28T16:42:50Z"
