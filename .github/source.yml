@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cba2e8db68e36157125bccfdee29b1e9818f3d02"
+  sha: "1a012b2b9254b1186d59ef8b0e7e351d71b42134"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/jigsaw-theme"
-  run_id: 46170685889
+  ref_name: "ao/orion-web-editor-fix/embedded-controls"
+  run_id: 46170675040
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(jigsaw): inherit the Orion editor palette"
+  message: "fix(web-editor): fit rotation controls above the compact footer"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:29:04Z"
+  created_at: "2026-11-28T17:29:12Z"
