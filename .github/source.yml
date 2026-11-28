@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "92317eb12261953a6b0a6b0199b6789d403412ec"
+  sha: "bce1b58859aa6df102724a97aa82c6254fbcc965"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46179911022
+  ref_name: "ao/orion-widgets-theme-audit/refactor/native-theme-primitives"
+  run_id: 46180402125
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Make Jigsaw editor chrome inherit the Orion palette (#582)\n\n* refactor(jigsaw): inherit the Orion editor palette\n\n* fix(jigsaw): restore contrast in light and dark editor hosts\n\n* fix(jigsaw): improve dock icon and text action contrast"
+  message: "fix(theme): preserve filled button contrast across backdrops"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T19:12:12Z"
+  created_at: "2026-11-28T19:17:51Z"
