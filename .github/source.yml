@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "93e9a0ee38dc1496e0fa5b593004a54954c6083e"
+  sha: "b98daa28c50d34411b8231ee290f980fffaf802b"
   ref_type: "branch"
-  ref_name: "fix/mercury-740-generated-runtime"
-  run_id: 46175692167
+  ref_name: "ao/orion-web-editor-fix/embedded-controls"
+  run_id: 46175992382
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): accept explicit default ports for legacy asset URLs"
+  message: "fix(web-editor): fit adjustment labels in short toolbars"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T18:24:46Z"
+  created_at: "2026-11-28T18:28:01Z"
