@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "66646e81eb9a03765e4ad06e62dd16bd91d9ce41"
+  sha: "3502d75351ff647b80d0270f1be30c2eeac4679f"
   ref_type: "branch"
-  ref_name: "feat/mercury-runtime-printer-metadata"
-  run_id: 46162622306
+  ref_name: "fix/vega-template-studio-layout"
+  run_id: 46164251876
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): preserve generated parameter enum types"
+  message: "test(vega): reflect template studio viewport defaults"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T15:58:27Z"
+  created_at: "2026-11-28T16:16:33Z"
