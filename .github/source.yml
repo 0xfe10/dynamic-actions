@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dd14f73a275fdf0e991df2221b76222e3ca41cf5"
+  sha: "66e8c36fb693c08b7f76c62959d34853ac5adbeb"
   ref_type: "branch"
-  ref_name: "fix/mercury-740-generated-runtime"
-  run_id: 46167459825
+  ref_name: "ao/capabilities-catalog/refactor/orion-retire-runtime-registration"
+  run_id: 46167559576
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime-api): regenerate Mercury asset link models"
+  message: "refactor(rigel-build): scope capabilities to Rigel"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:52:41Z"
+  created_at: "2026-11-28T16:53:52Z"
