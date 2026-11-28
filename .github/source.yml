@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0850a706c619cd9314a3cd587f27d61faadfe388"
+  sha: "8d45b8bebef61e2f38a2c7006ee909387ecfef9a"
   ref_type: "branch"
-  ref_name: "ao/orion-web-editor-fix/embedded-controls"
-  run_id: 46191364695
+  ref_name: "main"
+  run_id: 46191910614
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-shaders): preserve cutout alpha through vignette"
+  message: "Theme canvas handles and label editor errors (#584)\n\n* fix(canvas): theme editing handles and barcode errors\n\n* fix(canvas): preserve handle contrast and drag capture fidelity"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T21:24:09Z"
+  created_at: "2026-11-28T21:30:32Z"
