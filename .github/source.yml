@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cea0b3133c355b3fbed8a1067b948e1644112a4e"
+  sha: "0850a706c619cd9314a3cd587f27d61faadfe388"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46190035633
+  ref_name: "ao/orion-web-editor-fix/embedded-controls"
+  run_id: 46191364695
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): unify remote image and media caching (#578)\n\n* feat(runtime): unify remote media caching\n\n* fix(runtime): preserve logout ordering and shared media reads\n\n* test(rigel): verify media cache lifecycle in app fixtures\n\n* fix(runtime): isolate private media and restore redirect compatibility\n\n* fix(media): preserve legacy PDFs and verify browser redirects\n\n* test(web): isolate JavaScript and Wasm redirect observations\n\n* fix(web): reuse the runtime dependency from main"
+  message: "fix(image-shaders): preserve cutout alpha through vignette"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T21:08:44Z"
+  created_at: "2026-11-28T21:24:09Z"
