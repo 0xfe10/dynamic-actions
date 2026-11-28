@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "c7c35c2e134856ccec98e1c2f31071d26291b784"
+  sha: "6ec460d1d9ca59d4335e54e5e164479607af55c9"
   ref_type: "branch"
   ref_name: "feat/baseline-ci-fix"
-  run_id: 46170685213
+  run_id: 46172084823
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(review): drop material_ui dep; harden stopScan sub cleanup\n\n- Restore flutter/material with ignore_for_file deprecated_member_use for SDK 3.10.x consumers.\\n- Remove material_ui from cpcl and hazardous_waste pubspecs.\\n- Clear BLE _scanSub via local capture before cancel in stopScan finally."
+  message: "style(analyze): use line-level deprecated_member_use ignores"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:29:15Z"
+  created_at: "2026-11-28T17:44:40Z"
