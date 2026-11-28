@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3cc52fdf0f76835be56dab0bdfe470f17c33b5ad"
+  sha: "8ee79440d6ec38d18d2f39f8edf8ac0b82aa8b2e"
   ref_type: "branch"
-  ref_name: "ao/orion-571-settings-flash/settings-security"
-  run_id: 46165311824
+  ref_name: "ao/capabilities-catalog/refactor/orion-retire-runtime-registration"
+  run_id: 46165727755
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(settings): load account security and social bindings together"
+  message: "refactor(runtime-api): retire native source registration"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:28:23Z"
+  created_at: "2026-11-28T16:33:01Z"
