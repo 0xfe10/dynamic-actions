@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5485a30d23badbfb58636882ae36a980d6dd1310"
+  sha: "93e9a0ee38dc1496e0fa5b593004a54954c6083e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46174014494
+  ref_name: "fix/mercury-740-generated-runtime"
+  run_id: 46175692167
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rigel): add unified Talker diagnostics (#570)\n\n* feat(rigel): add unified Talker diagnostics\n\n* fix(logging): satisfy Foundation lint checks\n\n* fix(developer): keep runtime controls visible\n\n* fix(logging): close redaction and startup review gaps\n\n* test(runtime-api): make photo ID redaction assertions deterministic"
+  message: "fix(runtime): accept explicit default ports for legacy asset URLs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T18:06:30Z"
+  created_at: "2026-11-28T18:24:46Z"
