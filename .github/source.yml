@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2fc98d67d6b8a8482faf5617499813dc46f988c2"
+  sha: "6cc6f6baba77cb100e20933c564f92f3f350a09b"
   ref_type: "branch"
   ref_name: "ao/orion-web-editor-fix/embedded-controls"
-  run_id: 46164538014
+  run_id: 46164964202
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web-editor): restore cutout and tool actions"
+  message: "test(web-editor): remove redundant null assertion"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T16:19:43Z"
+  created_at: "2026-11-28T16:24:24Z"
