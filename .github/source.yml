@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4ae77c09f4afd255955b2284081122ab77055a9f"
+  sha: "276cb19f7d1b332fa149dffefb3d2b4ffb55e42a"
   ref_type: "branch"
-  ref_name: "ao/orion-569-talker-logging/talker-logging"
-  run_id: 46170137652
+  ref_name: "ao/orion-web-editor-fix/embedded-controls"
+  run_id: 46170401529
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(logging): close redaction and startup review gaps"
+  message: "fix(web-editor): preserve compact previews and sharpen photo edges"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:22:46Z"
+  created_at: "2026-11-28T17:25:40Z"
