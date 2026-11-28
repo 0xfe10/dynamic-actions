@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b98daa28c50d34411b8231ee290f980fffaf802b"
+  sha: "94db6ba6730a0b189f4de453a77b6a586861b816"
   ref_type: "branch"
-  ref_name: "ao/orion-web-editor-fix/embedded-controls"
-  run_id: 46175992382
+  ref_name: "ao/orion-widgets-theme-audit/refactor/native-theme-primitives"
+  run_id: 46176238255
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web-editor): fit adjustment labels in short toolbars"
+  message: "fix(theme): calculate contrast from composited colors"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T18:28:01Z"
+  created_at: "2026-11-28T18:30:49Z"
