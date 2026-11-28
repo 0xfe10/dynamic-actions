@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1f38e8c77f3f62e142f001263217bafc4c499217"
+  sha: "5f5563ea6aeddb227f2bef68efe6642634301a5d"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/photo-tool-theme"
-  run_id: 46169700843
+  ref_name: "fix/mercury-740-generated-runtime"
+  run_id: 46169742681
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): apply semantic colors to photo tools"
+  message: "fix(runtime-api): adapt consumers to asset URI references"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:17:53Z"
+  created_at: "2026-11-28T17:18:24Z"
