@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5e31e64e442f6e6613e0651239611845bf433e1a"
+  sha: "dcc26fc4456f3ecd93abf5f7c09efcdeb91a9799"
   ref_type: "branch"
-  ref_name: "ao/orion-572-media-cache/feat/remote-media-cache"
-  run_id: 46172236170
+  ref_name: "fix/mercury-740-generated-runtime"
+  run_id: 46172860876
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(rigel): verify media cache lifecycle in app fixtures"
+  message: "fix(runtime): accept case-insensitive legacy asset hosts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T17:46:21Z"
+  created_at: "2026-11-28T17:53:28Z"
