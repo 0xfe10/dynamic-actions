@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "13cd45b4becb07790711e84d66181ca4211e3445"
+  sha: "59bb66d96d1358f5394301c4512801378834cd27"
   ref_type: "branch"
   ref_name: "feat/cosmos-ai-attachments"
-  run_id: 46193379063
+  run_id: 46198145543
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): align agent model stubs after main rebase"
+  message: "fix(cosmos): address prtmax-639 attachment review follow-ups"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T21:47:48Z"
+  created_at: "2026-11-28T22:44:33Z"
