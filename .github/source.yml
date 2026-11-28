@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1c948c6ce3ed51a012df3c0f9a41677137e1f803"
+  sha: "2d8fd3a3b2f8ac408edb665ef78d96ea6bfed3e5"
   ref_type: "branch"
-  ref_name: "fix/cosmos-740-assetlink"
-  run_id: 46201160917
+  ref_name: "feat/cosmos-ai-attachments"
+  run_id: 46201645342
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin canonical creative asset client"
+  message: "fix(cosmos): satisfy staticcheck and Prettier for attachment follow-up"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T23:21:11Z"
+  created_at: "2026-11-28T23:27:10Z"
