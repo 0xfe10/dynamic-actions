@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "558493270f9c79b0d3308e6b3ad20f6c065ad64c"
+  sha: "f26636ff893b6cad6a2747896348b82bda4ec08c"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-home-feedback"
-  run_id: 46249699340
+  ref_name: "main"
+  run_id: 46249822399
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(rigel): pump pending home states without settling"
+  message: "feat(template-plaza): share the remote media cache for creative assets (#598)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:54:52Z"
+  created_at: "2026-11-29T09:56:27Z"
