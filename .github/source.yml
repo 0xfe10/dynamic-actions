@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e32fcbb06e9238c6fdf29c8412efb573e376d80c"
+  sha: "a4c7b9d12e4a65f69bedf7183de40680bc6f5e2b"
   ref_type: "branch"
   ref_name: "feat/cosmos-ai-attachments"
-  run_id: 46206544497
+  run_id: 46208538358
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(cosmos): address prtmax-639 final attachment review items"
+  message: "fix(vega): remove unused retry attachment param"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T00:28:39Z"
+  created_at: "2026-11-29T00:53:25Z"
