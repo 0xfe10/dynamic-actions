@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c7768f12f0f4e7626f5b171c91764e770d721930"
+  sha: "f2775cf6eb24e92470c5b4fd213eb8c981083c47"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46266237021
+  ref_name: "chore/ios-cocoapods-specs"
+  run_id: 46266910234
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(shell): bundle Home seed and synchronize app surfaces (#605)\n\nCloses #600"
+  message: "chore(ios): resolve mirrored CocoaPods specs from prtmax/cocoapods-specs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T13:12:45Z"
+  created_at: "2026-11-29T13:20:26Z"
