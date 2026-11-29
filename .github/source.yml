@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "72a25111a6260fb5849c185b6f1e60459f05e31e"
+  sha: "6fcdc53449938098bc44ce7cac363693ea4e958b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46257473896
+  run_id: 46259079529
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Redesign Developer Center and floating developer tools (#602)\n\n* feat(developer): redesign Orion developer tools\n\n* fix(developer): localize runtime sync announcement"
+  message: "Keep document print feedback readable across themes (#603)\n\n* fix(print): share readable document preview feedback\n\n* fix(print): verify feedback against the painted document card"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T11:29:36Z"
+  created_at: "2026-11-29T11:49:01Z"
