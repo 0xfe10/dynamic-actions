@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "52cd4ab2c009906354ccdeb5088b328c5b80c190"
+  sha: "8921eaaeb2a902426a905fe7161f13a9d24a94dd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46213572977
+  ref_name: "feat/cosmos-ai-attachments"
+  run_id: 46216085006
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): use canonical asset links in business endpoints (#760)\n\nServe business assets through canonical redirects with live ownership and access checks. Backfill existing assets in migration 00214 and pin the compatible Orion client.\n\nCloses #740."
+  message: "fix(cosmos): resolve final attachment review edge cases"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T01:58:21Z"
+  created_at: "2026-11-29T02:30:28Z"
