@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6dd2c3df1fc8a6540c04ee24ec257fa7dbc73944"
+  sha: "ca698f6a6c261a2a5e48434933c83c0f04b9ef10"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/support-choice-chips"
-  run_id: 46281759488
+  ref_name: "main"
+  run_id: 46282131940
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(widgets): share support choice chips"
+  message: "chore(ios): pin ali_auth and use mirrored OpenCV (#617)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T16:02:50Z"
+  created_at: "2026-11-29T16:07:10Z"
