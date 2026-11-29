@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1e2bafaac1e7499229f77bc910b00bc9fc1a8474"
+  sha: "5663e11098869ca446d5245430ea6dd305287b84"
   ref_type: "branch"
-  ref_name: "feat/cosmos-785-oss-artifacts-rich-media"
-  run_id: 46310422365
+  ref_name: "main"
+  run_id: 46313930898
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-artifacts): wire scoped production publishing"
+  message: "feat(ai-chat): add private artifact publication and rich media (#789)\n\n* feat(ai-chat): stage private artifact publication and rendering\n\n* fix(vega): use shared controls for artifact previews\n\n* fix(ai-artifacts): wire scoped production publishing"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T21:08:29Z"
+  created_at: "2026-11-29T21:46:01Z"
