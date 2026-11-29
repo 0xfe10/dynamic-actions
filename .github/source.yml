@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ea683433a55a18469c80817c89f5c836485f5796"
+  sha: "fed0175a9ed43fb35af894a76e1b9709f87cf969"
   ref_type: "branch"
-  ref_name: "fix/vega-action-column-alignment"
-  run_id: 46243668891
+  ref_name: "feat/vega-workspace-fullscreen"
+  run_id: 46244110430
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep row actions in fixed slots"
+  message: "fix(vega): use openedLabelMobileDrawer in fullscreen mobile e2e"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T08:40:07Z"
+  created_at: "2026-11-29T08:45:44Z"
