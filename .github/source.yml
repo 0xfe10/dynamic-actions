@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cf01065963b016f5843771c7f9dcbc55bdcac301"
+  sha: "82903606ba71b9ffc18585456cb3671fbca5fc24"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46301712912
+  run_id: 46302235005
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): migrate App Shell and Printer Catalog to unified offline snapshots (#630)\n\n* feat(runtime): unify offline app shell and printer catalog snapshots\n\n* fix(runtime): recover supported snapshot after downgrade"
+  message: "refactor(widgets): share compact Mellow search fields (#631)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T19:35:17Z"
+  created_at: "2026-11-29T19:41:04Z"
