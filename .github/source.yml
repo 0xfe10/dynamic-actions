@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "12b788eabbf1e353e1236d0da58866ef4e20a1cd"
+  sha: "52bf763e7ef67ea611cd68f9d28d6d9e398ca810"
   ref_type: "branch"
-  ref_name: "feat/cosmos-783-snowflake-id-migration"
-  run_id: 46301223912
+  ref_name: "main"
+  run_id: 46301751246
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep legacy aliases pending through navigation"
+  message: "feat(platform): unify offline Runtime datasets and seed freezing (#792)\n\n* feat(platform): unify offline Runtime datasets and seed freezing\n\n* fix(platform): align bundled and live offline dataset scope"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T19:30:13Z"
+  created_at: "2026-11-29T19:35:40Z"
