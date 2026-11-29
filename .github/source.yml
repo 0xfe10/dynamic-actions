@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c9bfa6d3b6af7632ce55ece41f7e3b327d883ff6"
+  sha: "8b1516f573d7bd096dc4d7c16e59a66cbdd436a0"
   ref_type: "branch"
-  ref_name: "feat/orion-623-offline-snapshots"
-  run_id: 46299048169
+  ref_name: "ao/orion-widgets-theme-audit/refactor/mellow-search-fields"
+  run_id: 46299557059
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): recover supported snapshot after downgrade"
+  message: "refactor(widgets): share compact Mellow search fields"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T19:07:19Z"
+  created_at: "2026-11-29T19:12:26Z"
