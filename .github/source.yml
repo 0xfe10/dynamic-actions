@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c56cf2bbf10a9cff6c18aacba50d319f2652a3ea"
+  sha: "8c7ec9fa80a909ecb97fa27c176bbbe797b23d09"
   ref_type: "branch"
-  ref_name: "feat/cosmos-772-unified-shell-v3"
-  run_id: 46254718055
+  ref_name: "main"
+  run_id: 46255759680
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(cosmos): preserve the closed v2 contract for pinned Orion"
+  message: "refactor(vega): adopt shadcn AI Elements across chat (#773)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T10:56:19Z"
+  created_at: "2026-11-29T11:08:51Z"
