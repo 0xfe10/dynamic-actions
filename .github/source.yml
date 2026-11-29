@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3833441ba5e3d89d352e688d15e1ed5a3d9c0a36"
+  sha: "a7210321302fa3b0c6326d987b746219a5eff74f"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/manual-pdf-feedback"
-  run_id: 46290814838
+  ref_name: "fix/ios-assembly-pbxproj-and-debug-xcconfig"
+  run_id: 46291239040
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(manuals): share themed PDF preview feedback"
+  message: "fix(rigel_build): quote iOS bundle id in pbxproj and include Branded.xcconfig in Debug"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T17:39:47Z"
+  created_at: "2026-11-29T17:44:13Z"
