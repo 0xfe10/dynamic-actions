@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1b6a6bff54195849cf5cccc21858b539c328e4f5"
+  sha: "b276c594e770d8d7afa068b279ba0b4b67ce8687"
   ref_type: "branch"
-  ref_name: "feat/orion-620-dynamic-print-preview"
-  run_id: 46307937911
+  ref_name: "main"
+  run_id: 46308838942
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print-preview): gate inkjet and HD settings by adapter support"
+  message: "Theme Breeze and Mellow banner media feedback (#633)\n\n* refactor(widgets): theme Orion banner media feedback\n\n* fix(widgets): narrow banner media imports"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T20:41:55Z"
+  created_at: "2026-11-29T20:51:30Z"
