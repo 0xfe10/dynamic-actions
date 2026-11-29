@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ff877f57455f27569bd95e098eddb4158d9f14e7"
+  sha: "17806f026d2d0973cf0aa6aab11b4046210ac11f"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46293289649
+  run_id: 46293512955
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(manuals): share themed PDF preview feedback (#625)"
+  message: "fix(rigel_build): quote iOS bundle id in pbxproj and include Branded.xcconfig in Debug (#626)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T18:06:18Z"
+  created_at: "2026-11-29T18:08:38Z"
