@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ca7db092f6147bc8616eb6c65018cc0b47c10b01"
+  sha: "597a8dc809a7ff105c0098345b82c261b11b8e93"
   ref_type: "branch"
-  ref_name: "feat/vega-workspace-fullscreen"
-  run_id: 46225740563
+  ref_name: "main"
+  run_id: 46226132932
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): replace OS fullscreen with in-page workspace fullscreen"
+  message: "fix(mercury): compile the Orion capability catalog (#761)\n\n* fix(mercury): compile the Orion capability catalog\n\n* fix(mercury): defer native catalog table cleanup"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T04:39:23Z"
+  created_at: "2026-11-29T04:44:57Z"
