@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b276c594e770d8d7afa068b279ba0b4b67ce8687"
+  sha: "5759cf4da585e0a47c52ade27ece6a7f477cf591"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46308838942
+  ref_name: "ao/orion-widgets-theme-audit/refactor/avatar-progress-theme"
+  run_id: 46309450957
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Theme Breeze and Mellow banner media feedback (#633)\n\n* refactor(widgets): theme Orion banner media feedback\n\n* fix(widgets): narrow banner media imports"
+  message: "fix(account): keep avatar update progress readable"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T20:51:30Z"
+  created_at: "2026-11-29T20:58:21Z"
