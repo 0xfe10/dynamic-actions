@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ec171a047666f2237ca7d9364fce2d03b2ddbc17"
+  sha: "c56cf2bbf10a9cff6c18aacba50d319f2652a3ea"
   ref_type: "branch"
   ref_name: "feat/cosmos-772-unified-shell-v3"
-  run_id: 46254216153
+  run_id: 46254718055
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): verify the typed shell OpenAPI operation"
+  message: "fix(cosmos): preserve the closed v2 contract for pinned Orion"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T10:50:01Z"
+  created_at: "2026-11-29T10:56:19Z"
