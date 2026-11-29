@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2542d2841a3cca5bb904987efe61a7095f1e182b"
+  sha: "21a082d2feaefc89ad8edcf576582399bf3a2af1"
   ref_type: "branch"
-  ref_name: "feat/orion-600-unified-app-shell"
-  run_id: 46261636977
+  ref_name: "main"
+  run_id: 46261814473
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(shell): retain Home rank and handle foreground refresh safely"
+  message: "fix(mellow): share readable scan print feedback (#604)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T12:19:24Z"
+  created_at: "2026-11-29T12:21:28Z"
