@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "7d5c06711767819381920d2db8a72cfff4b80dc8"
+  sha: "25d0d3e1fec15c2276a17176c68bdfd497d8f739"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46257695366
+  ref_name: "fix/vega-suppress-ai-chat-global-progress"
+  run_id: 46263200760
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(cosmos): unify runtime app shell and freeze Home seeds (#774)\n\n* feat(cosmos): unify runtime shell and freeze Home seeds\n\n* fix(mercury): verify the typed shell OpenAPI operation\n\n* fix(cosmos): preserve the closed v2 contract for pinned Orion"
+  message: "fix(vega): hide global progress during AI chat"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T11:32:04Z"
+  created_at: "2026-11-29T12:37:08Z"
