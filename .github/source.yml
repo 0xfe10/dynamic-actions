@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "516de23b2a1a02994094d89071346eb2326f721b"
+  sha: "881205d4787a3279206960ee7ca37a0cab9981ed"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-browse-states"
-  run_id: 46235459447
+  ref_name: "main"
+  run_id: 46237401509
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(breeze): verify readable feedback in both brightness modes"
+  message: "Use shared feedback states in Breeze browsing (#592)\n\n* refactor(breeze): share browse loading and empty states\n\n* fix(breeze): verify readable feedback in both brightness modes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T06:52:58Z"
+  created_at: "2026-11-29T07:19:04Z"
