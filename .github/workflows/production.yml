@@ -42,9 +42,6 @@ jobs:
         with:
           repository: prtmax/cosmos
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
-          submodules: true
-      - name: Record Orion catalog provenance
-        run: echo "ORION_COMMIT=$(git rev-parse HEAD:orion)" >> "$GITHUB_ENV"
       - name: Set up Go
         uses: actions/setup-go@v6
         with:
@@ -82,7 +79,6 @@ jobs:
         with:
           context: .
           target: mercury
-          build-args: ORION_COMMIT=${{ env.ORION_COMMIT }}
           push: false
           cache-from: type=gha,scope=mercury-worker
           cache-to: type=gha,mode=max,scope=mercury-worker
@@ -91,7 +87,6 @@ jobs:
         with:
           context: .
           target: worker
-          build-args: ORION_COMMIT=${{ env.ORION_COMMIT }}
           push: false
           cache-from: type=gha,scope=mercury-worker
           cache-to: type=gha,mode=max,scope=mercury-worker
@@ -329,8 +324,6 @@ jobs:
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
           submodules: recursive
           source_context: "true"
-      - name: Record Orion catalog provenance
-        run: echo "ORION_COMMIT=$(git rev-parse HEAD:orion)" >> "$GITHUB_ENV"
       - uses: docker/login-action@v3
         with:
           registry: ${{ env.DOCKER_REGISTRY }}
@@ -347,7 +340,6 @@ jobs:
         with:
           context: .
           target: mercury
-          build-args: ORION_COMMIT=${{ env.ORION_COMMIT }}
           push: true
           provenance: false
           sbom: false
@@ -365,7 +357,6 @@ jobs:
         with:
           context: .
           target: worker
-          build-args: ORION_COMMIT=${{ env.ORION_COMMIT }}
           push: true
           provenance: false
           sbom: false
