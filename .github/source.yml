@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fd53dc8a1a9752b4e9895ab25f0c0314426af3b1"
+  sha: "55276b3d4ef4291f994b1cbba3637bb373a647c1"
   ref_type: "branch"
-  ref_name: "feat/cosmos-ai-attachments"
-  run_id: 46220407915
+  ref_name: "ao/capabilities-catalog/fix/cosmos-735-capabilities-yaml"
+  run_id: 46220677577
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(cosmos): fix attachment CI lint and gofmt"
+  message: "fix(mercury): compile the Orion capability catalog"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T03:27:15Z"
+  created_at: "2026-11-29T03:30:45Z"
