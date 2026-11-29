@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "435a0e980462d07090cda1ff03f67495dd207e1e"
+  sha: "fb40befe1578540cddcf1a3d676e9a9151f5b605"
   ref_type: "branch"
-  ref_name: "ao/editor-audit/ops-vega-editor-pin"
-  run_id: 46231452559
+  ref_name: "feat/vega-workspace-fullscreen"
+  run_id: 46231497981
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): pin Orion's embedded editor fixes"
+  message: "fix(vega): workspace fullscreen overlay stacking and escape handling"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T05:59:27Z"
+  created_at: "2026-11-29T06:00:12Z"
