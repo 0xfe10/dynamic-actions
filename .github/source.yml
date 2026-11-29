@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3010c7e5fd1c3950057719746d5b8cf1cf1a7f60"
+  sha: "a5ebf4e75c152a0483db4af80bd61b04f48140ac"
   ref_type: "branch"
-  ref_name: "fix/release-artifact-multipart"
-  run_id: 46286363430
+  ref_name: "main"
+  run_id: 46288822472
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): release the run lock before signing upload parts"
+  message: "fix(vega): keep live chat activity visible between steps (#779)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T16:52:02Z"
+  created_at: "2026-11-29T17:18:21Z"
