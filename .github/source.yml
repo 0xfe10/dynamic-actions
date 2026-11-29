@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "21a082d2feaefc89ad8edcf576582399bf3a2af1"
+  sha: "859b9e5c0e41e6fa9f7e5fbcb079f24ec195f973"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46261814473
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-actions"
+  run_id: 46262489744
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): share readable scan print feedback (#604)"
+  message: "fix(auth): share responsive mellow skip actions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T12:21:28Z"
+  created_at: "2026-11-29T12:29:15Z"
