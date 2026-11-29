@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "63c4945947dc408e033da9f95ef0db3b945f521b"
+  sha: "1296ca5a370bd0d425c4a05f25c61aaa826f2caf"
   ref_type: "branch"
-  ref_name: "ao/capabilities-catalog/refactor/orion-retire-runtime-registration"
-  run_id: 46214920711
+  ref_name: "main"
+  run_id: 46217715431
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(rigel-build): scope capabilities to Rigel"
+  message: "Apply Orion theme roles to cutout controls (#587)\n\n* fix(editor): apply active theme colors to cutout controls\n\n* fix(editor): preserve cutout contrast on painted surfaces\n\n* fix(editor): keep small cutout mask dabs visible"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T02:15:26Z"
+  created_at: "2026-11-29T02:51:43Z"
