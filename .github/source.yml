@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8c7ec9fa80a909ecb97fa27c176bbbe797b23d09"
+  sha: "7d5c06711767819381920d2db8a72cfff4b80dc8"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46255759680
+  run_id: 46257695366
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(vega): adopt shadcn AI Elements across chat (#773)"
+  message: "feat(cosmos): unify runtime app shell and freeze Home seeds (#774)\n\n* feat(cosmos): unify runtime shell and freeze Home seeds\n\n* fix(mercury): verify the typed shell OpenAPI operation\n\n* fix(cosmos): preserve the closed v2 contract for pinned Orion"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T11:08:51Z"
+  created_at: "2026-11-29T11:32:04Z"
