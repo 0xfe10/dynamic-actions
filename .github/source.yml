@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ed7196cc258a1de4750147eaf1529fd751b5809c"
+  sha: "59836da0cff1d60f8285042c402ad6553f5c4453"
   ref_type: "branch"
   ref_name: "feat/vega-workspace-fullscreen"
-  run_id: 46234855648
+  run_id: 46237148181
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(vega): format workspace fullscreen tests"
+  message: "fix(vega): remove duplicate studio declaration in e2e spec"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T06:44:58Z"
+  created_at: "2026-11-29T07:15:35Z"
