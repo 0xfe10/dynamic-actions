@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fb06ab4556f3dc8cb571ea4212e0b4ea70f3bdc4"
+  sha: "73a3e4b9424f4a60e26c852866141ecde10813f8"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/photo-tool-theme"
-  run_id: 46203816468
+  ref_name: "ao/orion-widgets-theme-audit/fix/shell-theme"
+  run_id: 46205769392
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(crop): preserve caller-provided action icons"
+  message: "fix(shell): keep status contrast while scrolling"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T23:54:35Z"
+  created_at: "2026-11-29T00:18:55Z"
