@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "53a79b278a08ae674e5fb069d2f0e723759fe384"
+  sha: "6a5e162d16856aafb8431db85e39b75191e6da94"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46251892777
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-paper-feedback"
+  run_id: 46252580502
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Keep Breeze Home menu feedback readable across themes (#599)\n\n* fix(breeze): theme home menu feedback against painted surfaces\n\n* test(rigel): pump pending home states without settling"
+  message: "refactor(mellow): share paper picker feedback states"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T10:21:25Z"
+  created_at: "2026-11-29T10:29:55Z"
