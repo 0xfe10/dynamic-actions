@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "4b90169fa4804e19431835bf0aea691f164f0134"
+  sha: "10326878e3967d936a18fb69bc12f6bc00a1aa53"
   ref_type: "branch"
-  ref_name: "feat/cosmos-772-unified-shell-v3"
-  run_id: 46253679773
+  ref_name: "refactor/vega-ai-chat-shadcn-elements"
+  run_id: 46253721993
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(cosmos): unify runtime shell and freeze Home seeds"
+  message: "refactor(vega): adopt shadcn AI Elements across chat"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T10:43:16Z"
+  created_at: "2026-11-29T10:43:48Z"
