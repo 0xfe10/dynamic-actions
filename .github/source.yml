@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2b636dc7dc43c28a879982f44ff091f4bca77d05"
+  sha: "4b3438d4914214037fce93f948b216847d6b0b2a"
   ref_type: "branch"
   ref_name: "ao/editor-audit/fix-embedded-controls"
-  run_id: 46224621590
+  run_id: 46224845779
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): restore visible and usable editor controls"
+  message: "test(web-editor): verify Cutout bounds in both viewport sizes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T04:24:11Z"
+  created_at: "2026-11-29T04:27:24Z"
