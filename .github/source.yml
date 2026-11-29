@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0487248c256707abfdfef35c644134d8a332dcdc"
+  sha: "98d38f8c32f816ff208839054af4380994f1ea3f"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/creative-sheet-theme"
-  run_id: 46218832380
+  ref_name: "main"
+  run_id: 46219744416
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): prioritize accessible sheet action colors"
+  message: "refactor(rigel): scope capabilities and retire native source registration (#575)\n\n* refactor(runtime-api): retire native source registration\n\n* refactor(rigel-build): scope capabilities to Rigel"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T03:06:37Z"
+  created_at: "2026-11-29T03:18:30Z"
