@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d93845ed6b071994b94c41c5b5d7559db674c996"
+  sha: "a8eb240984d794db2b2d6328beefc4f17f1216ca"
   ref_type: "branch"
-  ref_name: "fix/vega-ai-chat-ui-polish"
-  run_id: 46264942326
+  ref_name: "main"
+  run_id: 46265470890
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): polish AI chat focus and sandbox status"
+  message: "fix(vega): hide global progress during AI chat (#775)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T12:58:00Z"
+  created_at: "2026-11-29T13:04:02Z"
