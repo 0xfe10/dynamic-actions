@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a33860d1b086d3f4e7dfda6813800d502710333c"
+  sha: "578674f17841089e77a1445d8064a4f5f0a28d8f"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46246490362
+  run_id: 46246955579
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): in-page workspace fullscreen for Template Studio (#762)\n\n* feat(vega): replace OS fullscreen with in-page workspace fullscreen\n\n* fix(vega): address workspace fullscreen review findings\n\n* fix(vega): keep workspace fullscreen below sticky header\n\n* fix(vega): stack workspace fullscreen above sticky site header\n\n* fix(vega): workspace fullscreen overlay stacking and escape handling\n\n* fix(vega): workspace fullscreen drawer, header, and iframe load escape\n\n* chore(vega): format workspace fullscreen tests\n\n* fix(vega): remove duplicate studio declaration in e2e spec\n\n* test(vega): scope mobile nav dismiss and iframe Escape in fullscreen tests\n\n* test(vega): reuse mobile drawer flag in fullscreen e2e block\n\n* fix(vega): use openedLabelMobileDrawer in fullscreen mobile e2e"
+  message: "fix(vega): reconcile stale device product versions (#769)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:15:36Z"
+  created_at: "2026-11-29T09:21:10Z"
