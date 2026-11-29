@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "28477b9b772fd302e52fef963dcbdb7347d3edcb"
+  sha: "3833441ba5e3d89d352e688d15e1ed5a3d9c0a36"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46290238048
+  ref_name: "ao/orion-widgets-theme-audit/refactor/manual-pdf-feedback"
+  run_id: 46290814838
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(manuals): share themed list feedback (#624)"
+  message: "refactor(manuals): share themed PDF preview feedback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T17:33:30Z"
+  created_at: "2026-11-29T17:39:47Z"
