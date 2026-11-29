@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "597abd311d324a113a68f38fb5862141c12dfe0f"
+  sha: "314f0601f795a5b03bf79c5a6bbaf3d7afec2d77"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46277835101
+  ref_name: "ao/orion-widgets-theme-audit/refactor/breeze-profile-text"
+  run_id: 46278544604
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(forms): share Breeze input styling (#615)"
+  message: "refactor(account): share Breeze profile dialog controls"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T15:20:30Z"
+  created_at: "2026-11-29T15:28:01Z"
