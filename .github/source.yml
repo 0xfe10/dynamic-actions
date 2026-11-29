@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f2775cf6eb24e92470c5b4fd213eb8c981083c47"
+  sha: "eb721c4700c0bf3ab68209378b112a0ad10e26cb"
   ref_type: "branch"
-  ref_name: "chore/ios-cocoapods-specs"
-  run_id: 46266910234
+  ref_name: "main"
+  run_id: 46266987117
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ios): resolve mirrored CocoaPods specs from prtmax/cocoapods-specs"
+  message: "chore(ios): resolve mirrored CocoaPods specs from prtmax/cocoapods-specs (#610)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T13:20:26Z"
+  created_at: "2026-11-29T13:21:14Z"
