@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1296ca5a370bd0d425c4a05f25c61aaa826f2caf"
+  sha: "ae5e5e318614b8d7c7f8232ca945bbd9c9973bf5"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46217715431
+  ref_name: "ao/orion-widgets-theme-audit/fix/creative-sheet-theme"
+  run_id: 46218396218
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Apply Orion theme roles to cutout controls (#587)\n\n* fix(editor): apply active theme colors to cutout controls\n\n* fix(editor): preserve cutout contrast on painted surfaces\n\n* fix(editor): keep small cutout mask dabs visible"
+  message: "fix(editor): unify creative sheet theme defaults"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T02:51:43Z"
+  created_at: "2026-11-29T03:01:08Z"
