@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6d502f68ae1b3fdf09cc63244e28b15b5be775b8"
+  sha: "6dd2c3df1fc8a6540c04ee24ec257fa7dbc73944"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46281163243
+  ref_name: "ao/orion-widgets-theme-audit/refactor/support-choice-chips"
+  run_id: 46281759488
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(account): share Breeze profile dialog controls (#616)"
+  message: "refactor(widgets): share support choice chips"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T15:56:32Z"
+  created_at: "2026-11-29T16:02:50Z"
