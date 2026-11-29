@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "314f0601f795a5b03bf79c5a6bbaf3d7afec2d77"
+  sha: "8afc606722a5856581c6ca83d08a9a308fbb7d11"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/breeze-profile-text"
-  run_id: 46278544604
+  ref_name: "chore/orion-613-pin-ali-auth-opencv-mirror"
+  run_id: 46279601982
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(account): share Breeze profile dialog controls"
+  message: "chore(ios): pin ali_auth and use mirrored OpenCV"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T15:28:01Z"
+  created_at: "2026-11-29T15:39:17Z"
