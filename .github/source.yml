@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4ad87be2c15c05f330b315f6c0dccde8b59d5a9f"
+  sha: "d73b084ea8083d5c180372c60bbcc2de6f85b79b"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/native-video-theme"
-  run_id: 46231011828
+  ref_name: "main"
+  run_id: 46231367627
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(video): verify tutorial overlay contrast over media"
+  message: "Restore embedded editor icons and compact controls (#589)\n\n* fix(web-editor): preserve the bundled icon index in Vega\n\n* fix(editor): restore visible and usable editor controls\n\n* test(web-editor): verify Cutout bounds in both viewport sizes\n\n* fix(web-editor): decode registered icons and fit Cutout loading content\n\n* fix(editor): preserve traditional Chinese and imported label controls\n\n* fix(editor): retain shapes and codes in canvas history\n\n* docs(resources): describe Vega editor index packaging"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T05:52:47Z"
+  created_at: "2026-11-29T05:58:11Z"
