@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "766397ab9ba79646980b61a5c2cf5ce2309f52c4"
+  sha: "459882675aee593b7e0837daea48da95e50ac419"
   ref_type: "branch"
-  ref_name: "fix/cosmos-744-b17-attachment-validation"
-  run_id: 46232155042
+  ref_name: "main"
+  run_id: 46233463692
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-chat): validate attachment names and content"
+  message: "fix(vega): pin Orion's embedded editor fixes (#763)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T06:08:48Z"
+  created_at: "2026-11-29T06:26:22Z"
