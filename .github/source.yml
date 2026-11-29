@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "9335950fb3ee97e651eeb04d7980a1d98bd29e66"
+  sha: "3300cb88dbc05beb1af5e93137cd6e71d25f790e"
   ref_type: "branch"
   ref_name: "ao/psdk-85-unify-ios-ble-compat"
-  run_id: 46277527178
+  run_id: 46278474320
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(psdk_bluetooth_ble): unify iOS and Android BLE"
+  message: "fix(psdk_bluetooth_ble): honor iOS write completion timeout"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T15:17:15Z"
+  created_at: "2026-11-29T15:27:11Z"
