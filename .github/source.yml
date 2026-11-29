@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5eb49679458339cae269d6fbf7e8f0b0f7a9afc8"
+  sha: "8243dc913aa8d16f181260370ab14c13d20408fc"
   ref_type: "branch"
-  ref_name: "feat/cosmos-786-runtime-context-skills"
-  run_id: 46306535767
+  ref_name: "main"
+  run_id: 46307994253
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ai-chat): negotiate versioned runtime context"
+  message: "feat(modelgateway): add categorized AI inference (#790)\n\n* feat(modelgateway): add categorized inference and model settings\n\n* chore(platform-api): regenerate categorized inference client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T20:26:58Z"
+  created_at: "2026-11-29T20:42:24Z"
