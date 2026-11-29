@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a4c7b9d12e4a65f69bedf7183de40680bc6f5e2b"
+  sha: "20c9d185e01d845353613cb5d1f1f21417d96481"
   ref_type: "branch"
-  ref_name: "feat/cosmos-ai-attachments"
-  run_id: 46208538358
+  ref_name: "fix/cosmos-740-assetlink"
+  run_id: 46209846644
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): remove unused retry attachment param"
+  message: "fix(mercury): authorize app studio asset previews"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T00:53:25Z"
+  created_at: "2026-11-29T01:09:49Z"
