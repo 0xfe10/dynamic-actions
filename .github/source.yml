@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "03b6190f61649fcf6bc92c41f3d44ed4f3ed6d6b"
+  sha: "3621d9b546da561764a506774cd47671e075a455"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/device-manual-feedback"
-  run_id: 46287420863
+  ref_name: "main"
+  run_id: 46288725987
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(manuals): share themed list feedback"
+  message: "fix(ios): remove legacy BLE plugin through PSDK upgrade (#622)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T17:03:29Z"
+  created_at: "2026-11-29T17:17:18Z"
