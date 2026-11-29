@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1076c7f508370acb159acc96e68d05a496988c2a"
+  sha: "337bbd6e4973ce7b2f32e2301a6edfc486f8d4ca"
   ref_type: "branch"
   ref_name: "feat/vega-workspace-fullscreen"
-  run_id: 46227628554
+  run_id: 46229081873
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): address workspace fullscreen review findings"
+  message: "fix(vega): keep workspace fullscreen below sticky header"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T05:05:53Z"
+  created_at: "2026-11-29T05:25:53Z"
