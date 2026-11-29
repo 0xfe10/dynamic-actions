@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "87ee27b893d846dcbd234169a3b41768ef1c58e0"
+  sha: "558493270f9c79b0d3308e6b3ad20f6c065ad64c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46248890075
+  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-home-feedback"
+  run_id: 46249699340
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(bluetooth): prevent Android BLE scan deadlock and isolate transport failures (#597)"
+  message: "test(rigel): pump pending home states without settling"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:44:50Z"
+  created_at: "2026-11-29T09:54:52Z"
