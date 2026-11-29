@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "4a7a9bc5cf3217a22fb5bb69dc709af5fbd26f04"
+  sha: "e939b0f8816afcce31791623e6b0d702ca50557c"
   ref_type: "branch"
-  ref_name: "feat/cosmos-ai-attachments"
-  run_id: 46222535368
+  ref_name: "ao/capabilities-catalog/fix/cosmos-735-capabilities-yaml"
+  run_id: 46223513623
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): remove unused relayAttachmentMultipart helper"
+  message: "fix(mercury): defer native catalog table cleanup"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T03:56:04Z"
+  created_at: "2026-11-29T04:09:16Z"
