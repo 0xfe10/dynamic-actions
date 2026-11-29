@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1ac421ca1d62bb8de9fa38b50e283e50cd2189b9"
+  sha: "7595526a64f0cff98ae80c4965c147ff9719a852"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-template-feedback"
-  run_id: 46245701119
+  ref_name: "fix/android-bt-scan-deadlock"
+  run_id: 46246772066
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(mellow): share template browsing feedback states"
+  message: "fix(bluetooth): prevent Android BLE scan deadlock and isolate transport failures"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:05:58Z"
+  created_at: "2026-11-29T09:19:01Z"
