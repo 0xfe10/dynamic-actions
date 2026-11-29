@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "eaac19b55d26a46706e5c2c4be1c382f44b5fa3f"
+  sha: "29031f5f1dd536084cf58e04663ea78bfad4e281"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/creative-sheet-theme"
-  run_id: 46224987307
+  ref_name: "main"
+  run_id: 46227198322
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): back busy spinners over thumbnails"
+  message: "Apply Orion theme roles to creative editor sheets (#588)\n\n* fix(editor): unify creative sheet theme defaults\n\n* fix(editor): prioritize accessible sheet action colors\n\n* fix(editor): resolve creative sheet contrast and feedback\n\n* fix(editor): back busy spinners over thumbnails"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T04:29:16Z"
+  created_at: "2026-11-29T05:00:17Z"
