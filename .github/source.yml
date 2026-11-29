@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "85d1b34917ea5718ae61a0a911ffb036e0da3a03"
+  sha: "782932c9d846c4164f734b2b2800d30998a9b9a0"
   ref_type: "branch"
-  ref_name: "fix/vega-stale-version-id"
-  run_id: 46244731160
+  ref_name: "fix/vega-action-column-alignment"
+  run_id: 46245178067
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): reconcile stale device product versions"
+  message: "fix(vega): require fixed slots in shared action renderers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T08:53:41Z"
+  created_at: "2026-11-29T08:59:44Z"
