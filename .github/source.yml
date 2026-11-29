@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "45f57e9a26365ae4e5c96994cb569e723bfeaa0f"
+  sha: "c19f6900dec0697a60a5fd6d19bcb86bb8679529"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46248583699
+  ref_name: "fix/vega-remove-top-scope-bar"
+  run_id: 46248986640
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Keep Vega row actions in fixed slots (#768)\n\n* fix(vega): keep row actions in fixed slots\n\n* test(vega): drain schema dialog focus restoration\n\n* fix(vega): require fixed slots in shared action renderers"
+  message: "fix(vega): keep request progress above the workspace header"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:40:57Z"
+  created_at: "2026-11-29T09:45:55Z"
