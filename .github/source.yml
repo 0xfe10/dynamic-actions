@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e3e0edbfeba8e7189479cc082d6b2685136d5cd8"
+  sha: "30d47a53a45f70f7c839dfed3243d718cdafb221"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/native-video-theme"
-  run_id: 46228587301
+  ref_name: "ao/editor-audit/fix-embedded-controls"
+  run_id: 46229439776
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(video): theme native tutorial player controls"
+  message: "docs(resources): describe Vega editor index packaging"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T05:18:56Z"
+  created_at: "2026-11-29T05:30:44Z"
