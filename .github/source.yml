@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a5ebf4e75c152a0483db4af80bd61b04f48140ac"
+  sha: "3cb04c9883bebd4ec2414fc3c09600c05e945465"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46288822472
+  ref_name: "fix/release-artifact-multipart"
+  run_id: 46290069238
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep live chat activity visible between steps (#779)"
+  message: "fix(mercury): keep runner multipart routes out of runtime OpenAPI"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T17:18:21Z"
+  created_at: "2026-11-29T17:31:43Z"
