@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "597a8dc809a7ff105c0098345b82c261b11b8e93"
+  sha: "0920822973d76f7be67dba0b0ce6aa9419a442d1"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46226132932
+  run_id: 46227399476
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): compile the Orion capability catalog (#761)\n\n* fix(mercury): compile the Orion capability catalog\n\n* fix(mercury): defer native catalog table cleanup"
+  message: "feat(mercury): add AI chat attachments for gateway v1 (#759)\n\n* feat(mercury): add AI chat attachments for gateway v1\n\nExpose multipart thread attachment uploads on the Platform AI BFF, forward\nattachment descriptors and vision-capable model settings to agent-gateway,\nand add Vega composer upload UX with focused Go/Vitest coverage.\n\nRefs prtmax/cosmos#744, prtmax/cosmos#745\n\n* chore(lyra): format AI chat attachment changes\n\n* fix(mercury): harden AI attachment proxy and Vega upload flow\n\nStream bounded multipart uploads before upstream proxying, preserve gateway attachment error codes and response content-types, resolve model protocol and vision atomically, and keep Vega attachment chips through refetch with upload retry and draft limits.\n\nRefs prtmax/cosmos#744, prtmax/cosmos#745\n\n* fix(cosmos): resolve attachment CI compile and lint failures\n\n* style(vega): format attachment helper tests\n\n* fix(mercury): reuse agent upstream bodies and Vega file input\n\n* fix(vega): import hidden attachment input component\n\n* fix(mercury): align agent model stubs after main rebase\n\n* fix(cosmos): address prtmax-639 attachment review follow-ups\n\n* fix(vega): remove unused attachment import\n\n* fix(cosmos): satisfy staticcheck and Prettier for attachment follow-up\n\n* fix(cosmos): address prtmax-639 final attachment review items\n\n* fix(vega): remove unused retry attachment param\n\n* fix(vega): prettier format use-agent-chat.ts\n\n* fix(cosmos): resolve final attachment review edge cases\n\n* fix(cosmos): address prtmax-639 attachment wire and rollback edge cases\n\n* chore(cosmos): fix attachment CI lint and gofmt\n\n* fix(mercury): remove unused relayAttachmentMultipart helper\n\n* fix(cosmos): finalize attachment overflow and accepted-send rollback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T04:44:57Z"
+  created_at: "2026-11-29T05:02:54Z"
