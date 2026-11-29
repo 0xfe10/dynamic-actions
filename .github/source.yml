@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7be93277bd88e75301b7c8f3192dfe817d7f4d9e"
+  sha: "87ee27b893d846dcbd234169a3b41768ef1c58e0"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-home-feedback"
-  run_id: 46248280910
+  ref_name: "main"
+  run_id: 46248890075
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(breeze): theme home menu feedback against painted surfaces"
+  message: "fix(bluetooth): prevent Android BLE scan deadlock and isolate transport failures (#597)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:37:10Z"
+  created_at: "2026-11-29T09:44:50Z"
