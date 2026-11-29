@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8b1516f573d7bd096dc4d7c16e59a66cbdd436a0"
+  sha: "cf01065963b016f5843771c7f9dcbc55bdcac301"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/mellow-search-fields"
-  run_id: 46299557059
+  ref_name: "main"
+  run_id: 46301712912
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(widgets): share compact Mellow search fields"
+  message: "feat(runtime): migrate App Shell and Printer Catalog to unified offline snapshots (#630)\n\n* feat(runtime): unify offline app shell and printer catalog snapshots\n\n* fix(runtime): recover supported snapshot after downgrade"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T19:12:26Z"
+  created_at: "2026-11-29T19:35:17Z"
