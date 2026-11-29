@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "19b51d20a84d7956722d360f4e483385ff557043"
+  sha: "b494543957e4d355037cb89c4ed637ac0837c3ed"
   ref_type: "branch"
-  ref_name: "chore/cosmos-native-build-v3"
-  run_id: 46267225835
+  ref_name: "main"
+  run_id: 46268766167
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(mercury): enable native build schema v3 with Orion and Runall pins"
+  message: "fix(vega): polish AI chat focus and sandbox status (#776)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T13:23:54Z"
+  created_at: "2026-11-29T13:41:23Z"
