@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "578a8ad1db72d099b0ec4e119ad59a94b17ec4d7"
+  sha: "2542d2841a3cca5bb904987efe61a7095f1e182b"
   ref_type: "branch"
-  ref_name: "feat/template-plaza-picker-esc-print"
-  run_id: 46261412681
+  ref_name: "feat/orion-600-unified-app-shell"
+  run_id: 46261636977
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mellow,rigel_platform): streamline template plaza UX, shared multi-photo picker, and protocol-owned ESC printing"
+  message: "fix(shell): retain Home rank and handle foreground refresh safely"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T12:16:48Z"
+  created_at: "2026-11-29T12:19:24Z"
