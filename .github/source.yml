@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6044c5c63895a0e38d95543baa996c03d360c903"
+  sha: "126e28123c65f72596cfcd11185d2d56871ace3b"
   ref_type: "branch"
-  ref_name: "feat/orion-623-offline-snapshots"
-  run_id: 46296857894
+  ref_name: "main"
+  run_id: 46297277813
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): unify offline app shell and printer catalog snapshots"
+  message: "refactor(ar-photo): rename feature_extraction to ar_photo_engine (#628)\n\nMove the internalized native AR photo plugin to ar_photo_engine and keep\nDart, Android, and iOS channel names aligned."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T18:44:00Z"
+  created_at: "2026-11-29T18:48:25Z"
