@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "528f87cbf9cfd18ea04fb9129f11e74cf9f5c9cb"
+  sha: "3df35705fcc16f90a7a521a58d49d74a24d91280"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/account-page-actions"
-  run_id: 46312632756
+  ref_name: "main"
+  run_id: 46314881161
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(account): use shared account page actions"
+  message: "refactor(account): use shared account page actions (#636)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T21:31:53Z"
+  created_at: "2026-11-29T21:56:10Z"
