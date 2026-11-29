@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8243dc913aa8d16f181260370ab14c13d20408fc"
+  sha: "244a2cce5d03e42556dd7fc17a77f08494975b9f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46307994253
+  ref_name: "feat/cosmos-785-oss-artifacts-rich-media"
+  run_id: 46308855224
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(modelgateway): add categorized AI inference (#790)\n\n* feat(modelgateway): add categorized inference and model settings\n\n* chore(platform-api): regenerate categorized inference client"
+  message: "fix(ai-artifacts): wire scoped production publishing"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T20:42:24Z"
+  created_at: "2026-11-29T20:51:44Z"
