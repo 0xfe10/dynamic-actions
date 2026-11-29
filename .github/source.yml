@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "244a2cce5d03e42556dd7fc17a77f08494975b9f"
+  sha: "bd02755081071b81f894a031387059d6f70f0a38"
   ref_type: "branch"
-  ref_name: "feat/cosmos-785-oss-artifacts-rich-media"
-  run_id: 46308855224
+  ref_name: "main"
+  run_id: 46309410409
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-artifacts): wire scoped production publishing"
+  message: "feat(ai-chat): negotiate versioned runtime context (#793)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T20:51:44Z"
+  created_at: "2026-11-29T20:57:47Z"
