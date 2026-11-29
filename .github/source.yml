@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ca9154afbee97eaab17d1a2ba6d53494ea75df35"
+  sha: "1381fa55925e376c41376a5aefe19db0c1661bb2"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/markdown-theme"
-  run_id: 46272654099
+  ref_name: "main"
+  run_id: 46274686252
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(widgets): pair Markdown colors with painted surfaces"
+  message: "fix(widgets): pair Markdown colors with painted surfaces (#612)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T14:24:42Z"
+  created_at: "2026-11-29T14:46:51Z"
