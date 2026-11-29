@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "def03779bf9e50b1a90c8789a3a42d4e57d6b3e5"
+  sha: "4ad87be2c15c05f330b315f6c0dccde8b59d5a9f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46229949329
+  ref_name: "ao/orion-widgets-theme-audit/fix/native-video-theme"
+  run_id: 46231011828
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(bluetooth): restore Android BLE GATT printer discovery (#590)"
+  message: "test(video): verify tutorial overlay contrast over media"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T05:37:37Z"
+  created_at: "2026-11-29T05:52:47Z"
