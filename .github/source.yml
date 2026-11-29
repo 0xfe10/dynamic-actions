@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ca698f6a6c261a2a5e48434933c83c0f04b9ef10"
+  sha: "8c05cc61db9c2fa5b22704b9c913e423a995d16d"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46282131940
+  run_id: 46283046587
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ios): pin ali_auth and use mirrored OpenCV (#617)"
+  message: "feat(mellow,rigel_platform): streamline template plaza UX, shared multi-photo picker, and protocol-owned ESC printing (#606)\n\n* feat(mellow,rigel_platform): streamline template plaza UX, shared multi-photo picker, and protocol-owned ESC printing\n\n* fix(mellow): default print preview to monochrome and remove model-specific unsupported copy\n\n* fix(mellow): use semantic surface alpha tokens for tag bar fade mask"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T16:07:10Z"
+  created_at: "2026-11-29T16:16:22Z"
