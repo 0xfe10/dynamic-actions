@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a4f31b192ce993eac467ed2690dc430521ef3554"
+  sha: "1ac421ca1d62bb8de9fa38b50e283e50cd2189b9"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46244961151
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-template-feedback"
+  run_id: 46245701119
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Use shared feedback states in the Mellow print library (#594)\n\n* refactor(mellow): share print library feedback states\n\n* fix(mellow): preserve compact library retry actions"
+  message: "refactor(mellow): share template browsing feedback states"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T08:56:42Z"
+  created_at: "2026-11-29T09:05:58Z"
