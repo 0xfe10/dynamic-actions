@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "578674f17841089e77a1445d8064a4f5f0a28d8f"
+  sha: "45f57e9a26365ae4e5c96994cb569e723bfeaa0f"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46246955579
+  run_id: 46248583699
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): reconcile stale device product versions (#769)"
+  message: "Keep Vega row actions in fixed slots (#768)\n\n* fix(vega): keep row actions in fixed slots\n\n* test(vega): drain schema dialog focus restoration\n\n* fix(vega): require fixed slots in shared action renderers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:21:10Z"
+  created_at: "2026-11-29T09:40:57Z"
