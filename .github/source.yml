@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3eaa5d13ea5f20259bf26d20537050cbcf7bce2e"
+  sha: "63c4945947dc408e033da9f95ef0db3b945f521b"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/cutout-theme"
-  run_id: 46214701217
+  ref_name: "ao/capabilities-catalog/refactor/orion-retire-runtime-registration"
+  run_id: 46214920711
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): keep small cutout mask dabs visible"
+  message: "refactor(rigel-build): scope capabilities to Rigel"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T02:12:37Z"
+  created_at: "2026-11-29T02:15:26Z"
