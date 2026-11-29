@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2955285b1e58a24b4ccbe278d2e5acd95f04a6d4"
+  sha: "2b636dc7dc43c28a879982f44ff091f4bca77d05"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/creative-sheet-theme"
-  run_id: 46222579935
+  ref_name: "ao/editor-audit/fix-embedded-controls"
+  run_id: 46224621590
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): resolve creative sheet contrast and feedback"
+  message: "fix(editor): restore visible and usable editor controls"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T03:56:39Z"
+  created_at: "2026-11-29T04:24:11Z"
