@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f003ebee6e1ff6a6cadcd44b5a6607387b0eed3b"
+  sha: "d2419eca5eb956c785ab21306b6d20c0e7f10bcf"
   ref_type: "branch"
   ref_name: "feat/template-plaza-picker-esc-print"
-  run_id: 46280792398
+  run_id: 46280991767
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): default print preview to monochrome and remove model-specific unsupported copy"
+  message: "fix(mellow): use semantic surface alpha tokens for tag bar fade mask"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T15:52:15Z"
+  created_at: "2026-11-29T15:54:28Z"
