@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5759cf4da585e0a47c52ade27ece6a7f477cf591"
+  sha: "60a6453a3bceddba3116f40f9f9d9a4e17f62d9d"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/avatar-progress-theme"
-  run_id: 46309450957
+  ref_name: "main"
+  run_id: 46310810863
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(account): keep avatar update progress readable"
+  message: "feat(device_management,mellow): use cached printer capabilities in print preview (#634)\n\n* feat(device_management,mellow): drive print preview from printer capabilities\n\n* fix(print-preview): gate inkjet and HD settings by adapter support"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T20:58:21Z"
+  created_at: "2026-11-29T21:12:25Z"
