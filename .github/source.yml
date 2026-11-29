@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "29d11ce256f00373f17e4ab18416e859ec39eee1"
+  sha: "a495bc32cd904b0abb4ca729a7a80fe45b30bd05"
   ref_type: "branch"
-  ref_name: "feat/vega-workspace-fullscreen"
-  run_id: 46241403643
+  ref_name: "main"
+  run_id: 46242719778
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(vega): reuse mobile drawer flag in fullscreen e2e block"
+  message: "fix(mercury): relay validated PDF attachments as application/pdf (#766)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T08:11:31Z"
+  created_at: "2026-11-29T08:28:03Z"
