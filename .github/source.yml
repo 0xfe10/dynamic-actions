@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "6ee83c979fe5f2840e17fabb9ff5df3a5059a6f7"
+  sha: "31901bcb4310bc2ae0102767c62c982ee6e97719"
   ref_type: "branch"
-  ref_name: "feat/offline-datasets-781"
-  run_id: 46295433131
+  ref_name: "feat/categorized-model-inference"
+  run_id: 46297624582
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(platform): unify offline Runtime datasets and seed freezing"
+  message: "chore(platform-api): regenerate categorized inference client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T18:28:53Z"
+  created_at: "2026-11-29T18:52:06Z"
