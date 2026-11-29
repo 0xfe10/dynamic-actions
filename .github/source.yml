@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8c05cc61db9c2fa5b22704b9c913e423a995d16d"
+  sha: "662117cd3fd3270e3a4003c4714ce466815752b9"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46283046587
+  run_id: 46284277705
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mellow,rigel_platform): streamline template plaza UX, shared multi-photo picker, and protocol-owned ESC printing (#606)\n\n* feat(mellow,rigel_platform): streamline template plaza UX, shared multi-photo picker, and protocol-owned ESC printing\n\n* fix(mellow): default print preview to monochrome and remove model-specific unsupported copy\n\n* fix(mellow): use semantic surface alpha tokens for tag bar fade mask"
+  message: "refactor(widgets): share support choice chips (#618)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T16:16:22Z"
+  created_at: "2026-11-29T16:29:29Z"
