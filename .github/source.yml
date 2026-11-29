@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c2c85d70d8c84bab381195630a77f4fe3088a0ca"
+  sha: "72a25111a6260fb5849c185b6f1e60459f05e31e"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/document-print-feedback"
-  run_id: 46257206891
+  ref_name: "main"
+  run_id: 46257473896
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): verify feedback against the painted document card"
+  message: "Redesign Developer Center and floating developer tools (#602)\n\n* feat(developer): redesign Orion developer tools\n\n* fix(developer): localize runtime sync announcement"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T11:26:08Z"
+  created_at: "2026-11-29T11:29:36Z"
