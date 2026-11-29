@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fb40befe1578540cddcf1a3d676e9a9151f5b605"
+  sha: "766397ab9ba79646980b61a5c2cf5ce2309f52c4"
   ref_type: "branch"
-  ref_name: "feat/vega-workspace-fullscreen"
-  run_id: 46231497981
+  ref_name: "fix/cosmos-744-b17-attachment-validation"
+  run_id: 46232155042
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): workspace fullscreen overlay stacking and escape handling"
+  message: "fix(ai-chat): validate attachment names and content"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T06:00:12Z"
+  created_at: "2026-11-29T06:08:48Z"
