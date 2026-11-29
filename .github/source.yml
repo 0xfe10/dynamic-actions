@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ff14ce4ef1ed2fdb27347a215acb96d3e92e8bcd"
+  sha: "85d1b34917ea5718ae61a0a911ffb036e0da3a03"
   ref_type: "branch"
-  ref_name: "fix/vega-action-column-alignment"
-  run_id: 46244511841
+  ref_name: "fix/vega-stale-version-id"
+  run_id: 46244731160
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(vega): drain schema dialog focus restoration"
+  message: "fix(vega): reconcile stale device product versions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T08:50:48Z"
+  created_at: "2026-11-29T08:53:41Z"
