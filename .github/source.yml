@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b1089509db3c087a676e1ec0b178d0787c01e1c4"
+  sha: "528f87cbf9cfd18ea04fb9129f11e74cf9f5c9cb"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46311947060
+  ref_name: "ao/orion-widgets-theme-audit/refactor/account-page-actions"
+  run_id: 46312632756
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(account): keep avatar update progress readable (#635)"
+  message: "refactor(account): use shared account page actions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T21:24:37Z"
+  created_at: "2026-11-29T21:31:53Z"
