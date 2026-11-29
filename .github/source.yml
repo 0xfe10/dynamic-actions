@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fed0175a9ed43fb35af894a76e1b9709f87cf969"
+  sha: "ff14ce4ef1ed2fdb27347a215acb96d3e92e8bcd"
   ref_type: "branch"
-  ref_name: "feat/vega-workspace-fullscreen"
-  run_id: 46244110430
+  ref_name: "fix/vega-action-column-alignment"
+  run_id: 46244511841
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): use openedLabelMobileDrawer in fullscreen mobile e2e"
+  message: "test(vega): drain schema dialog focus restoration"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T08:45:44Z"
+  created_at: "2026-11-29T08:50:48Z"
