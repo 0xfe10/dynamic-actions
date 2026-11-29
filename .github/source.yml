@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7ab02c09c455cc3d359de0006ae463315a6829b5"
+  sha: "9d00b20bb1c5738bdfc8854a619b7281eccd3e7d"
   ref_type: "branch"
-  ref_name: "feat/template-plaza-media-cache"
-  run_id: 46247611345
+  ref_name: "main"
+  run_id: 46247802923
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(template-plaza): share the remote media cache for creative assets"
+  message: "refactor(mellow): share template browsing feedback states (#595)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:29:11Z"
+  created_at: "2026-11-29T09:31:23Z"
