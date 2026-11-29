@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "73a3e4b9424f4a60e26c852866141ecde10813f8"
+  sha: "f531b7bf3f830da95dc204d9bd6f8dc54467c216"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/shell-theme"
-  run_id: 46205769392
+  ref_name: "main"
+  run_id: 46207594111
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(shell): keep status contrast while scrolling"
+  message: "Apply Orion colors to photo editing controls (#581)\n\n* fix(editor): apply semantic colors to photo tools\n\n* fix(editor): preserve tool contrast and crop icon styling\n\n* fix(editor): tint photo tool icons for dark surfaces\n\n* fix(crop): preserve caller-provided action icons"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T00:18:55Z"
+  created_at: "2026-11-29T00:41:39Z"
