@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "30d47a53a45f70f7c839dfed3243d718cdafb221"
+  sha: "def03779bf9e50b1a90c8789a3a42d4e57d6b3e5"
   ref_type: "branch"
-  ref_name: "ao/editor-audit/fix-embedded-controls"
-  run_id: 46229439776
+  ref_name: "main"
+  run_id: 46229949329
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "docs(resources): describe Vega editor index packaging"
+  message: "feat(bluetooth): restore Android BLE GATT printer discovery (#590)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T05:30:44Z"
+  created_at: "2026-11-29T05:37:37Z"
