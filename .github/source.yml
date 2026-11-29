@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9fbb8ec05caf497acde122a7440164f26b0eb01a"
+  sha: "03b6190f61649fcf6bc92c41f3d44ed4f3ed6d6b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46286706819
+  ref_name: "ao/orion-widgets-theme-audit/refactor/device-manual-feedback"
+  run_id: 46287420863
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(account): reuse shared Breeze profile rows (#621)"
+  message: "refactor(manuals): share themed list feedback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T16:55:45Z"
+  created_at: "2026-11-29T17:03:29Z"
