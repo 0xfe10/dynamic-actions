@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c19f6900dec0697a60a5fd6d19bcb86bb8679529"
+  sha: "ae93962200193eb9e95ae82583f74c74ccf73c99"
   ref_type: "branch"
-  ref_name: "fix/vega-remove-top-scope-bar"
-  run_id: 46248986640
+  ref_name: "ao/vega-ai-chat-permalink-history-panel/feat/vega-chat-routing"
+  run_id: 46250015967
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep request progress above the workspace header"
+  message: "feat(vega): add AI chat permalinks and responsive history"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:45:55Z"
+  created_at: "2026-11-29T09:59:00Z"
