@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "da1205c54ad941f469381aa9977b838fa31060c5"
+  sha: "862494a09543711e8d2ec1f95e0c4a03ad61f150"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/cutout-theme"
-  run_id: 46208174744
+  ref_name: "main"
+  run_id: 46209769857
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): apply active theme colors to cutout controls"
+  message: "Apply the active Orion palette to the app shell (#586)\n\n* fix(shell): inherit the active Orion theme\n\n* fix(shell): satisfy appearance fixture lint\n\n* fix(shell): preserve action contrast and navigation palette\n\n* fix(shell): maximize status bar icon contrast\n\n* fix(shell): keep status contrast while scrolling"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T00:48:55Z"
+  created_at: "2026-11-29T01:08:52Z"
