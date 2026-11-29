@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dfeafca9872f47bb9d88da69cb3cedce631197c2"
+  sha: "9fbb8ec05caf497acde122a7440164f26b0eb01a"
   ref_type: "branch"
-  ref_name: "fix/orion-613-psdk-ble"
-  run_id: 46286079735
+  ref_name: "main"
+  run_id: 46286706819
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ios): remove legacy BLE plugin through PSDK upgrade"
+  message: "refactor(account): reuse shared Breeze profile rows (#621)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T16:48:55Z"
+  created_at: "2026-11-29T16:55:45Z"
