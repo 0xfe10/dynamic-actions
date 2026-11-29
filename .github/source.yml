@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6fcdc53449938098bc44ce7cac363693ea4e958b"
+  sha: "7281094f65643d0c9d2b169fd2950860b9d61957"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46259079529
+  ref_name: "ao/orion-widgets-theme-audit/fix/scan-print-feedback"
+  run_id: 46259802407
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Keep document print feedback readable across themes (#603)\n\n* fix(print): share readable document preview feedback\n\n* fix(print): verify feedback against the painted document card"
+  message: "fix(mellow): share readable scan print feedback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T11:49:01Z"
+  created_at: "2026-11-29T11:58:03Z"
