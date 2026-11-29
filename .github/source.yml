@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "662117cd3fd3270e3a4003c4714ce466815752b9"
+  sha: "f812c3c72e607382437b95b6334df16fa005bf7f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46284277705
+  ref_name: "ao/orion-widgets-theme-audit/refactor/breeze-profile-rows"
+  run_id: 46284783093
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(widgets): share support choice chips (#618)"
+  message: "refactor(account): reuse shared Breeze profile rows"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T16:29:29Z"
+  created_at: "2026-11-29T16:34:47Z"
