@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "17a32c71502d28a40be200b6c5c7a84fd2ab1239"
+  sha: "ac5fb9ae13d9a8c83a59d8907f3da35fbe1f2cb2"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46296248014
+  ref_name: "ao/orion-widgets-theme-audit/fix/tutorial-thumbnail-theme"
+  run_id: 46296787756
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(tutorials): share themed list feedback (#627)"
+  message: "fix(tutorials): keep Mellow cover overlays readable"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T18:37:14Z"
+  created_at: "2026-11-29T18:43:02Z"
