@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3cb04c9883bebd4ec2414fc3c09600c05e945465"
+  sha: "03667483e8d3adc9a3fe8cc7f4f7375d939a7737"
   ref_type: "branch"
-  ref_name: "fix/release-artifact-multipart"
-  run_id: 46290069238
+  ref_name: "main"
+  run_id: 46293225973
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): keep runner multipart routes out of runtime OpenAPI"
+  message: "fix(mercury): support multipart release artifact uploads\n\n* fix(mercury): support multipart release artifact uploads\n\n* fix(mercury): release the run lock before signing upload parts\n\n* fix(mercury): keep runner multipart routes out of runtime OpenAPI"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T17:31:43Z"
+  created_at: "2026-11-29T18:05:40Z"
