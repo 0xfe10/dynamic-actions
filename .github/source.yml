@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2628fe953799b2cac7ccf495f9c5bce7ba707884"
+  sha: "f16b75f0d4fce07d8324cd008dab6f0ad2ddfa32"
   ref_type: "branch"
-  ref_name: "feat/orion-dev-center-p2-f1-i18n"
-  run_id: 46255088817
+  ref_name: "ao/orion-widgets-theme-audit/fix/document-print-feedback"
+  run_id: 46255522818
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(developer): localize runtime sync announcement"
+  message: "fix(print): share readable document preview feedback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T11:00:58Z"
+  created_at: "2026-11-29T11:06:17Z"
