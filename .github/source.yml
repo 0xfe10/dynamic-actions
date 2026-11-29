@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ae93962200193eb9e95ae82583f74c74ccf73c99"
+  sha: "4fa9c5d005afd656287a10c75db152552083fe2f"
   ref_type: "branch"
-  ref_name: "ao/vega-ai-chat-permalink-history-panel/feat/vega-chat-routing"
-  run_id: 46250015967
+  ref_name: "main"
+  run_id: 46251909277
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): add AI chat permalinks and responsive history"
+  message: "fix(vega): keep request progress above the workspace header (#770)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T09:59:00Z"
+  created_at: "2026-11-29T10:22:04Z"
