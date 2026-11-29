@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9c4e16d6cde17875d550753f4f2b59f797ecf056"
+  sha: "c18c702ddba60efaa22745a3c4c5f40f2e699257"
   ref_type: "branch"
-  ref_name: "feat/orion-620-dynamic-print-preview"
-  run_id: 46305860141
+  ref_name: "ao/orion-widgets-theme-audit/refactor/banner-media-theme"
+  run_id: 46306193292
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(device_management,mellow): drive print preview from printer capabilities"
+  message: "fix(widgets): narrow banner media imports"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-29T20:19:42Z"
+  created_at: "2026-11-29T20:23:15Z"
