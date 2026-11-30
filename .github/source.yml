@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "44354c3e097b3fa4ae48b5ddc7294bf230ba89a9"
+  sha: "ede6a952a44754309c87e24fdb407f1a534e5e1c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46338680034
+  ref_name: "ao/orion-widgets-theme-audit/refactor/mellow-library-name-dialogs"
+  run_id: 46339238948
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(library): use shared draft rename controls (#641)"
+  message: "refactor(library): share themed draft and folder name dialogs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T02:05:28Z"
+  created_at: "2026-11-30T02:10:46Z"
