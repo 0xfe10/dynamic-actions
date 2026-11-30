@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0a8cc41e463f25bcd1f8fc09f2493ececa356632"
+  sha: "49c03412d25bb5d46a9f743a589337b3248f646a"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/template-sign-in-dialog-theme"
-  run_id: 46370026468
+  ref_name: "main"
+  run_id: 46374834221
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(dialogs): share readable Template Plaza sign-in prompts"
+  message: "refactor(dialogs): share readable Template Plaza sign-in prompts (#663)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T06:57:08Z"
+  created_at: "2026-11-30T07:35:20Z"
