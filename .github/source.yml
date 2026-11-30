@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ecbcd33d794dafe7a4acbae5cdc8a7ad1eeb5899"
+  sha: "520d69376ff45d188f0d00a13b26dc2c8e6492ef"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46427704276
+  run_id: 46436807402
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): collapse finished chat execution traces (#802)"
+  message: "feat(ai-chat): support mid-turn steering (#801)\n\n* feat(ai-chat): support mid-turn steering\n\n* fix(ai-chat): abort pending steering when stopped"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T13:22:38Z"
+  created_at: "2026-11-30T14:15:03Z"
