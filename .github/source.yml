@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4fb38e24b95a3bc30f261c43788bfef439729021"
+  sha: "c92fb0b65b832938ac8ec86be4c3b049156400d2"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/infinite-canvas-color-guard"
-  run_id: 46441993685
+  ref_name: "ao/printer-connectivity/device-and-wifi"
+  run_id: 46442580161
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(theme): guard Infinite Canvas color construction"
+  message: "feat(devices): restore printer connection flows and monitor link loss"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T14:42:56Z"
+  created_at: "2026-11-30T14:46:11Z"
