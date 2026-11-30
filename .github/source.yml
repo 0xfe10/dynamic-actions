@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8bb7ef55323b19d2645295c4e81245e47c4e8b34"
+  sha: "4fb38e24b95a3bc30f261c43788bfef439729021"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46441310605
+  ref_name: "ao/orion-widgets-theme-audit/fix/infinite-canvas-color-guard"
+  run_id: 46441993685
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(theme): guard Rigel platform color construction (#686)"
+  message: "fix(theme): guard Infinite Canvas color construction"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T14:39:09Z"
+  created_at: "2026-11-30T14:42:56Z"
