@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3ef91b73c474c77bb79217d3422c774807af2b7c"
+  sha: "eb73b233e89222cfc9849536632901b4dc0db7a3"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46391462046
+  ref_name: "ao/orion-widgets-theme-audit/refactor/compliance-export-preview"
+  run_id: 46391651248
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): support Z11 BLE-assisted Wi-Fi provisioning, STA-to-AP switch, and sublimation Wi-Fi printing (#670)\n\n* fix(devices): support Z11 BLE-assisted Wi-Fi provisioning, STA-to-AP switch, and sublimation Wi-Fi printing\n\n* refactor(wifi): delegate Wi-Fi mode switching to PSDK and add bidirectional switch confirmation prompts\n\n* chore(wifi): pin merged psdk main, format Dart files, and update rigel Wi-Fi tests"
+  message: "refactor(compliance): share themed export previews"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T09:32:32Z"
+  created_at: "2026-11-30T09:33:39Z"
