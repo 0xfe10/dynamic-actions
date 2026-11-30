@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2446b332ddb228a4390e26d440b192657fa26b7b"
+  sha: "5ffe12c761df17bf34d14bed24d02b9141d4fa9b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46426883259
+  ref_name: "ao/orion-widgets-theme-audit/fix/feature-library-color-guard"
+  run_id: 46427253825
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(theme): guard image processing and color utilities (#680)"
+  message: "fix(theme): guard semantic colors in feature libraries"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T13:17:30Z"
+  created_at: "2026-11-30T13:19:57Z"
