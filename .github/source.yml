@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "37a3d77674b2eb7cf7060d550b4e74c67e54c3a4"
+  sha: "0ae0c12873ef387c5d317d3ac4aba9690f416410"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46499724593
+  ref_name: "fix/qa-01-auth-consent"
+  run_id: 46502873047
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(alphix): release Android ONNX sessions between cutouts (#709)"
+  message: "fix(auth): allow unchecked sign-in attempts to open consent"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T19:51:15Z"
+  created_at: "2026-11-30T20:08:52Z"
