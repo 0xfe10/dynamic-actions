@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3d5f97c67aa9e6144e72998ed8e98aa38fdc39e5"
+  sha: "3ef91b73c474c77bb79217d3422c774807af2b7c"
   ref_type: "branch"
-  ref_name: "fix/z11-wifi-ble-provisioning"
-  run_id: 46390955135
+  ref_name: "main"
+  run_id: 46391462046
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(wifi): pin merged psdk main, format Dart files, and update rigel Wi-Fi tests"
+  message: "fix(devices): support Z11 BLE-assisted Wi-Fi provisioning, STA-to-AP switch, and sublimation Wi-Fi printing (#670)\n\n* fix(devices): support Z11 BLE-assisted Wi-Fi provisioning, STA-to-AP switch, and sublimation Wi-Fi printing\n\n* refactor(wifi): delegate Wi-Fi mode switching to PSDK and add bidirectional switch confirmation prompts\n\n* chore(wifi): pin merged psdk main, format Dart files, and update rigel Wi-Fi tests"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T09:29:28Z"
+  created_at: "2026-11-30T09:32:32Z"
