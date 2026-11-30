@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ba4d225266cbb40b88ba31b48d18df5eb3ff26e0"
+  sha: "55f956ebfaf619b7a4de7a8900a9196381a0ccf4"
   ref_type: "branch"
   ref_name: "fix/orion-657-logging"
-  run_id: 46353293739
+  run_id: 46355812800
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(logging): consolidate Orion developer diagnostics"
+  message: "fix(checks): keep Flutter test concurrency configurable"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T04:26:54Z"
+  created_at: "2026-11-30T04:51:04Z"
