@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "853794ed1606a9deb78e4348b7d4e0261ea033a8"
+  sha: "8bb7ef55323b19d2645295c4e81245e47c4e8b34"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46439698687
+  run_id: 46441310605
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): rebuild help center and polish feedback flows (#685)"
+  message: "fix(theme): guard Rigel platform color construction (#686)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T14:30:39Z"
+  created_at: "2026-11-30T14:39:09Z"
