@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d089739b2f48ca2e69517c3cafbd3bc9dc9ed38c"
+  sha: "56b88e9778f62017e5136aa0b0d400e3d62d09b7"
   ref_type: "branch"
-  ref_name: "fix/runtime-ar-photo-links"
-  run_id: 46534098000
+  ref_name: "fix/qa-04-creative-catalog"
+  run_id: 46535830561
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin the AR photo guidance client"
+  message: "fix(creative): restore app regions and report capability errors"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T23:10:17Z"
+  created_at: "2026-11-30T23:21:27Z"
