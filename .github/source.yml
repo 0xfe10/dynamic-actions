@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b85e7c3663b9310fd9cb87959097dfecd13e9989"
+  sha: "b1cae5aafb4efb996d8866b749def78ca67fc67a"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46513095949
+  run_id: 46517676325
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): clarify tutorial cover and upload digest validation (#807)"
+  message: "fix(vega): restore Studio feedback replies (#808)\n\nRefs prtmax/orion#701."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T21:06:15Z"
+  created_at: "2026-11-30T21:31:59Z"
