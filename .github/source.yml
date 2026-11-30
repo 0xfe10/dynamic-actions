@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a50d7207ef7a505dff7067b158d1dc321c43287a"
+  sha: "a3f088440c143b4946d6b739be325071e9c7cc63"
   ref_type: "branch"
   ref_name: "ao/asset-redirects/fix/unified-asset-delivery"
-  run_id: 46344399483
+  run_id: 46347796573
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(assetlink): unify Platform asset delivery"
+  message: "fix(assetlink): align integration tests with redirect and migration contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T03:01:24Z"
+  created_at: "2026-11-30T03:33:33Z"
