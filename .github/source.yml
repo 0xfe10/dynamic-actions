@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ecfa6911c710ddb5abb7600596ad80fad302ba56"
+  sha: "128693d96123621fc12f5d93d1c117df63dd5823"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46436284683
+  ref_name: "ao/orion-widgets-theme-audit/fix/platform-library-color-guard"
+  run_id: 46437146374
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(theme): guard semantic colors in core libraries (#682)"
+  message: "fix(theme): guard Rigel platform color construction"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T14:12:10Z"
+  created_at: "2026-11-30T14:16:48Z"
