@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/guestkey"
   repository_id: 951994158
-  sha: "5553af74012e14636cc2bb9f2224241763348df1"
+  sha: "edd3fbd39e0f705a9c174c9b5df9a494bb807a56"
   ref_type: "tag"
-  ref_name: "v0.0.81"
-  run_id: 42804431705
+  ref_name: "v0.0.82"
+  run_id: 46376576340
   run_attempt: 1
   workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): adopt kangumi source_context image tagging and repository packages"
-  authors: ["0xfe10"]
+  message: "fix(pdd): prevent duplicate recharge orders and clarify payment results"
+  authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-11-10T11:04:41Z"
+  created_at: "2026-11-30T07:49:11Z"
