@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c92fb0b65b832938ac8ec86be4c3b049156400d2"
+  sha: "57d41e6b9e97f7c00d7602c6c8ac1bafbfbab661"
   ref_type: "branch"
   ref_name: "ao/printer-connectivity/device-and-wifi"
-  run_id: 46442580161
+  run_id: 46443753894
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(devices): restore printer connection flows and monitor link loss"
+  message: "test(devices): verify hotspot cleanup after socket EOF"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T14:46:11Z"
+  created_at: "2026-11-30T14:52:31Z"
