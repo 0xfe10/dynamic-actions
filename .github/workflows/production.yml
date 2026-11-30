@@ -1,0 +1,82 @@
+name: "[moar] Production"
+
+on:
+  push:
+    tags:
+      - "v*-moar"
+
+env:
+  DOCKER_REGISTRY: ghcr.io
+  DOCKER_REGISTRY_ALI: crpi-uhy920dintikwpn3.cn-shenzhen.personal.cr.aliyuncs.com
+
+permissions:
+  actions: write
+  contents: read
+  packages: write
+
+jobs:
+  build-app:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Checkout
+        id: checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/moar
+          token: "${{ secrets.GH_TOKEN_0XFE10 }}"
+          source_context: "true"
+          image_name: moar
+          acr_namespace: coohub
+
+      - name: Docker login
+        uses: docker/login-action@v3
+        with:
+          username: "0xfe10"
+          password: ${{ secrets.GH_TOKEN_0XFE10 }}
+          registry: ${{ env.DOCKER_REGISTRY }}
+
+      - name: Docker login (Aliyun)
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.CR_ALI_USERNAME_JOECHOW }}
+          password: ${{ secrets.CR_ALI_PASSWORD_JOECHOW }}
+          registry: ${{ env.DOCKER_REGISTRY_ALI }}
+
+      - name: Set up QEMU
+        uses: docker/setup-qemu-action@v3
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build and push docker image
+        uses: docker/build-push-action@v6
+        with:
+          push: true
+          provenance: mode=min
+          sbom: false
+          context: .
+          file: Dockerfile
+          platforms: linux/amd64
+          build-args: |
+            VERSION=${{ env.SOURCE_TAG }}
+          tags: ${{ steps.checkout.outputs.ghcr_tags }}
+          labels: ${{ steps.checkout.outputs.oci_labels }}
+          annotations: index:org.opencontainers.image.source=${{ steps.checkout.outputs.oci_source }}
+
+      - name: Push to Aliyun ACR (with retry)
+        uses: nick-fields/retry@v3
+        with:
+          timeout_minutes: 10
+          max_attempts: 5
+          retry_wait_seconds: 30
+          command: |
+            docker pull ${{ steps.checkout.outputs.ghcr_sha }}
+            docker tag ${{ steps.checkout.outputs.ghcr_sha }} ${{ steps.checkout.outputs.ali_image }}:${{ env.SOURCE_TAG }}
+            docker tag ${{ steps.checkout.outputs.ghcr_sha }} ${{ steps.checkout.outputs.ali_sha }}
+            docker tag ${{ steps.checkout.outputs.ghcr_sha }} ${{ steps.checkout.outputs.ali_latest }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_image }}:${{ env.SOURCE_TAG }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_sha }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_latest }}
