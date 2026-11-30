@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ac5f3d682477d16bab19b8cbd0fc963956060009"
+  sha: "28d41efcc63e6f1eb66a0509a90a27d30075a18f"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46348736105
+  run_id: 46351305185
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(releasebuild): report actionable native build failures (#796)"
+  message: "Unify Platform asset delivery with OSS redirects (#797)\n\n* feat(assetlink): unify Platform asset delivery\n\n* fix(assetlink): align integration tests with redirect and migration contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T03:42:39Z"
+  created_at: "2026-11-30T04:08:25Z"
