@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0a245b82ce8103476c39a9545f107e0cd0d3b4df"
+  sha: "8e0aabeea334ec40cf4bfc40f22384114b477ed8"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 46445118436
+  ref_name: "ao/manuals-videos-drafts/mellow-support-and-drafts"
+  run_id: 46446815234
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): retain Flutter analysis coverage"
+  message: "chore(orion): merge main into support and drafts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T14:59:55Z"
+  created_at: "2026-11-30T15:08:45Z"
