@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5bc766490522f9adeeb5f29ee1d2c1e903b67b7e"
+  sha: "84a4a113e6045a694648631ac1499c445e06d95c"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/breeze-template-detail-theme"
-  run_id: 46357170870
+  ref_name: "main"
+  run_id: 46358911531
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(templates): unify Breeze template detail theme"
+  message: "Consolidate Orion developer logging (#659)\n\n* fix(logging): consolidate Orion developer diagnostics\n\n* fix(checks): keep Flutter test concurrency configurable"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T05:05:18Z"
+  created_at: "2026-11-30T05:20:33Z"
