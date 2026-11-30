@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "370b039fdb646294b78468b3038f6cf9c0b55e0b"
+  sha: "7ab703857d9412c13c361fe620b83fa1ba0a7cad"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46501468233
+  ref_name: "ao/mercury-qa-fixes/mercury-qa-03"
+  run_id: 46501960061
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): align steered turn alert expectation (#804)"
+  message: "chore(mercury): merge main for QA-03 verification"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T20:01:14Z"
+  created_at: "2026-11-30T20:03:48Z"
