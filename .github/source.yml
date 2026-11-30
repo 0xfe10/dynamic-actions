@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8f2d1bdd3bb9fd1f116aa547d6fa03b37f09449b"
+  sha: "3524a5adfb5262517c8e9e094a6d6eeb3877ce4c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46455352158
+  ref_name: "ao/orion-widgets-theme-audit/fix/labeledit-color-guard"
+  run_id: 46456559517
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Restore device connection flows and monitor printer link loss (#688)\n\n* feat(devices): restore printer connection flows and monitor link loss\n\n* test(devices): verify hotspot cleanup after socket EOF\n\n* feat(devices): make router Wi-Fi scanning replaceable\n\n* fix(devices): settle router scan progress promptly\n\n* fix(devices): satisfy router scan guard lint"
+  message: "fix(theme): guard LabelEdit document color construction"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T15:52:54Z"
+  created_at: "2026-11-30T15:59:27Z"
