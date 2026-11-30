@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fa26fed588e4457d53075b10a6478a71f3672192"
+  sha: "6d2eace8427ab954550bdf286835b38e003ce091"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/mellow-feedback-compose-actions"
-  run_id: 46375851912
+  ref_name: "refactor/cosmos-798-orion-platform-url"
+  run_id: 46376483638
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(feedback): theme Mellow compose actions and discard"
+  message: "refactor(rigel-build): require origin-only COSMOS_PLATFORM_URL\n\nReject any COSMOS_PLATFORM_URL path, including /api/v1/platform, and append\nthat prefix when building Platform API endpoints."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T07:43:03Z"
+  created_at: "2026-11-30T07:47:59Z"
