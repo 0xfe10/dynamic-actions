@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "964d859c2eca4b92fbb501c8c68f6d09c9e5a803"
+  sha: "538165982097b49010961349787ae36457d914a7"
   ref_type: "branch"
-  ref_name: "fix/qa-01-auth-consent"
-  run_id: 46508078823
+  ref_name: "main"
+  run_id: 46509615939
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): resolve main overlap in consent tests"
+  message: "fix(template-plaza): open native label templates in the editor (#712)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T20:37:32Z"
+  created_at: "2026-11-30T20:46:36Z"
