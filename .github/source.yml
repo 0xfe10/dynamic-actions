@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2659b7d4afae0b34599aa6e576dc0fb77fa1d342"
+  sha: "44354c3e097b3fa4ae48b5ddc7294bf230ba89a9"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/mellow-draft-rename-theme"
-  run_id: 46336184210
+  ref_name: "main"
+  run_id: 46338680034
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(library): use shared draft rename controls"
+  message: "refactor(library): use shared draft rename controls (#641)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T01:40:09Z"
+  created_at: "2026-11-30T02:05:28Z"
