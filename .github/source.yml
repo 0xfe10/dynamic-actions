@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c972c20cde78b2b79d1224a164d181e3b2c0c2d5"
+  sha: "d762eaf91283312bf998ac4db14ff49f7e10e264"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/refactor/mellow-template-preview-theme"
-  run_id: 46360632990
+  ref_name: "main"
+  run_id: 46364108992
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(templates): unify Mellow template preview theme"
+  message: "refactor(templates): unify Mellow template preview theme (#661)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T05:35:54Z"
+  created_at: "2026-11-30T06:07:23Z"
