@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "56b88e9778f62017e5136aa0b0d400e3d62d09b7"
+  sha: "2c5774050817188530fbbe8f9ed0e1354966cc45"
   ref_type: "branch"
-  ref_name: "fix/qa-04-creative-catalog"
-  run_id: 46535830561
+  ref_name: "ao/downloads-chat-fixes/fix-qa-10"
+  run_id: 46537678000
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative): restore app regions and report capability errors"
+  message: "fix(appupdate): reject mixed-case private download paths"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T23:21:27Z"
+  created_at: "2026-11-30T23:33:53Z"
