@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "6b1207bae270e6ae1667b2578fc64f54ee96f642"
+  sha: "ef7c4bbce3e075adac153ee729d51e2fa835dd42"
   ref_type: "branch"
-  ref_name: "fix/qa02-app-user-rbac"
-  run_id: 46519515123
+  ref_name: "fix/runtime-ar-photo-links"
+  run_id: 46526061949
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): restore platform owner app-user access"
+  message: "fix(mercury): expose AR photo guidance links to runtime"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T21:42:47Z"
+  created_at: "2026-11-30T22:20:36Z"
