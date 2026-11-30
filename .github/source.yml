@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/guestkey"
   repository_id: 951994158
-  sha: "edd3fbd39e0f705a9c174c9b5df9a494bb807a56"
+  sha: "79901352e3426a3605e9f80d696ac80b405fea7a"
   ref_type: "tag"
-  ref_name: "v0.0.82"
-  run_id: 46376576340
+  ref_name: "v0.0.83"
+  run_id: 46385566941
   run_attempt: 1
   workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(pdd): prevent duplicate recharge orders and clarify payment results"
+  message: "fix(pdd): preserve storage APIs in production H5 builds"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-11-30T07:49:11Z"
+  created_at: "2026-11-30T08:53:39Z"
