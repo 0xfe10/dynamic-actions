@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7d00788a9f703b21aa107de355cff29e03c00fba"
+  sha: "b66a85679f3646cf8f45ff54fa3d8f92ff06c5dc"
   ref_type: "branch"
-  ref_name: "fix/qa-07-help-center"
-  run_id: 46510541046
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-tiled-print-settings"
+  run_id: 46511717086
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(help-center): send the FAQ content region"
+  message: "fix(image-print): theme Mellow tiled-print settings"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T20:51:40Z"
+  created_at: "2026-11-30T20:58:31Z"
