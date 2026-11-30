@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "72f292505f2579dc2852cbc6200063b56bf18467"
+  sha: "f4bfd264a6b0c2a66749d77ee772e777c32e6e51"
   ref_type: "branch"
-  ref_name: "ao/printer-connectivity/device-and-wifi"
-  run_id: 46450429826
+  ref_name: "main"
+  run_id: 46450748377
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(devices): make router Wi-Fi scanning replaceable"
-  authors: ["0xfe10"]
+  message: "feat(editor): update image editor text creation (#674)\n\nCreate editable text on the canvas when opening the template picker and apply the selected text border to that node.\n\nUpdate collage and browser coverage for the text flow, verify disk-backed search history, and preserve full Flutter analysis with a baseline for the three existing diagnostics."
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-11-30T15:27:20Z"
+  created_at: "2026-11-30T15:28:51Z"
