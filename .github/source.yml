@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "702ef0d5b74d630c142c3deb9c48f4b39148281e"
+  sha: "f47339c9a46d9078a9aaf295dba2dd045515deb9"
   ref_type: "branch"
-  ref_name: "refactor/cosmos-798-mercury-platform-url"
-  run_id: 46378089156
+  ref_name: "feat/mercury-openapi-functional-groups"
+  run_id: 46379069162
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(platform-api): sync generated client with origin URL docs\n\nUpdate the platform client comments so they match the origin-only COSMOS_PLATFORM_URL descriptions."
+  message: "fix(mercury): preserve Runtime client groups during generation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T08:00:47Z"
+  created_at: "2026-11-30T08:08:10Z"
