@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b335efda8cd7d7904cc4754c0bba22aecf868a8f"
+  sha: "d83539b58e07bd02548831e03037ef5b1a783868"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46517775828
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-ar-preview-theme"
+  run_id: 46520023841
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(help-center): send the FAQ content region (#714)\n\n* fix(help-center): send the FAQ content region\n\n* fix(help-center): request published FAQ translations"
+  message: "fix(ar-photo): keep preview controls and artwork readable"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T21:32:34Z"
+  created_at: "2026-11-30T21:45:28Z"
