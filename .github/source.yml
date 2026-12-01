@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e266f10b50212ea1b9104a89d8a4e9679b9fa5d8"
+  sha: "06e5134dcb4a7399b95bb37f98453bb518102bae"
   ref_type: "branch"
-  ref_name: "ao/you-are-implementing-3/vega-region-groups"
-  run_id: 46626006291
+  ref_name: "main"
+  run_id: 46626001227
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): add region groups, distribution scopes, and region-free app shell"
+  message: "fix(mercury): hydrate uploaded tutorial asset URLs (#820)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T10:23:15Z"
+  created_at: "2026-12-01T10:23:16Z"
