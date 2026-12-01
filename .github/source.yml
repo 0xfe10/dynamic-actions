@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "895d297d356cf8f57b38bf87d4855a69c352f6ef"
+  sha: "99c93a1021743445cff4df7bbbbecee37f58dc9a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46702769076
+  ref_name: "feat/759-local-account-sync"
+  run_id: 46704264186
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme onboarding actions (#763)"
+  message: "fix(auth): coordinate device-local adoption with feature loading"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T17:24:41Z"
+  created_at: "2026-12-01T17:32:46Z"
