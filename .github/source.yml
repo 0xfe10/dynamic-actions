@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "57d5b13b3e32222af4eb8caf7b2c968b18977229"
-  ref_type: "tag"
-  ref_name: "v0.2.1"
-  run_id: 46602589123
+  sha: "a77c5b0f843515020dba8de6235bc8ca545ba0ca"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 46604075583
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix: finish legacy profile cleanup and group recovery"
+  message: "fix: create WeCom chats before querying new ids"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-01T07:57:03Z"
+  created_at: "2026-12-01T08:07:23Z"
