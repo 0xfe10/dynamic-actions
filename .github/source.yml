@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "679218340d4967a4469a5735ec79aa0992041810"
+  sha: "1ec940c794bc3d81639c0b63352c74b4c177f18b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46708521980
+  run_id: 46709697501
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(auth): adopt device-local data on sign-in (#762)\n\n* feat(auth): adopt device-local data on sign-in\n\n* fix(auth): coordinate device-local adoption with feature loading"
+  message: "fix(breeze): theme configured Home menu actions (#765)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T17:54:45Z"
+  created_at: "2026-12-01T18:00:39Z"
