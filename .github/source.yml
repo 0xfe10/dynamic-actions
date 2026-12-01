@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d98a2d6440a0934b0cd5423db3239b0b3e07d479"
+  sha: "180831d83bae66838d15c8db750aa05ea59ced63"
   ref_type: "branch"
-  ref_name: "ao/you-are-implementing-3/vega-region-groups"
-  run_id: 46641224770
+  ref_name: "main"
+  run_id: 46649499803
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): align region schemas, hide disabled pool regions, and update E2E specs"
+  message: "feat(vega): add region groups, distribution scopes, and region-free app shell (#822)\n\n* feat(vega): add region groups, distribution scopes, and region-free app shell\n\n* fix(vega): align region groups, shell preview, and feature target DTOs with backend contract\n\n* fix(vega): align region schemas, hide disabled pool regions, and update E2E specs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T11:56:28Z"
+  created_at: "2026-12-01T12:46:49Z"
