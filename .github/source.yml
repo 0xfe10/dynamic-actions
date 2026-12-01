@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "220c40568e4249685fc3a783f4b8146243740ef7"
+  sha: "cd8a9d2ea9e2940402897d5a6951062a0b335a68"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-ai-portrait-actions"
-  run_id: 46585449011
+  ref_name: "main"
+  run_id: 46588291426
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme AI Portrait actions and feedback"
+  message: "fix(rigel): seed Home before runtime refresh (#731)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T05:47:10Z"
+  created_at: "2026-12-01T06:09:49Z"
