@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e00a64a63ece91a5b8c3f29ad15f16a533827f82"
+  sha: "d93ee2babd11eba90e8946bcc10c952bbdbd9b92"
   ref_type: "branch"
-  ref_name: "feat/828-app-users-region"
-  run_id: 46726894024
+  ref_name: "main"
+  run_id: 46726916592
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(app-users): defer country catalog reads and resolve GeoIP before locks"
+  message: "feat(mercury): resolve anonymous runtime regions from GeoIP (#829)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:29:46Z"
+  created_at: "2026-12-01T19:29:57Z"
