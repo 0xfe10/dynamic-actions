@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7ae89c2dc757f2c253aca41bfbf3f5cda3ef77f2"
+  sha: "f410be901913d2c59ce6c3f332488e12e715cf51"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46737053539
+  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-plaza-category-nav"
+  run_id: 46745689376
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(breeze): theme banner cards and actions (#772)"
+  message: "fix(breeze): theme Template Plaza category navigation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T20:23:09Z"
+  created_at: "2026-12-01T21:09:32Z"
