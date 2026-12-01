@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "325053570beaa5e18997c3e50e83cbd87084a6c0"
+  sha: "9d474c11161809c0555afa787bb61121db307799"
   ref_type: "branch"
   ref_name: "ao/mercury-region-groups/backend"
-  run_id: 46620239034
+  run_id: 46622950881
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): add dynamic region targeting"
+  message: "fix(mercury): preserve regional delivery compatibility"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T09:48:58Z"
+  created_at: "2026-12-01T10:05:10Z"
