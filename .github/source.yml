@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cdf8308db1970f79ebab0cca8610191a84eea5e9"
+  sha: "1586a2c4d2492518b1df092270ff5aab64792329"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/paper-picker-actions"
-  run_id: 46627161306
+  ref_name: "ao/runtime-client-2/mercury-region-groups"
+  run_id: 46627862474
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme paper picker actions and routes"
+  message: "chore(runtime-api): regenerate Mercury region routing client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T10:30:14Z"
+  created_at: "2026-12-01T10:34:14Z"
