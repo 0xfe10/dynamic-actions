@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "29a2589b1f394818436663044c74bdce47cc34e8"
+  sha: "3a2dfb8ba562e996dce4d297bf38744226f395e8"
   ref_type: "branch"
-  ref_name: "ao/you-are-implementing-3/vega-region-groups"
-  run_id: 46630855522
+  ref_name: "ao/mercury-region-groups/backend"
+  run_id: 46632702591
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): align region groups, shell preview, and feature target DTOs with backend contract"
+  message: "chore(mercury): merge Cosmos main into regional targeting"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T10:52:26Z"
+  created_at: "2026-12-01T11:03:42Z"
