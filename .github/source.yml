@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c2ba2c74c2caedaa7300527b68921c73fb85436e"
+  sha: "74aa97e5c7a838e84ee054634d05d5ab6357497a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46566313084
+  ref_name: "fix/vega-template-manifest"
+  run_id: 46572657491
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): open public device assets on Mercury (#816)"
+  message: "fix(vega): authenticate saved template manifest reads"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T03:08:41Z"
+  created_at: "2026-12-01T04:01:43Z"
