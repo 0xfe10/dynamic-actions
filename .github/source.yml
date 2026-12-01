@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cd8a9d2ea9e2940402897d5a6951062a0b335a68"
+  sha: "7cfddcf20810e2d044156e7ab73beddb7edd6a3d"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46588291426
+  run_id: 46588961030
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): seed Home before runtime refresh (#731)"
+  message: "fix(mellow): theme AI Portrait actions and feedback (#732)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T06:09:49Z"
+  created_at: "2026-12-01T06:15:08Z"
