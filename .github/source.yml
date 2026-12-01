@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "74aa97e5c7a838e84ee054634d05d5ab6357497a"
+  sha: "ce9598426971dd51e69010e155f962fb7e468a28"
   ref_type: "branch"
-  ref_name: "fix/vega-template-manifest"
-  run_id: 46572657491
+  ref_name: "main"
+  run_id: 46576323499
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): authenticate saved template manifest reads"
+  message: "fix(vega): authenticate saved template manifest reads (#817)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T04:01:43Z"
+  created_at: "2026-12-01T04:31:32Z"
