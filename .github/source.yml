@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bb3488782533f9e0dfe2f7182e11de4de71acadd"
+  sha: "98d9030e671c0c8e1b8753c4a21902c2a799bf48"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-avatar-crop-action"
-  run_id: 46764348626
+  ref_name: "main"
+  run_id: 46769027517
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme avatar crop confirmation"
+  message: "fix(mellow): theme avatar crop confirmation (#775)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T22:53:16Z"
+  created_at: "2026-12-01T23:22:01Z"
