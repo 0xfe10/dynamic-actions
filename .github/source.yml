@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "966107cd9d01aa23527ffe9800372180722e1162"
+  sha: "6a95cfda919f43955a9302ec37f992d4e6433ee7"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46733696486
+  run_id: 46734725438
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(app-users): bind and display app user regions (#831)\n\n* feat(mercury): resolve anonymous runtime regions from GeoIP\n\n* feat(mercury): resolve anonymous runtime regions from GeoIP\n\n* feat(app-users): bind and display app user regions\n\n* fix(vega): cover region display and filter in route tests\n\n* fix(app-users): defer country catalog reads and resolve GeoIP before locks"
+  message: "chore(mercury): configure local GeoIP lookup (#832)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T20:05:38Z"
+  created_at: "2026-12-01T20:10:56Z"
