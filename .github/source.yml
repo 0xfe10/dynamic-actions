@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "cd7f356cbb15369fb146ddd07be80ff84ea1d978"
-  ref_type: "tag"
-  ref_name: "v0.1.6"
-  run_id: 46590778117
+  sha: "ed3945075b7e15bcc2d10956e2f91120d98487d2"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 46602198467
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat: serve WeCom trusted domain verification file"
+  message: "feat: rebuild lottery around application-managed WeCom groups"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-01T06:29:12Z"
+  created_at: "2026-12-01T07:54:15Z"
