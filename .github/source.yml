@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ff8d74361109648fbd1feeb1e17341d6fada01b4"
+  sha: "dbbffe7a2c8de518a81fb9e0a6744030591043bd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46670426748
+  ref_name: "ao/orion-runtime-region/feat/orion-runtime-region"
+  run_id: 46671936431
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme security update forms (#756)"
+  message: "fix(runtime): preserve regional shell fallbacks and localized content"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T14:42:29Z"
+  created_at: "2026-12-01T14:50:15Z"
