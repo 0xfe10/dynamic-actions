@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bd94c7341ec28e88f68df5f89243affc025c8405"
+  sha: "9a1142c0fa9d1f0102e92bed10addac9c6072315"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/scan-thumbnail-theme"
-  run_id: 46684662681
+  ref_name: "main"
+  run_id: 46689049804
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme Scan Print thumbnail selection"
+  message: "fix(mellow): theme Scan Print thumbnail selection (#760)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T15:54:22Z"
+  created_at: "2026-12-01T16:16:07Z"
