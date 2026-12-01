@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "61018f9eb1f5e6d67863fdd2c8505824d9ce409f"
+  sha: "f0c772c4d36cc2bd9b6719bdb61f40001fcf485c"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/wifi-printer-card-theme"
-  run_id: 46658641445
+  ref_name: "ao/orion-runtime-region/feat/orion-runtime-region"
+  run_id: 46662386313
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme Wi-Fi printer cards and details"
+  message: "feat(runtime): refresh Orion shell and content by region"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T13:39:43Z"
+  created_at: "2026-12-01T14:00:19Z"
