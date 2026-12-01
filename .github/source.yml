@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3a2dfb8ba562e996dce4d297bf38744226f395e8"
+  sha: "0b0ddc4845a118ce863567929a47b09c0f780e72"
   ref_type: "branch"
-  ref_name: "ao/mercury-region-groups/backend"
-  run_id: 46632702591
+  ref_name: "main"
+  run_id: 46637168428
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(mercury): merge Cosmos main into regional targeting"
+  message: "feat(mercury): add dynamic region targeting and regional shell delivery (#821)\n\n* feat(mercury): add dynamic region targeting\n\n* fix(mercury): preserve regional delivery compatibility\n\n* chore(mercury): pin Orion runtime region client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T11:03:42Z"
+  created_at: "2026-12-01T11:31:10Z"
