@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e9d22f6eff2fc97f1afebe253f447dc6f06e3813"
+  sha: "dfb2f70873c62a4bab07785221e952d6f0f43193"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46663436099
+  ref_name: "ao/orion-widgets-theme-audit/fix/security-update-theme"
+  run_id: 46664649456
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme Wi-Fi printer cards and details (#754)"
+  message: "fix(mellow): theme security update forms"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T14:05:59Z"
+  created_at: "2026-12-01T14:12:23Z"
