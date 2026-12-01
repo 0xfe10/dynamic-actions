@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b54d405f455fad2581a943e52d759c75731c5b16"
+  sha: "99d9654239c7c97fa7e3693eceb273d37410ce81"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46543240739
+  ref_name: "fix/qa-06-home-collage"
+  run_id: 46546798557
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): expose AR photo guidance links to runtime (#810)\n\n* fix(mercury): expose AR photo guidance links to runtime\n\n* chore(orion): pin the AR photo guidance client\n\n* fix(mercury): omit invalid stored AR photo links"
+  message: "fix(mercury): use the canonical Home collage entry key"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T00:12:49Z"
+  created_at: "2026-12-01T00:38:18Z"
