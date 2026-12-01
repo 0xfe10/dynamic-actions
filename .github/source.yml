@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8dc110daab5482673c2542764da32609dbc1d587"
+  sha: "f6dae7c8ec5f501d9a5512cb7f020beb874f3250"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46638299001
+  run_id: 46640330443
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(localization): keep follow-system language and fix BCP-47 locale sync (#747)"
+  message: "fix(mellow): theme expanded print preview settings (#748)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T11:38:10Z"
+  created_at: "2026-12-01T11:50:50Z"
