@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "253296f35e265d65920a0a1f80526e5377447d73"
+  sha: "4b0ecdf8206ef7b49443a3f28e6181e33a53a481"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46773923416
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-wifi-failure-theme"
+  run_id: 46774736295
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme Wi-Fi connection controls (#776)"
+  message: "fix(mellow): theme Wi-Fi recovery dialog"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T23:53:20Z"
+  created_at: "2026-12-01T23:58:51Z"
