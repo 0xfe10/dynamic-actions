@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0ecae1944993faa2f509b47ae2d3e1b873743e5d"
+  sha: "003cd6223014d78116d4531f25718c9a717fbdd2"
   ref_type: "branch"
   ref_name: "ao/orion-widgets-theme-audit/fix/printer-family-theme"
-  run_id: 46690311065
+  run_id: 46691817377
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme printer family picker"
+  message: "test(mellow): scope printer family contrast assertions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T16:22:23Z"
+  created_at: "2026-12-01T16:29:49Z"
