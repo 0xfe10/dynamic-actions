@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f6dae7c8ec5f501d9a5512cb7f020beb874f3250"
+  sha: "15582235ff84e714520b7650744df62b86ef0eb0"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46640330443
+  ref_name: "ao/orion-widgets-theme-audit/fix/about-support-theme"
+  run_id: 46641897793
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme expanded print preview settings (#748)"
+  message: "fix(mellow): theme About support actions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T11:50:50Z"
+  created_at: "2026-12-01T12:00:43Z"
