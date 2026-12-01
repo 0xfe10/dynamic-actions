@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "7222342c261039dffdb66374ae1e2e1cda3005b1"
-  ref_type: "tag"
-  ref_name: "v0.1.5"
-  run_id: 46437650315
+  sha: "cd7f356cbb15369fb146ddd07be80ff84ea1d978"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 46589428317
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "ci(dyn-ci): add Dockerfile and dynamic CI build workflows"
-  authors: ["0xfe10"]
+  message: "feat: serve WeCom trusted domain verification file"
+  authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-11-30T14:19:31Z"
+  created_at: "2026-12-01T06:18:47Z"
