@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "96b8abb133f085af5e2f594150b4c2f29fd0137a"
+  sha: "716be79f5243ad892c2fddbc7e4fdbcb81e48723"
   ref_type: "branch"
-  ref_name: "feat/828-app-users-region"
-  run_id: 46727508824
+  ref_name: "chore/830-local-dev-geoip"
+  run_id: 46729230314
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(app-users): sync main after the GeoIP prerequisite"
+  message: "chore(mercury): configure local GeoIP lookup"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:32:52Z"
+  created_at: "2026-12-01T19:42:08Z"
