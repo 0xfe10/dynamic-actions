@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "45baa8bf469dca909b035d2577964f3ecbf58984"
+  sha: "679218340d4967a4469a5735ec79aa0992041810"
   ref_type: "branch"
-  ref_name: "fix/764-runtime-regionkey"
-  run_id: 46707153511
+  ref_name: "main"
+  run_id: 46708521980
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): normalize creative catalog region filters"
+  message: "feat(auth): adopt device-local data on sign-in (#762)\n\n* feat(auth): adopt device-local data on sign-in\n\n* fix(auth): coordinate device-local adoption with feature loading"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T17:47:15Z"
+  created_at: "2026-12-01T17:54:45Z"
