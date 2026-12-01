@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e6fda53a3d2e200096bd02fca96f3c53bb787bbf"
+  sha: "1e493ed85c6faecfec5e860fde716f3298f098da"
   ref_type: "branch"
-  ref_name: "fix/qa-04-sticker-region-save"
-  run_id: 46552398938
+  ref_name: "main"
+  run_id: 46553444541
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative): save added regions on published sticker drafts"
+  message: "fix(vega): restore App user management permissions (#814)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T01:19:39Z"
+  created_at: "2026-12-01T01:27:27Z"
