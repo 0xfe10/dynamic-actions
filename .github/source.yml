@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "cb6988ea5d25ca517d77f8bce14279e87d643893"
+  sha: "683d54b0999a857c93e7833a77599211cde5039b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46720084973
+  ref_name: "feat/827-mercury-server-geoip"
+  run_id: 46720981285
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): resolve runtime country region hints (#826)"
+  message: "chore(mercury): merge runtime country hint support"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T18:54:13Z"
+  created_at: "2026-12-01T18:58:53Z"
