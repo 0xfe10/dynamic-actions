@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9fe47e6a2b9599c7bf48cc60cfd6a8a9e5ba330c"
+  sha: "8c940ad80d8d886cef6630cb92924318684f3546"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46544589603
+  run_id: 46545538951
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Theme Mellow custom-paper cards and controls (#720)\n\n* fix(print-preview): theme Mellow custom paper controls\n\n* fix(print-preview): preserve custom paper card bounds"
+  message: "fix(auth): adopt sessions for verified app slugs (#721)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T00:22:08Z"
+  created_at: "2026-12-01T00:29:07Z"
