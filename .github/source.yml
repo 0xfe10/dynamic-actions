@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fc4df8e725be130ce30591c210168da5409f59bd"
+  sha: "cdf8308db1970f79ebab0cca8610191a84eea5e9"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46626073987
+  ref_name: "ao/orion-widgets-theme-audit/fix/paper-picker-actions"
+  run_id: 46627161306
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(auth): remove guest account handoff (#742)"
+  message: "fix(mellow): theme paper picker actions and routes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T10:23:39Z"
+  created_at: "2026-12-01T10:30:14Z"
