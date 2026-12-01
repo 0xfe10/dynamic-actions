@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fc039d8994b5ef602b7d586af5906db37d5932ec"
+  sha: "2353927dca7cb0f57334adfaf9c89c11a7a2b531"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46605393110
+  run_id: 46607561220
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(localization): update VividPrint brand fixture"
+  message: "fix(mellow): share document print actions (#739)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T08:16:33Z"
+  created_at: "2026-12-01T08:30:39Z"
