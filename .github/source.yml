@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f5563932e054b9c338485d0c376c10aac537512e"
+  sha: "ba1148c6af5b2a528bbe400c634050baa6698127"
   ref_type: "branch"
-  ref_name: "ao/vividprint-rename/fix/vividprint-localization-fixture"
-  run_id: 46597674688
+  ref_name: "main"
+  run_id: 46598085596
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(localization): update vividprint brand fixture"
+  message: "fix(presentations): theme legal document feedback and actions (#734)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T07:22:04Z"
+  created_at: "2026-12-01T07:24:40Z"
