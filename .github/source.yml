@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "144ab40181952f40fa64ac9337b5de4a96f787b8"
+  sha: "f74d571d7e25ecaac5b28eb7abdb0296ce468a64"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46696849738
+  ref_name: "ao/orion-widgets-theme-audit/fix/onboarding-actions-theme"
+  run_id: 46697994717
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme printer family picker (#761)\n\n* fix(mellow): theme printer family picker\n\n* test(mellow): scope printer family contrast assertions"
+  message: "fix(mellow): theme onboarding actions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T16:54:51Z"
+  created_at: "2026-12-01T17:00:44Z"
