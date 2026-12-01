@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f4f572b511b85b43322b16716b2e40ee8d14a100"
+  sha: "f2d6676280493e41e40ba907eb2d21d3f51111b1"
   ref_type: "branch"
   ref_name: "chenas"
-  run_id: 46634075717
+  run_id: 46637838107
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(editor): wait for asynchronous text border images"
-  authors: ["0xfe10","chenanshun"]
+  message: "test(editor): close the text picker in browser coverage"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T11:12:08Z"
+  created_at: "2026-12-01T11:35:22Z"
