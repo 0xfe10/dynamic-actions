@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b25848f5adeef723e7a72c5be6da4a692203ff6c"
+  sha: "c04861e33dd3d0160e7e8548a2906b40b7004d5a"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-printer-details-theme"
-  run_id: 46549550252
+  ref_name: "main"
+  run_id: 46552466793
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-management): verify narrow printer status layout"
+  message: "fix(home): route feature-backed collage entries (#723)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T00:58:32Z"
+  created_at: "2026-12-01T01:20:04Z"
