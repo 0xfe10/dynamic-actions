@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a9928aaedf676f7a7d5d9cf42b0ae2e11b44bbe0"
+  sha: "3bb60ea9a92269b7cdee0d40c21986aa40651234"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46612263379
+  ref_name: "ao/tutorial-links/fix-tutorial-asset-links"
+  run_id: 46617567702
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): sync device manual PDF asset links (#818)"
+  message: "fix(mercury): hydrate uploaded tutorial asset URLs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T09:00:58Z"
+  created_at: "2026-12-01T09:33:32Z"
