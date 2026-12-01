@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "af72955990516503a6f81b6601eff1b7cb99e2fd"
+  sha: "28dc69348840135115ee96c50aaa1ea8e91e0298"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46572702366
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-handwriting-actions"
+  run_id: 46573241014
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme Sudoku actions and feedback (#727)"
+  message: "fix(mellow): theme handwriting removal actions and feedback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T04:01:26Z"
+  created_at: "2026-12-01T04:05:51Z"
