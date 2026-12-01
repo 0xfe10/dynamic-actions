@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9bbdae2cd66250464a055987faaf5ffd1adad519"
+  sha: "ea30f239d992403a77fe5922a0823cdbdd1b7e1e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46730411931
+  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-banner-card-theme"
+  run_id: 46731350281
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(breeze): theme tutorial search and player detail (#771)"
+  message: "fix(breeze): theme banner cards and actions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:48:26Z"
+  created_at: "2026-12-01T19:53:09Z"
