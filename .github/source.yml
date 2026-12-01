@@ -3,9 +3,9 @@ source:
   repository: "prtmax/moar"
   repository_id: 1477268867
   sha: "cd7f356cbb15369fb146ddd07be80ff84ea1d978"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 46589428317
+  ref_type: "tag"
+  ref_name: "v0.1.6-moar"
+  run_id: 46589433425
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "feat: serve WeCom trusted domain verification file"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-01T06:18:47Z"
+  created_at: "2026-12-01T06:18:48Z"
