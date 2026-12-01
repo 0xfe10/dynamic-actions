@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3bb60ea9a92269b7cdee0d40c21986aa40651234"
+  sha: "325053570beaa5e18997c3e50e83cbd87084a6c0"
   ref_type: "branch"
-  ref_name: "ao/tutorial-links/fix-tutorial-asset-links"
-  run_id: 46617567702
+  ref_name: "ao/mercury-region-groups/backend"
+  run_id: 46620239034
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): hydrate uploaded tutorial asset URLs"
+  message: "feat(mercury): add dynamic region targeting"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T09:33:32Z"
+  created_at: "2026-12-01T09:48:58Z"
