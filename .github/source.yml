@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d14378d1529e71d8f5b5e8a82074819c147fdd2e"
+  sha: "c175021985f15e3f8d40d8da2e447b3c7f959698"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46553370037
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-pocket-paper-theme"
+  run_id: 46554216939
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Theme Mellow printer details and auto-off feedback (#722)\n\n* fix(device-management): theme printer details and auto-off feedback\n\n* fix(device-management): verify narrow printer status layout"
+  message: "fix(print-preview): theme A4-Pocket paper controls"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T01:26:53Z"
+  created_at: "2026-12-01T01:33:14Z"
