@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "98d9030e671c0c8e1b8753c4a21902c2a799bf48"
+  sha: "4c34531511684439505a16c3bc31e084172cc308"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46769027517
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-wifi-connection-theme"
+  run_id: 46770215915
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme avatar crop confirmation (#775)"
+  message: "fix(mellow): theme Wi-Fi connection controls"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T23:22:01Z"
+  created_at: "2026-12-01T23:29:23Z"
