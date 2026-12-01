@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "99c93a1021743445cff4df7bbbbecee37f58dc9a"
+  sha: "7f15da686b43792fb5db009c47989d5b4cec7fb4"
   ref_type: "branch"
-  ref_name: "feat/759-local-account-sync"
-  run_id: 46704264186
+  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-home-actions-theme"
+  run_id: 46704369318
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): coordinate device-local adoption with feature loading"
+  message: "fix(breeze): theme configured Home menu actions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T17:32:46Z"
+  created_at: "2026-12-01T17:32:50Z"
