@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ff91604ac1ea6dd8187105381133f9e5f8f798ba"
+  sha: "0a002abf95f3e644bfc73ab779823cac04222c63"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-help-article-actions"
-  run_id: 46752289159
+  ref_name: "main"
+  run_id: 46763228928
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(breeze): theme Help Center article actions"
+  message: "fix(breeze): theme Help Center article actions (#774)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T21:45:21Z"
+  created_at: "2026-12-01T22:46:42Z"
