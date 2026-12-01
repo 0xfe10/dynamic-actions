@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c741ab55f93a2efb7b37be002f9038c267f868dd"
+  sha: "144ab40181952f40fa64ac9337b5de4a96f787b8"
   ref_type: "branch"
-  ref_name: "feat/759-local-account-sync"
-  run_id: 46693264974
+  ref_name: "main"
+  run_id: 46696849738
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(auth): adopt device-local data on sign-in"
+  message: "fix(mellow): theme printer family picker (#761)\n\n* fix(mellow): theme printer family picker\n\n* test(mellow): scope printer family contrast assertions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T16:36:57Z"
+  created_at: "2026-12-01T16:54:51Z"
