@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e79ddb384495720901ed67c7df73b46b22b8b405"
+  sha: "fc4df8e725be130ce30591c210168da5409f59bd"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46625609478
+  run_id: 46626073987
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve library card contrast (#743)"
+  message: "refactor(auth): remove guest account handoff (#742)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T10:20:53Z"
+  created_at: "2026-12-01T10:23:39Z"
