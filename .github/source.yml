@@ -3,9 +3,9 @@ source:
   repository: "prtmax/moar"
   repository_id: 1477268867
   sha: "64ef1b438091b1f40aaf06db3fa586633a98d373"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 46608948276
+  ref_type: "tag"
+  ref_name: "v0.2.3"
+  run_id: 46608956649
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix: preserve OAuth redirects and add correlated error diagnostics"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-01T08:39:40Z"
+  created_at: "2026-12-01T08:39:42Z"
