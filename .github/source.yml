@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2f966bb4855fbf4ecbc39eeb7f31524d7d42a238"
+  sha: "ac25f9866f8a2802996a729f9f84516953690412"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46724785810
+  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-tutorial-theme"
+  run_id: 46726193819
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(breeze): theme account security edit forms (#770)"
+  message: "fix(breeze): theme tutorial search and player detail"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:18:49Z"
+  created_at: "2026-12-01T19:26:04Z"
