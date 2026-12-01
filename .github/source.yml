@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7cfddcf20810e2d044156e7ab73beddb7edd6a3d"
+  sha: "87f8d2c79ff8ad9108352fc1704b6101a9e0458b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46588961030
+  ref_name: "ao/orion-widgets-theme-audit/fix/store-rating-theme"
+  run_id: 46589895138
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme AI Portrait actions and feedback (#732)"
+  message: "fix(presentations): theme store rating actions and copy"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T06:15:08Z"
+  created_at: "2026-12-01T06:22:25Z"
