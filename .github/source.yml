@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "13ea315a667ef11ef17afe1c75ffc232fb3d46f0"
+  sha: "5354a9031157d2f58fd9044c65bea441051e9b0c"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-printer-details-theme"
-  run_id: 46546501636
+  ref_name: "fix/qa-06-collage-mapping"
+  run_id: 46549062326
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-management): theme printer details and auto-off feedback"
+  message: "fix(home): route feature-backed collage entries"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T00:36:07Z"
+  created_at: "2026-12-01T00:55:00Z"
