@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c175021985f15e3f8d40d8da2e447b3c7f959698"
+  sha: "97949bc31d9f504b4627f743cca7eafd3740e7be"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-pocket-paper-theme"
-  run_id: 46554216939
+  ref_name: "main"
+  run_id: 46558319122
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print-preview): theme A4-Pocket paper controls"
+  message: "fix(print-preview): theme A4-Pocket paper controls (#724)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T01:33:14Z"
+  created_at: "2026-12-01T02:05:30Z"
