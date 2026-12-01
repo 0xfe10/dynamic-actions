@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d93ee2babd11eba90e8946bcc10c952bbdbd9b92"
+  sha: "96b8abb133f085af5e2f594150b4c2f29fd0137a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46726916592
+  ref_name: "feat/828-app-users-region"
+  run_id: 46727508824
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): resolve anonymous runtime regions from GeoIP (#829)"
+  message: "chore(app-users): sync main after the GeoIP prerequisite"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:29:57Z"
+  created_at: "2026-12-01T19:32:52Z"
