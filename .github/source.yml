@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8c940ad80d8d886cef6630cb92924318684f3546"
+  sha: "13ea315a667ef11ef17afe1c75ffc232fb3d46f0"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46545538951
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-printer-details-theme"
+  run_id: 46546501636
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): adopt sessions for verified app slugs (#721)"
+  message: "fix(device-management): theme printer details and auto-off feedback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T00:29:07Z"
+  created_at: "2026-12-01T00:36:07Z"
