@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "80755d5d521625242b05c02f7e24dfc02ae9749f"
+  sha: "742c8d59c6a0c39b8c2c09edb4d0e362a96ff53a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46619663868
+  ref_name: "ao/orion-widgets-theme-audit/fix/library-card-theme"
+  run_id: 46620745198
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme library management actions (#741)"
+  message: "fix(mellow): improve library card contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T09:45:33Z"
+  created_at: "2026-12-01T09:51:56Z"
