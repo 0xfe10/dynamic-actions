@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "87f8d2c79ff8ad9108352fc1704b6101a9e0458b"
+  sha: "3097952a563042d7519ccb88d343c13883938a69"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/store-rating-theme"
-  run_id: 46589895138
+  ref_name: "main"
+  run_id: 46593234018
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(presentations): theme store rating actions and copy"
+  message: "fix(presentations): theme store rating actions and copy (#733)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T06:22:25Z"
+  created_at: "2026-12-01T06:48:04Z"
