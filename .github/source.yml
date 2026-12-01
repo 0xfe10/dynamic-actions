@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "69b4b61b2f684ce58f761fd971cebb10ae8cb44a"
+  sha: "ba10a3eefd54f9529cd168d02976703aaf34150f"
   ref_type: "branch"
   ref_name: "feat/828-app-users-region"
-  run_id: 46720935055
+  run_id: 46722437110
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(app-users): bind and display app user regions"
+  message: "chore(mercury): sync the GeoIP prerequisite"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T18:58:59Z"
+  created_at: "2026-12-01T19:06:28Z"
