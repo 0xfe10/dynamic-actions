@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fee01c4177e3ec0ca3d5b0e80a87175dc7941a47"
+  sha: "8063e72fed321b7e74e2a00e0d9733073596bf8e"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/scan-workspace-theme"
-  run_id: 46677846475
+  ref_name: "main"
+  run_id: 46682819880
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme Scan Print workspace actions"
+  message: "fix(mellow): theme Scan Print workspace actions (#758)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T15:20:27Z"
+  created_at: "2026-12-01T15:45:23Z"
