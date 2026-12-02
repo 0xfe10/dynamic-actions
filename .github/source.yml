@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "206afb63ec11b31312210c5021cce1e145dcf1c8"
+  sha: "047fc3d2ee1bc25a33d9d9ab282c9150e17ab24e"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-profile-text-theme"
-  run_id: 46931029451
+  ref_name: "feat/cosmos-765-printer-protocols"
+  run_id: 46933766738
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve profile text editor contrast"
+  message: "feat(printers): select declared command protocols from the catalog"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T17:03:19Z"
+  created_at: "2026-12-02T17:33:50Z"
