@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "281396edc500f9ebd82d0317de5e45053e55dd48"
+  sha: "24b4307cb467a849295d69664bc314981571c621"
   ref_type: "branch"
-  ref_name: "ao/printer-protocols/cosmos-765"
-  run_id: 46946926832
+  ref_name: "main"
+  run_id: 46955417727
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin the merged printer protocol companion"
+  message: "feat(devicecatalog): publish ordered printer command protocols (#843)\n\n* feat(devicecatalog): publish ordered printer command protocols\n\n* fix(devicecatalog): pin the matching Orion client for staging checks\n\n* fix(devicecatalog): preserve Bluetooth conflict reporting on enable\n\n* chore(orion): pin the merged printer protocol companion"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T19:04:20Z"
+  created_at: "2026-12-02T19:44:52Z"
