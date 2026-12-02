@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b3b981b89b7992df249f1eb7b88dcc39f2a04250"
+  sha: "4ab6e840cf17dec86802385dd6960455a6388117"
   ref_type: "branch"
-  ref_name: "feat/cosmos-781-offline-datasets"
-  run_id: 46956719479
+  ref_name: "main"
+  run_id: 46963313552
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): negotiate and verify v4 offline build snapshots"
+  message: "feat(mercury): negotiate and verify v4 offline build snapshots (#845)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T19:51:36Z"
+  created_at: "2026-12-02T20:26:47Z"
