@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "73a8cc4f080b049a3e9044295d9a251747c0c7fb"
+  sha: "206afb63ec11b31312210c5021cce1e145dcf1c8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46930175191
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-profile-text-theme"
+  run_id: 46931029451
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve closure evidence controls (#849)"
+  message: "fix(mellow): improve profile text editor contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T16:57:39Z"
+  created_at: "2026-12-02T17:03:19Z"
