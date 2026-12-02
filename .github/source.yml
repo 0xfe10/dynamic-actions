@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bcf2d6dcd279f57b6f06e9ed881d36c0d35f8157"
+  sha: "f823fed5a81488db74c146ff2f1618ed9a280fda"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46862637057
+  ref_name: "fix/feedback-initial-preview-823"
+  run_id: 46862752592
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme library template thumbnail states (#827)"
+  message: "test(feedback): wait for records fixture requests to finish"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T10:35:32Z"
+  created_at: "2026-12-02T10:35:59Z"
