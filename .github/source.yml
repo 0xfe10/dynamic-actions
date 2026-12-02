@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2c943b61a8158a19f29b2a9bf27ea86ee956aaf1"
+  sha: "61c55a02816a99771037a7fdacfce62101f69bc7"
   ref_type: "branch"
-  ref_name: "fix/settings-entry-803"
-  run_id: 46858442806
+  ref_name: "main"
+  run_id: 46858956154
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(account): keep security preload failures within Settings"
+  message: "fix(editor): await decoded text borders before offscreen export (#824)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T10:10:52Z"
+  created_at: "2026-12-02T10:13:59Z"
