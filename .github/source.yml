@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "982194c54e68fe568ba8c303f63fccdec93159a9"
+  sha: "a11696b52d530a0422b04830bbfdb281ba854a7d"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-profile-text-theme"
-  run_id: 46937648781
+  ref_name: "main"
+  run_id: 46945725963
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve profile text editor contrast"
+  message: "feat(rigel): assemble scoped Dalim v4 offline snapshots (#852)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T18:16:30Z"
+  created_at: "2026-12-02T18:58:20Z"
