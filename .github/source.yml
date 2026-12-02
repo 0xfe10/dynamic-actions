@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b6cf4571d57b9cc338bb7ccdd17b6a3a95fc5e6b"
+  sha: "79da76b4cdd7aca951f3df23e09b4191150dd261"
   ref_type: "branch"
-  ref_name: "feat/runtime-fonts-833"
-  run_id: 46848432758
+  ref_name: "ao/feedback-preview-2/initial-feedback-preview"
+  run_id: 46853972077
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin the merged runtime fonts client"
+  message: "fix(feedback): keep the initial submission in user ticket previews"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T09:11:31Z"
+  created_at: "2026-12-02T09:44:23Z"
