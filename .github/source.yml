@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "24e79248e3db611b1b81318cd1b32a53660ffc99"
+  sha: "d622d41ee4986610655301c6653bb3d2f3134651"
   ref_type: "branch"
-  ref_name: "feat/issue-95-apple-allblue"
-  run_id: 46947007439
+  ref_name: "main"
+  run_id: 46947549165
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(apple): isolate subscription lifetime across static consumers"
+  message: "test(java): verify ALLBlue resolution and legacy device contracts (#103)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T19:04:43Z"
+  created_at: "2026-12-02T19:07:15Z"
