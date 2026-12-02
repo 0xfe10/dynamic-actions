@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "51b8a6e4a5113fb9cea7b271e19f2b4b243db01f"
+  sha: "e93b00ece18336bdab4143843470c6d6e16a48f0"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46615170327
+  run_id: 46783349212
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "docs: record live AiYin campaign setup and release verification"
+  message: "feat: configure project forms and remove unsupported lottery projects"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-01T09:18:47Z"
+  created_at: "2026-12-02T00:58:23Z"
