@@ -5,7 +5,7 @@ source:
   sha: "f231fb66f39467ba31c3f9b09db528251449887f"
   ref_type: "branch"
   ref_name: "feat/allblue-ble-92-ci"
-  run_id: 46948844489
+  run_id: 46949034569
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "feat(dart): attach optional ALLBlue channels to BLE GATT sessions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T19:13:45Z"
+  created_at: "2026-12-02T19:13:58Z"
