@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5726174eec449d1ac5d0dca8ca4a5a3b7cb333d2"
+  sha: "3ae5de28f022e4c343ee02248becfca39fa11080"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46924573822
-  run_attempt: 1
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-closure-evidence-theme"
+  run_id: 46922900131
+  run_attempt: 2
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(devices): scope Wi-Fi sessions and manage saved printers (#848)"
+  message: "fix(mellow): improve closure evidence controls"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T16:20:30Z"
+  created_at: "2026-12-02T16:25:29Z"
