@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d5aa9ebafe71868623658595578a846f8b0586dc"
+  sha: "c93a3516b468450ffbe1b47fbd026a4aa913f8df"
   ref_type: "branch"
-  ref_name: "feat/template-plaza-category-navigation"
-  run_id: 46871595548
+  ref_name: "ao/prtmax-1093-device-support-guide"
+  run_id: 46871785346
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(template-plaza): page through categories and scoped favorites"
+  message: "test(localization): refresh device guide fixture digests"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:28:59Z"
+  created_at: "2026-12-02T11:30:11Z"
