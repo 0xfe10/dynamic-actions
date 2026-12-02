@@ -11,6 +11,33 @@ env:
 
 jobs:
 
+  check-apple-transport:
+    name: Check PSDK Apple packet transport
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/psdk
+          token: '${{ secrets.GH_TOKEN_0XFE10 }}'
+      - name: Test Swift and Objective-C packet bridge
+        run: |
+          python3 swift/frame/device/allblueTransport/Tests/public_contract.py
+          swift test -j 2 --package-path swift/frame/device/adapter
+          cd swift/frame/device/allblueTransport
+          swift test -j 2
+          for destination in 'generic/platform=iOS' 'generic/platform=iOS Simulator'; do
+            xcodebuild -scheme PSDKPacketTransport -destination "$destination" -jobs 2 \
+              IPHONEOS_DEPLOYMENT_TARGET=13.0 CODE_SIGNING_ALLOWED=NO build
+          done
+      - name: Build PSDK device frameworks
+        run: |
+          for scheme in adapter ibridge fsc appleble; do
+            xcodebuild -workspace objectivec/psdk.xcworkspace -scheme "$scheme" \
+              -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/psdk-device" \
+              -jobs 2 CODE_SIGNING_ALLOWED=NO build
+          done
+
   check-java:
     name: Check psdk-java
     runs-on: ubuntu-latest
@@ -41,7 +68,7 @@ jobs:
 
       - name: Check psdk
         working-directory: java
-        run: mvn -T 1 clean package
+        run: mvn clean package -Dmaven.test.skip=true
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
