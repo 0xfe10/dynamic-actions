@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "00d7856994c5820b5c0f4a2fbd121c8574b67451"
+  sha: "f75be67dd2e689f8c4cd78195c09166076bd73cf"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-compliance-actions"
-  run_id: 46870594122
+  ref_name: "main"
+  run_id: 46870647541
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme compliance sign-in and export"
+  message: "fix(template_plaza): publish search history after persistence (#832)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:22:53Z"
+  created_at: "2026-12-02T11:23:15Z"
