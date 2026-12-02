@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f062f20db964592883a18bd1c0789d5880e1d8aa"
+  sha: "ef151e691a0e4fd1805edc0ba8dd859b190f445d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46863164825
+  ref_name: "fix/feedback-initial-preview-823"
+  run_id: 46863349591
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): prevent Settings rows from shifting on entry (#825)\n\n* fix(mellow): stabilize Settings while account security loads\n\n* fix(account): keep security preload failures within Settings"
+  message: "test(feedback): verify read state on list refresh"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T10:38:21Z"
+  created_at: "2026-12-02T10:39:32Z"
