@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "05829753177ba0449c00496165e341e2e06e28b2"
+  sha: "310af2ce3a12d136236456591763d0d1d6e684df"
   ref_type: "branch"
-  ref_name: "feat/allblue-bindings-109"
-  run_id: 46994382254
+  ref_name: "ao/prtmax-1211-discovery-recovery"
+  run_id: 46996292400
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): select the tagged Go toolchain by version"
+  message: "fix(java): wait for discovery receive to release the port"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T23:25:05Z"
+  created_at: "2026-12-02T23:37:45Z"
