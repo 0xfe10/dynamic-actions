@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "05b89d3a4324fc575a2a9fc7f94b8db0d5412160"
+  sha: "4e89b1f99939d5ab8f0529b5d832f0c6abdf9999"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46868246557
+  run_id: 46868357099
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(widgets,editor): keep transparent disabled OrnButton alpha zero (#829)"
+  message: "fix(feedback): keep the initial problem in ticket previews (#830)\n\n* fix(feedback): keep the initial problem in ticket previews\n\n* test(feedback): wait for records fixture requests to finish\n\n* test(feedback): verify read state on list refresh"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:09:19Z"
+  created_at: "2026-12-02T11:09:48Z"
