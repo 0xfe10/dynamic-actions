@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "a33f74a4edc1aa53406815e09e18ad3632497480"
+  sha: "4997a5c3973d1fdb0ff626bf5b0889bb3f320832"
   ref_type: "branch"
-  ref_name: "fix/appleble-sync-read"
-  run_id: 46971106275
+  ref_name: "main"
+  run_id: 46973046784
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(appleble): generate the framework Info.plist"
+  message: "fix(appleble): implement synchronous ConnectedDevice reads (#105)\n\nPart of #95."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T21:08:55Z"
+  created_at: "2026-12-02T21:19:33Z"
