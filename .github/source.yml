@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fb2b149982355d331570c4bff9a6ec6505774282"
+  sha: "a353f56dc2496fd7cfb673a5b98c6e691106eb54"
   ref_type: "branch"
-  ref_name: "fix/template-plaza-814-816"
-  run_id: 46896800965
+  ref_name: "main"
+  run_id: 46899778057
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-plaza): isolate scrolling and speed up native editor handoff"
+  message: "fix(ar-photo): improve live scanner reset feedback (#844)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T13:56:08Z"
+  created_at: "2026-12-02T14:11:59Z"
