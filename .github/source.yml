@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "502cf1f5b9117f36050e233dd782421cb9f1302c"
+  sha: "aed4dda1074f1b226e5037bcc0728d6731a95b90"
   ref_type: "branch"
-  ref_name: "ao/you-are-assigned-3/editor-features"
-  run_id: 46860436683
+  ref_name: "main"
+  run_id: 46865527694
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(mercury): exercise the font rollback guard at its migration version"
+  message: "fix(feedback): keep the initial submission in user ticket previews (#838)\n\n* fix(feedback): keep the initial submission in user ticket previews\n\n* test(feedback): assert original previews throughout reply tracking"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T10:22:22Z"
+  created_at: "2026-12-02T10:52:38Z"
