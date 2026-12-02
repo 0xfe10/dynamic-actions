@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7d0a83ff2c44dd698250ca7005df4824da93c750"
+  sha: "e06423e127857516c199c2a796dba81fe2e026a8"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46969841315
+  run_id: 46969876854
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve reset password feedback contrast (#856)"
+  message: "feat(ai-portrait): connect portrait generation to Mercury Runtime (#855)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T21:02:06Z"
+  created_at: "2026-12-02T21:02:31Z"
