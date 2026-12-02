@@ -204,15 +204,6 @@ jobs:
           dart analyze . --fatal-infos
           flutter test --no-pub --concurrency=1
 
-      - name: Check Windows BLE and optional ALLBlue contracts
-        working-directory: dart
-        run: |
-          (cd devices/bluetooth_windows && flutter test --no-pub --concurrency=1)
-          (cd integrations/allblue && flutter test --no-pub --concurrency=1)
-          cd integrations/allblue_consumer_test
-          flutter pub get
-          flutter test --no-pub --concurrency=1
-
       - name: Lint psdk
         working-directory: dart
         run: melos run lint:all --no-select

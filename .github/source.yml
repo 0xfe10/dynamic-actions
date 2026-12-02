@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "79f80d60be2a161aefe7292acdb3ca5b7c6e6597"
+  sha: "34d518b6edd718c60b17e1bb77e736b245d7291e"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46952263085
+  run_id: 46952515957
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): attach optional ALLBlue channels to BLE GATT sessions (#104)"
+  message: "feat(apple): bridge BLE packet transport to ALLBlue 0.1.1 (#102)\n\n* feat(apple): route writes through the ALLBlue packet driver\n\n* fix(apple): enable native packets on Apple Silicon Macs\n\n* feat(apple): deliver notifications through scoped ALLBlue subscriptions\n\n* fix(ci): select the generated Apple package scheme\n\n* fix(apple): isolate subscription lifetime across static consumers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T19:28:37Z"
+  created_at: "2026-12-02T19:30:02Z"
