@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b293a8068d99c45abc579b1b0e50e03c0a07e11d"
+  sha: "4acbee576d246839ed55230a92380a6a05cc038b"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/slider-verification-feedback-theme"
-  run_id: 46971509711
+  ref_name: "main"
+  run_id: 46976686481
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): improve slider verification feedback contrast"
+  message: "fix(auth): improve slider verification feedback contrast (#857)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T21:11:22Z"
+  created_at: "2026-12-02T21:39:46Z"
