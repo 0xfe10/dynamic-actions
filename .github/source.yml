@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7fad09a8b3dc0a7d2386855b4c475ffb03eb6229"
+  sha: "9f5c702fd31cb34a676b5f7458c17ebab27f72fb"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46886637609
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-ar-scanner-theme"
+  run_id: 46888342558
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve AR cover picker contrast (#839)"
+  message: "fix(mellow): improve AR scanner contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T12:59:27Z"
+  created_at: "2026-12-02T13:08:48Z"
