@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b1fe2cdac71eb851b069cf4d35b4a3d5ebcc361e"
+  sha: "d98e777b9d5dc9e7fb9983f673b6041f1dba2d92"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/feedback-reply-actions"
-  run_id: 46845779364
+  ref_name: "main"
+  run_id: 46847965151
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(feedback): theme reply controls and progress"
+  message: "feat(editor): use App Runtime fonts and admin categories (#813)\n\n* feat(editor): load app fonts from runtime categories\n\n* test(localization): preserve the published language pack fixture"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T08:55:11Z"
+  created_at: "2026-12-02T09:09:03Z"
