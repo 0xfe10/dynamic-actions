@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9d3dbf52786e10c4b55c0e654bcf7f0e11c5dc88"
+  sha: "277f833e0d95d419c5e5cd5036e04e96af2f5284"
   ref_type: "branch"
-  ref_name: "fix/settings-entry-803"
-  run_id: 46855472933
+  ref_name: "main"
+  run_id: 46856362843
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): stabilize Settings while account security loads"
+  message: "fix(mellow): theme image-cut preview loading and errors (#822)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T09:53:18Z"
+  created_at: "2026-12-02T09:58:24Z"
