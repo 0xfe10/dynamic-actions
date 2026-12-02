@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d622d41ee4986610655301c6653bb3d2f3134651"
+  sha: "79f80d60be2a161aefe7292acdb3ca5b7c6e6597"
   ref_type: "branch"
-  ref_name: "feat/allblue-ble-92-ci"
-  run_id: 46950600070
+  ref_name: "main"
+  run_id: 46952263085
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(java): verify ALLBlue resolution and legacy device contracts (#103)"
+  message: "feat(dart): attach optional ALLBlue channels to BLE GATT sessions (#104)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T19:20:21Z"
+  created_at: "2026-12-02T19:28:37Z"
