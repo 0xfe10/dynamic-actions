@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9f5c702fd31cb34a676b5f7458c17ebab27f72fb"
+  sha: "d5dbdd3c319962b05abbeb9dd5b2c565867b8ab8"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-ar-scanner-theme"
-  run_id: 46888342558
+  ref_name: "feat/region-driven-runtime"
+  run_id: 46889829485
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve AR scanner contrast"
+  message: "feat(runtime): decouple app language from regional data"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T13:08:48Z"
+  created_at: "2026-12-02T13:17:28Z"
