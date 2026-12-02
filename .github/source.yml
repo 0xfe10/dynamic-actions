@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ab97b92f5a50b2deb1f88de251c54e082552a7af"
+  sha: "cded5ba328f7af0a926829a1141784f1e796bcb3"
   ref_type: "branch"
   ref_name: "ao/printer-protocols/cosmos-765"
-  run_id: 46934240457
+  run_id: 46935520898
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devicecatalog): pin the matching Orion client for staging checks"
+  message: "fix(devicecatalog): preserve Bluetooth conflict reporting on enable"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T17:42:03Z"
+  created_at: "2026-12-02T18:04:43Z"
