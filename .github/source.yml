@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a95ab5dbd93816e8dc0e2a2aba19d66742cf3c5e"
+  sha: "bb2f7ffd9956901297049b8177d6baa876001ff6"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-carrier-sheet-theme"
-  run_id: 46958197895
+  ref_name: "main"
+  run_id: 46962734917
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve carrier sign-in sheet contrast"
+  message: "fix(mellow): improve carrier sign-in sheet contrast (#854)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T19:59:31Z"
+  created_at: "2026-12-02T20:23:37Z"
