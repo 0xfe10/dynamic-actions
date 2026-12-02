@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "047fc3d2ee1bc25a33d9d9ab282c9150e17ab24e"
+  sha: "b601531812ae88548b7d70c5ba8fa09fe116c87b"
   ref_type: "branch"
-  ref_name: "feat/cosmos-765-printer-protocols"
-  run_id: 46933766738
+  ref_name: "feat/ao-prtmax-1156-offline-v4"
+  run_id: 46935553650
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(printers): select declared command protocols from the catalog"
+  message: "feat(rigel): assemble scoped Dalim v4 offline snapshots"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T17:33:50Z"
+  created_at: "2026-12-02T18:05:22Z"
