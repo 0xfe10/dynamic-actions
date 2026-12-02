@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "14cb9ce09269b6e30811bb5dbb0ac8482030f632"
+  sha: "365804b95f0ea864c060898af1cd17fb92e0eefa"
   ref_type: "branch"
-  ref_name: "ao/guest-cleanup/cosmos-824"
-  run_id: 46920692613
+  ref_name: "main"
+  run_id: 46927844188
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin submodule for runtime client doc-comment sync"
+  message: "chore(mercury): remove residual guest wording and switch public voter key prefix (#841)\n\n* chore(mercury): remove residual guest wording and switch public voter key prefix\n\n* chore(orion): pin submodule for runtime client doc-comment sync"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T15:56:54Z"
+  created_at: "2026-12-02T16:41:35Z"
