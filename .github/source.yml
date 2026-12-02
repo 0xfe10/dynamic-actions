@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "33f76712c623ea1dc49b4e1d8641dd5c9c7a9e0a"
+  sha: "df5c7b340711e52ec0b5847bbf54bbffb5866e35"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46906287968
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-ar-home-theme"
+  run_id: 46906732108
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-plaza): isolate scrolling and speed up native editor handoff (#843)"
+  message: "fix(mellow): improve AR home contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T14:45:37Z"
+  created_at: "2026-12-02T14:47:53Z"
