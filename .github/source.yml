@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "79044b7e3ad637ede01a5e031040a4ca55a4e171"
+  sha: "10c3e755eefd8752f7b3d22ec3eddb93e1552e56"
   ref_type: "branch"
   ref_name: "refactor/allblue-network-860"
-  run_id: 46993057429
+  run_id: 46994844249
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(wifi): open printer TCP channels with ALLBlue"
+  message: "fix(wifi): cancel pending TCP opens and close failed channels"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T23:16:42Z"
+  created_at: "2026-12-02T23:28:04Z"
