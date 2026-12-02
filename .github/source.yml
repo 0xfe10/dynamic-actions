@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "04c0991706e8fb535d5893ea28a60cf4b46cf93a"
+  sha: "bfe740f5206596472c0a49e258bac1beb4b6e859"
   ref_type: "branch"
-  ref_name: "feat/allblue-v020-94"
-  run_id: 46992096196
+  ref_name: "main"
+  run_id: 46993693580
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(java): integrate compatible ALLBlue 0.2.0 hardware paths"
+  message: "feat(js): migrate MiniApp BLE and WebUSB to ALLBlue 0.2.0 (#111)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T23:10:39Z"
+  created_at: "2026-12-02T23:20:43Z"
