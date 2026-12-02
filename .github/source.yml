@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "0e6d8b35b88390b33fa4e09b110034ede8c775b2"
+  sha: "1d88d90f7fb987dbcf2cbbdcf2cdb11349a660f5"
   ref_type: "branch"
   ref_name: "feat/apple-allblue-v020-1194"
-  run_id: 46986350387
+  run_id: 46988045956
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(apple): upgrade the shared packet bridge to ALLBlue 0.2.0"
+  message: "fix(apple): link SystemConfiguration for the iOS archive"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T22:34:54Z"
+  created_at: "2026-12-02T22:45:07Z"
