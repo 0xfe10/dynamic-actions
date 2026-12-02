@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4fbc967fdde3fef178abed792a95a4836389eec0"
+  sha: "e237a4e690220fb2acec677035fdebf001fc4721"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46869740881
+  run_id: 46870236500
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(home): route independent print features through the native editor (#828)"
+  message: "feat(editor): persist downloaded catalog fonts for offline reuse (#833)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:17:45Z"
+  created_at: "2026-12-02T11:20:56Z"
