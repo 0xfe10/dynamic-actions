@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "9b5b82a2fe8a10c2db553471e72f7c7de6a76f64"
+  sha: "a33f74a4edc1aa53406815e09e18ad3632497480"
   ref_type: "branch"
   ref_name: "fix/appleble-sync-read"
-  run_id: 46969689097
+  run_id: 46971106275
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(appleble): correct Xcode framework source membership"
+  message: "fix(appleble): generate the framework Info.plist"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T21:01:21Z"
+  created_at: "2026-12-02T21:08:55Z"
