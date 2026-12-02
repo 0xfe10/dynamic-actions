@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f75be67dd2e689f8c4cd78195c09166076bd73cf"
+  sha: "5ef7a31a6861b7b04c5c13d51d0b3393923676e4"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46870647541
+  ref_name: "ao/prtmax-1093-device-support-guide"
+  run_id: 46870751633
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template_plaza): publish search history after persistence (#832)"
+  message: "feat(mellow): unify device guides and browse support by model"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:23:15Z"
+  created_at: "2026-12-02T11:23:51Z"
