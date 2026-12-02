@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "287bd5e23e02d91d8c2f3a6a10ae0a9b48a3168d"
+  sha: "d0610e509deb4e70419628d816d2e2431a8f7d60"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46907440329
+  run_id: 46909632959
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(bluetooth): recover hung scans and verify Dart BLE consumer contracts (#98)\n\n* fix(bluetooth): release the discovery queue after missing native callbacks\n\n* test(bluetooth): pin public provider and connected-device contracts"
+  message: "refactor(webusb): use ALLBlue channels with the selected USB device (#99)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T14:51:18Z"
+  created_at: "2026-12-02T15:02:13Z"
