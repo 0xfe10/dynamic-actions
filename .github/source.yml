@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e06423e127857516c199c2a796dba81fe2e026a8"
+  sha: "b293a8068d99c45abc579b1b0e50e03c0a07e11d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46969876854
+  ref_name: "ao/orion-widgets-theme-audit/fix/slider-verification-feedback-theme"
+  run_id: 46971509711
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ai-portrait): connect portrait generation to Mercury Runtime (#855)"
+  message: "fix(auth): improve slider verification feedback contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T21:02:31Z"
+  created_at: "2026-12-02T21:11:22Z"
