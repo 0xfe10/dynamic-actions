@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c830284e30746eca898fae162ed5d97a0108fd82"
+  sha: "ab97b92f5a50b2deb1f88de251c54e082552a7af"
   ref_type: "branch"
-  ref_name: "feat/cosmos-781-offline-datasets"
-  run_id: 46934217789
+  ref_name: "ao/printer-protocols/cosmos-765"
+  run_id: 46934240457
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): negotiate and verify v4 offline build snapshots"
+  message: "fix(devicecatalog): pin the matching Orion client for staging checks"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T17:41:34Z"
+  created_at: "2026-12-02T17:42:03Z"
