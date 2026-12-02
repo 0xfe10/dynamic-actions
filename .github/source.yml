@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "050bb88f9f8e8f76e481699a48ee6a68f783f23d"
+  sha: "d428470377c5c64b5d329c6e850f79bba16131eb"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-route-headers"
-  run_id: 46977890058
+  ref_name: "main"
+  run_id: 46983277872
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve secondary authentication header contrast"
+  message: "fix(mellow): improve secondary authentication header contrast (#858)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T21:46:21Z"
+  created_at: "2026-12-02T22:16:47Z"
