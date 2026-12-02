@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0e19bf348569e64d4f6303c4757438335b76acab"
+  sha: "ca5aa69460d69a5654e093d7096c39171ce0e992"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46819433480
+  ref_name: "chenas"
+  run_id: 46820071585
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme compose attachment removal (#791)"
-  authors: ["0xfe10"]
+  message: "\u5b57\u4f53\u8c03\u6574"
+  authors: ["0xfe10","chenanshun"]
 dispatch:
-  created_at: "2026-12-02T05:45:46Z"
+  created_at: "2026-12-02T05:50:48Z"
