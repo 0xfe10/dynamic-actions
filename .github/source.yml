@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cec689042cdc576f0562d1d47923bc53117bfaba"
+  sha: "1d1d235a07c766eaba82116518f80f37e97fdb73"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46878979936
+  run_id: 46880638681
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow,breeze,localization): localize default shell menu and bottom bar labels across locale switches (#837)"
+  message: "fix(mellow): theme AR capture controls and progress (#838)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T12:13:53Z"
+  created_at: "2026-12-02T12:23:58Z"
