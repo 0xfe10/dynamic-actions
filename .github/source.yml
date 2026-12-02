@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c519e8c1039f2476f433f8e07547623d097f6116"
+  sha: "e34d7827e8ba8b08db63cdc8ccc78d47838043f3"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-cut-tile-states"
-  run_id: 46851946555
+  ref_name: "fix/prtmax-1071-border-export"
+  run_id: 46854149264
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme image-cut preview loading and errors"
+  message: "fix(editor): await decoded text borders before offscreen export"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T09:32:15Z"
+  created_at: "2026-12-02T09:45:46Z"
