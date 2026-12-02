@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "594ebf9a40cf7f6f057823996ae37c08bb825834"
+  sha: "05b89d3a4324fc575a2a9fc7f94b8db0d5412160"
   ref_type: "branch"
-  ref_name: "feat/persistent-font-cache"
-  run_id: 46866398600
+  ref_name: "main"
+  run_id: 46868246557
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): persist downloaded catalog fonts for offline reuse"
+  message: "fix(widgets,editor): keep transparent disabled OrnButton alpha zero (#829)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T10:57:55Z"
+  created_at: "2026-12-02T11:09:19Z"
