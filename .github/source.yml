@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "bf6de91a07c6a918a4e41875691bf9fec9825094"
+  sha: "32d62908a597668faf2722e6d1fe7237aeefd80f"
   ref_type: "branch"
-  ref_name: "feat/issue-95-apple-allblue"
-  run_id: 46939605327
+  ref_name: "feat/issue-94-allblue"
+  run_id: 46940483480
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(apple): route writes through the ALLBlue packet driver"
+  message: "test(java): verify ALLBlue resolution and legacy device contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T18:24:37Z"
+  created_at: "2026-12-02T18:28:33Z"
