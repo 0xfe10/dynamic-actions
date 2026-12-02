@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "365804b95f0ea864c060898af1cd17fb92e0eefa"
+  sha: "83c6fbbf777f28ed053c84fdc37d53973c2befc6"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46927844188
+  ref_name: "ao/printer-protocols/cosmos-765"
+  run_id: 46933811483
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(mercury): remove residual guest wording and switch public voter key prefix (#841)\n\n* chore(mercury): remove residual guest wording and switch public voter key prefix\n\n* chore(orion): pin submodule for runtime client doc-comment sync"
+  message: "feat(devicecatalog): publish ordered printer command protocols"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T16:41:35Z"
+  created_at: "2026-12-02T17:34:33Z"
