@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "87db8dd25ee374f1b1d9595f3f2f7f8b7a016c52"
+  sha: "982194c54e68fe568ba8c303f63fccdec93159a9"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46935950779
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-profile-text-theme"
+  run_id: 46937648781
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(printers): select declared command protocols from the catalog (#851)"
+  message: "fix(mellow): improve profile text editor contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T18:09:34Z"
+  created_at: "2026-12-02T18:16:30Z"
