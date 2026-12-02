@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "83c6fbbf777f28ed053c84fdc37d53973c2befc6"
+  sha: "bbf39687bf7d4c1473b6b8703047f482bf0cbdad"
   ref_type: "branch"
-  ref_name: "ao/printer-protocols/cosmos-765"
-  run_id: 46933811483
+  ref_name: "fix/cosmos-assets-ar"
+  run_id: 46933917192
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(devicecatalog): publish ordered printer command protocols"
+  message: "fix(mercury): align permanent asset and download contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T17:34:33Z"
+  created_at: "2026-12-02T17:36:09Z"
