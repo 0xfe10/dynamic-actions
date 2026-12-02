@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d5dbdd3c319962b05abbeb9dd5b2c565867b8ab8"
+  sha: "3ad00860a1bbb901cebb750d496c85d1714a28b8"
   ref_type: "branch"
-  ref_name: "feat/region-driven-runtime"
-  run_id: 46889829485
+  ref_name: "main"
+  run_id: 46890228327
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): decouple app language from regional data"
+  message: "Persist scoped printers and isolate Wi-Fi provisioning (#840)\n\n* feat(device-management): persist scoped printers and isolate Wi-Fi provisioning\n\n* test(mellow): verify provisioning returns to the saved directory\n\n* test(rigel): use valid identities for printable device fixtures\n\n* test(platform): identify simulated printers in support and print flows"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T13:17:28Z"
+  created_at: "2026-12-02T13:20:02Z"
