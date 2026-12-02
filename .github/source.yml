@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "bec69257a9e221816eccde44c0ddd8f1f7acefce"
+  sha: "65e470c03fcbe69c41391bb67e797d7d2be64568"
   ref_type: "branch"
   ref_name: "fix/appleble-sync-read"
-  run_id: 46965507362
+  run_id: 46968725974
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(appleble): implement synchronous device reads"
+  message: "fix(appleble): synchronize read registration and timeout cleanup"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T20:38:33Z"
+  created_at: "2026-12-02T20:55:53Z"
