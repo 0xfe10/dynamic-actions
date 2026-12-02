@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a24df4303ea2cbd489ef7f2595684d85d3a886a4"
+  sha: "720641926f028d49accade86c5ffb7e80219192f"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-sms-field-theme"
-  run_id: 46996995784
+  ref_name: "main"
+  run_id: 46999007619
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve SMS sign-in field contrast"
+  message: "refactor(wifi): adopt ALLBlue for printer networking (#862)\n\n* refactor(wifi): open printer TCP channels with ALLBlue\n\n* fix(wifi): cancel pending TCP opens and close failed channels"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T23:42:28Z"
+  created_at: "2026-12-02T23:56:13Z"
