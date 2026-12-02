@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "d6efecacdf4eee8f0aeea0f59393503fcb75d0f2"
-  ref_type: "tag"
-  ref_name: "v0.6.0"
-  run_id: 46802724655
+  sha: "82073f200284e6ea622f5d799a4329a4e1b423d0"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 46806911593
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat: streamline lottery pages and secure group access"
+  message: "fix: reconcile scheduled lottery rounds on save and pause"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-02T03:27:57Z"
+  created_at: "2026-12-02T04:02:13Z"
