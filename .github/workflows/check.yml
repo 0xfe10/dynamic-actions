@@ -116,6 +116,8 @@ jobs:
 
   check-rust:
     name: Check psdk-rust
+    env:
+      CARGO_BUILD_JOBS: "4"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -140,6 +142,10 @@ jobs:
       - name: Check psdk
         working-directory: rust
         run: cargo build
+
+      - name: Test ALLBlue transport through ConnectedDevice
+        working-directory: rust
+        run: cargo test -p psdk-father --features allblue-transport
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
@@ -169,6 +175,12 @@ jobs:
           cd compatible/hjinfo
           ./scripts/build.sh
 
+      - name: Verify the ALLBlue release header and shared library
+        run: |
+          cmake -S clang/allblue -B build/allblue -DCMAKE_C_COMPILER=clang
+          cmake --build build/allblue --parallel 2
+          ctest --test-dir build/allblue --output-on-failure
+
   check-go:
     name: Check psdk-go
     runs-on: ubuntu-latest
@@ -188,7 +200,21 @@ jobs:
 
       - name: Check psdk
         working-directory: go
-        run: go test ./frame/father/... ./frame/toolkit/... ./fruits/...
+        run: go test -p 2 ./frame/father/... ./frame/toolkit/... ./fruits/...
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go/allblue.mod
+          cache-dependency-path: go/allblue.sum
+
+      - name: Test the pinned Go native transport
+        working-directory: go
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libdbus-1-dev
+          make allblue-native
+          export CGO_ENABLED=1 CGO_LDFLAGS="-L$PWD/native/$(go env GOOS)_$(go env GOARCH)"
+          go test -p 2 -modfile=allblue.mod -tags allblue ./frame/device/bluetooth/manager
 
   check-dart:
     name: Check psdk-dart
