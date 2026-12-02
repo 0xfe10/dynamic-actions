@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "04a6fe5df62ea4adc865030b40d0bbca8c2c80e2"
+  sha: "79044b7e3ad637ede01a5e031040a4ca55a4e171"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-field-theme"
-  run_id: 46990813771
+  ref_name: "refactor/allblue-network-860"
+  run_id: 46993057429
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve authentication field contrast"
+  message: "refactor(wifi): open printer TCP channels with ALLBlue"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T23:02:26Z"
+  created_at: "2026-12-02T23:16:42Z"
