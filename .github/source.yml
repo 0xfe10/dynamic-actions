@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3ee96722df96003de01d2c1ee8b80a3118002275"
+  sha: "86570da28cefb145dad9f2f3119baa1481cc9c01"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-feedback-reply-input"
-  run_id: 46820158096
+  ref_name: "main"
+  run_id: 46825861299
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme feedback reply field"
-  authors: ["0xfe10"]
+  message: "fix(editor): \u8c03\u6574\u56fe\u7247\u7f16\u8f91\u5668\u5b57\u4f53 (#792)\n\n* fix(mellow): theme Wi-Fi directory recovery\n\n* \u5b57\u4f53\u8c03\u6574\n\n---------\n\nCo-authored-by: 0xfe10 <0xfe10@proton.me>"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-02T05:51:27Z"
+  created_at: "2026-12-02T06:35:54Z"
