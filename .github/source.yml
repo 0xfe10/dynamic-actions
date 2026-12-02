@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "405cd3ffc6086278579fd0a7da77f19c6d8fc5c9"
+  sha: "421a25d4cde2d866880dd6228381facaaa998c58"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46913128897
+  ref_name: "ao/runtime-sdk/orion-runtime-docs-824"
+  run_id: 46914070862
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve AR home contrast (#845)"
+  message: "chore(runtime-api): sync public endpoint doc comments"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T15:19:34Z"
+  created_at: "2026-12-02T15:24:26Z"
