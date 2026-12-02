@@ -224,11 +224,11 @@ jobs:
           dart analyze . --fatal-infos
           flutter test --no-pub --concurrency=1
 
-      - name: Check Windows BLE and optional ALLBlue contracts
+      - name: Check network, Windows BLE and optional ALLBlue contracts
         working-directory: dart
         run: |
           (cd devices/bluetooth_windows && flutter test --no-pub --concurrency=1)
-          (cd integrations/allblue && flutter test --no-pub --concurrency=1)
+          (cd integrations/allblue && flutter test --no-pub --concurrency=1 ../../devices/network/test test)
           cd integrations/allblue_consumer_test
           flutter pub get
           flutter test --no-pub --concurrency=1
@@ -242,6 +242,19 @@ jobs:
         run: |
           melos bootstrap
           melos run test --no-select
+
+      - name: Setup Flutter 3.32.8 for standalone network consumers
+        uses: flutter-actions/setup-flutter@v3
+        with:
+          channel: stable
+          version: '3.32.8'
+
+      - name: Verify standalone network on Dart 3.8.1
+        working-directory: dart/devices/network
+        run: |
+          flutter --version --machine | jq -e '.frameworkVersion == "3.32.8" and (.dartSdkVersion | startswith("3.8.1"))'
+          flutter pub get
+          flutter test --no-pub --concurrency=1
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
