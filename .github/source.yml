@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "acacc13cb8cf453a4f1ee1e5eed53f94e4faf040"
+  sha: "e18f1b64257a81f3a5b4a68e1b8d6a94924e3bdf"
   ref_type: "branch"
-  ref_name: "feat/mellow-primary-menu-800"
-  run_id: 46857008497
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-library-template-thumbnails"
+  run_id: 46857381109
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mellow): refine home primary menu odd/even and wide-screen bento layout"
+  message: "fix(mellow): theme library template thumbnail states"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T10:02:16Z"
+  created_at: "2026-12-02T10:04:25Z"
