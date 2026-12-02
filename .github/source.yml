@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6374725750d423fe1d81b4793d0ced3a6967fbd3"
+  sha: "9de7a9ee3b5b704a001b6deb86f732e0ca200bdd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46874807521
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-ar-capture-theme"
+  run_id: 46876042943
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme compliance sign-in and export (#834)"
+  message: "fix(mellow): theme AR capture controls and progress"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:48:30Z"
+  created_at: "2026-12-02T11:56:00Z"
