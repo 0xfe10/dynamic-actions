@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b601531812ae88548b7d70c5ba8fa09fe116c87b"
+  sha: "87db8dd25ee374f1b1d9595f3f2f7f8b7a016c52"
   ref_type: "branch"
-  ref_name: "feat/ao-prtmax-1156-offline-v4"
-  run_id: 46935553650
+  ref_name: "main"
+  run_id: 46935950779
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rigel): assemble scoped Dalim v4 offline snapshots"
+  message: "feat(printers): select declared command protocols from the catalog (#851)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T18:05:22Z"
+  created_at: "2026-12-02T18:09:34Z"
