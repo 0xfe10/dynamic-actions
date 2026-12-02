@@ -2,10 +2,10 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1ba10a939647c7f629c5114a7c64ba7205c6b2d7"
+  sha: "281396edc500f9ebd82d0317de5e45053e55dd48"
   ref_type: "branch"
   ref_name: "ao/printer-protocols/cosmos-765"
-  run_id: 46937332854
+  run_id: 46946926832
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "chore(orion): pin the merged printer protocol companion"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T18:16:41Z"
+  created_at: "2026-12-02T19:04:20Z"
