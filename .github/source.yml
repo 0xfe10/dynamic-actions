@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "05d71432864bcde97e014952d614c8a90d6d4f66"
+  sha: "ac69f1e45f40c7ad7f2abc2bec762a35e803ad73"
   ref_type: "branch"
-  ref_name: "feat/psdk-93-dart-classic-usb"
-  run_id: 46913919540
+  ref_name: "main"
+  run_id: 46915757258
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): integrate ALLBlue Classic and USB transports"
+  message: "chore(go): advance gitlink to the verified ALLBlue SDK (#100)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T15:23:26Z"
+  created_at: "2026-12-02T15:32:20Z"
