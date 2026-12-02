@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1c5e5cd89dd55a3272e116141a9227d6b2849d6a"
+  sha: "ada5f053ce92b792b501997f8d156140b2517682"
   ref_type: "branch"
   ref_name: "fix/runtime-region-837"
-  run_id: 46881779214
+  run_id: 46885500679
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): serve regional catalog text independently of UI locale"
+  message: "fix(telemetry): capture UI locale before runtime request rejection"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T12:30:42Z"
+  created_at: "2026-12-02T12:52:39Z"
