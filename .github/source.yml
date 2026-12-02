@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4dade4cbb2b45439a463ce3de990d76067ac5c7b"
+  sha: "6374725750d423fe1d81b4793d0ced3a6967fbd3"
   ref_type: "branch"
-  ref_name: "ao/locale-override/fix-shell-locale-818"
-  run_id: 46874043579
+  ref_name: "main"
+  run_id: 46874807521
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow,breeze,localization): localize default shell menu and bottom bar labels across locale switches"
+  message: "fix(mellow): theme compliance sign-in and export (#834)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:43:53Z"
+  created_at: "2026-12-02T11:48:30Z"
