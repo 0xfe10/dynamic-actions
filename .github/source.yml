@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "6716f772fda2c2f4fd734a134c4a6c4abd148a55"
+  sha: "a893c655280c0af05038216a2eae0dc83e21cb1c"
   ref_type: "branch"
-  ref_name: "feat/psdk-93-dart-classic-usb"
-  run_id: 46916996009
+  ref_name: "main"
+  run_id: 46919801680
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(dart): select Flutter providers with the correct test runner"
+  message: "feat(dart): integrate ALLBlue Classic and USB behind existing providers (#101)\n\n* feat(dart): integrate ALLBlue Classic and USB transports\n\n* fix(dart): select Flutter providers with the correct test runner"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T15:38:38Z"
+  created_at: "2026-12-02T15:52:07Z"
