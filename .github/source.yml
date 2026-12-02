@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d776968169ec43f4094d2dc6efb479a9c013a947"
+  sha: "868f4dad29fbadda6cf06117280dd3dc4031180c"
   ref_type: "branch"
-  ref_name: "refactor/independent-editor-features"
-  run_id: 46864915318
+  ref_name: "fix/prtmax-1088-search-history-795"
+  run_id: 46866005097
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(home): route independent print features through the native editor"
+  message: "fix(template_plaza): publish search history after persistence"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T10:48:51Z"
+  created_at: "2026-12-02T10:55:34Z"
