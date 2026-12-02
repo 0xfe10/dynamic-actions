@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e4fb5b34a5d9aab7fa1bd32d6a4b3205c15fe26d"
+  sha: "7715b3503a9632789080cebb47752479b60d9283"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46906327939
+  ref_name: "ao/guest-cleanup/cosmos-824"
+  run_id: 46909804170
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): separate regional catalogs from client language (#840)\n\n* fix(runtime): serve regional catalog text independently of UI locale\n\n* fix(telemetry): capture UI locale before runtime request rejection\n\n* test(vega): verify optional shell labels in browser\n\n* chore(orion): pin region-driven runtime client"
+  message: "chore(mercury): remove residual guest wording and switch public voter key prefix"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T14:45:56Z"
+  created_at: "2026-12-02T15:03:09Z"
