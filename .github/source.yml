@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "33e4f9f8026f1962e73bb606005e0ef984a5f69b"
+  sha: "a51947eea5732e729219ed8812c12e9c97e49d14"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-feedback-media-theme"
-  run_id: 46801089662
+  ref_name: "lxw"
+  run_id: 46803662727
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme feedback attachment previews"
-  authors: ["0xfe10"]
+  message: "\u4e0b\u62c9\u5237\u65b0"
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-02T03:14:40Z"
+  created_at: "2026-12-02T03:35:36Z"
