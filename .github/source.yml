@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "6a95cfda919f43955a9302ec37f992d4e6433ee7"
+  sha: "507b7baa03e4a19279deb346e51fb569a9891324"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46734725438
+  ref_name: "feat/runtime-fonts-833"
+  run_id: 46838135335
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(mercury): configure local GeoIP lookup (#832)"
+  message: "feat(fonts): add custom categories and canonical runtime font catalog"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T20:10:56Z"
+  created_at: "2026-12-02T08:05:41Z"
