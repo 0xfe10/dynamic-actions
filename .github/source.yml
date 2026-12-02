@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "eeadfcaffc3f2610248e2a298d5d11d8d442ea6e"
+  sha: "2571b2773719105e1e90275b96f96f4a59cb47e5"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46997590317
+  run_id: 46997852588
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): upgrade hardware bindings and add optional ALLBlue network adapter (#110)\n\n* feat(dart): upgrade hardware transports to ALLBlue 0.2.0\n\n* feat(dart): add opt-in ALLBlue network adapter"
+  message: "fix(java): wait for discovery receive to release the port (#114)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T23:46:27Z"
+  created_at: "2026-12-02T23:48:18Z"
