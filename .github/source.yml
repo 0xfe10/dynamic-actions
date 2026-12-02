@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b49364e0a612939a667249e93cb962bd6e6b8421"
+  sha: "fd293f2695d8db5b20970674da0834aa7b4d2253"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46947264302
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-profile-region-theme"
+  run_id: 46949500672
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve profile text editor contrast (#850)"
+  message: "fix(mellow): improve profile region picker contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T19:05:52Z"
+  created_at: "2026-12-02T19:15:51Z"
