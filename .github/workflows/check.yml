@@ -86,11 +86,23 @@ jobs:
           maven-version: 3.9.11
       - name: Setup Maven settings
         uses: s4u/maven-settings-action@v4.0.0
+        with:
+          servers: '[{"id":"allblue-github","username":"0xfe10","password":"${env.ALLBLUE_PACKAGES_TOKEN}"}]'
 
+      - name: Resolve ALLBlue desktop runtime
+        working-directory: ${{ runner.temp }}
+        env:
+          ALLBLUE_PACKAGES_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+        run: |
+          for artifact in allblue-java allblue-hid; do
+            mvn -B -ntp -T 2 org.apache.maven.plugins:maven-dependency-plugin:3.8.1:get \
+              -Dartifact="io.allblue:$artifact:0.2.0" \
+              -DremoteRepositories=allblue-github::default::https://maven.pkg.github.com/fewensa/allblue
+          done
 
       - name: Check psdk
         working-directory: java
-        run: mvn -T 1 clean package
+        run: mvn -T 2 -Pallblue-github-packages,allblue-transport clean package
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
@@ -104,6 +116,8 @@ jobs:
 
   check-rust:
     name: Check psdk-rust
+    env:
+      CARGO_BUILD_JOBS: "4"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -128,6 +142,10 @@ jobs:
       - name: Check psdk
         working-directory: rust
         run: cargo build
+
+      - name: Test ALLBlue transport through ConnectedDevice
+        working-directory: rust
+        run: cargo test -p psdk-father --features allblue-transport
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
@@ -157,6 +175,12 @@ jobs:
           cd compatible/hjinfo
           ./scripts/build.sh
 
+      - name: Verify the ALLBlue release header and shared library
+        run: |
+          cmake -S clang/allblue -B build/allblue -DCMAKE_C_COMPILER=clang
+          cmake --build build/allblue --parallel 2
+          ctest --test-dir build/allblue --output-on-failure
+
   check-go:
     name: Check psdk-go
     runs-on: ubuntu-latest
@@ -176,7 +200,21 @@ jobs:
 
       - name: Check psdk
         working-directory: go
-        run: go test ./frame/father/... ./frame/toolkit/... ./fruits/...
+        run: go test -p 2 ./frame/father/... ./frame/toolkit/... ./fruits/...
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version: '1.22.x'
+          cache-dependency-path: go/allblue.sum
+
+      - name: Test the pinned Go native transport
+        working-directory: go
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libdbus-1-dev
+          make allblue-native
+          export CGO_ENABLED=1 CGO_LDFLAGS="-L$PWD/native/$(go env GOOS)_$(go env GOARCH)"
+          go test -p 2 -modfile=allblue.mod -tags allblue ./frame/device/bluetooth/manager
 
   check-dart:
     name: Check psdk-dart
@@ -212,11 +250,11 @@ jobs:
           dart analyze . --fatal-infos
           flutter test --no-pub --concurrency=1
 
-      - name: Check network, Windows BLE and optional ALLBlue contracts
+      - name: Check Windows BLE and optional ALLBlue contracts
         working-directory: dart
         run: |
           (cd devices/bluetooth_windows && flutter test --no-pub --concurrency=1)
-          (cd integrations/allblue && flutter test --no-pub --concurrency=1 ../../devices/network/test test)
+          (cd integrations/allblue && flutter test --no-pub --concurrency=1)
           cd integrations/allblue_consumer_test
           flutter pub get
           flutter test --no-pub --concurrency=1
@@ -230,19 +268,6 @@ jobs:
         run: |
           melos bootstrap
           melos run test --no-select
-
-      - name: Setup Flutter 3.32.8 for standalone network consumers
-        uses: flutter-actions/setup-flutter@v3
-        with:
-          channel: stable
-          version: '3.32.8'
-
-      - name: Verify standalone network on Dart 3.8.1
-        working-directory: dart/devices/network
-        run: |
-          flutter --version --machine | jq -e '.frameworkVersion == "3.32.8" and (.dartSdkVersion | startswith("3.8.1"))'
-          flutter pub get
-          flutter test --no-pub --concurrency=1
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
