@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "64257dd6856939a333ea0419f267dbb8229d420f"
+  sha: "d78e31aa8aec8a17aae649e175c68ff05cd3a844"
   ref_type: "branch"
-  ref_name: "ao/you-are-assigned-3/editor-features"
-  run_id: 46857976998
+  ref_name: "ao/feedback-preview-2/initial-feedback-preview"
+  run_id: 46859964746
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(platformfeature): bind Home entries to independent features"
+  message: "test(feedback): assert original previews throughout reply tracking"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T10:07:53Z"
+  created_at: "2026-12-02T10:19:39Z"
