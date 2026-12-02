@@ -86,11 +86,23 @@ jobs:
           maven-version: 3.9.11
       - name: Setup Maven settings
         uses: s4u/maven-settings-action@v4.0.0
+        with:
+          servers: '[{"id":"allblue-github","username":"0xfe10","password":"${env.ALLBLUE_PACKAGES_TOKEN}"}]'
 
+      - name: Resolve ALLBlue desktop runtime
+        working-directory: ${{ runner.temp }}
+        env:
+          ALLBLUE_PACKAGES_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+        run: |
+          for artifact in allblue-java allblue-hid; do
+            mvn -B -ntp -T 2 org.apache.maven.plugins:maven-dependency-plugin:3.8.1:get \
+              -Dartifact="io.allblue:$artifact:0.2.0" \
+              -DremoteRepositories=allblue-github::default::https://maven.pkg.github.com/fewensa/allblue
+          done
 
       - name: Check psdk
         working-directory: java
-        run: mvn -T 1 clean package
+        run: mvn -T 2 -Pallblue-github-packages,allblue-transport clean package
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
