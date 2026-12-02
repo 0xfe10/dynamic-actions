@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1fee22d598a168cefd5e14ffdbb3666c19d34eb4"
+  sha: "fb2b149982355d331570c4bff9a6ec6505774282"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46894364593
+  ref_name: "fix/template-plaza-814-816"
+  run_id: 46896800965
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): decouple app language from regional data (#842)"
+  message: "fix(template-plaza): isolate scrolling and speed up native editor handoff"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T13:42:41Z"
+  created_at: "2026-12-02T13:56:08Z"
