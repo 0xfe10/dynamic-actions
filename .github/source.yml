@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "42ce8f14e535ebfefd1c4a4d2f44dfd45a3b03d6"
+  sha: "a24df4303ea2cbd489ef7f2595684d85d3a886a4"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46996033062
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-sms-field-theme"
+  run_id: 46996995784
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve authentication field contrast (#861)"
+  message: "fix(mellow): improve SMS sign-in field contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T23:35:53Z"
+  created_at: "2026-12-02T23:42:28Z"
