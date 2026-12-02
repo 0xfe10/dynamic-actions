@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bf8a3602ca37ddc3aa5bbad27d78edbcae1dc51e"
+  sha: "e2d4b36637d46e1e9f830e1d085e8fb54933b0b6"
   ref_type: "branch"
   ref_name: "feat/runtime-fonts-797"
-  run_id: 46841955034
+  run_id: 46843183570
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): load app fonts from runtime categories"
+  message: "test(localization): preserve the published language pack fixture"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T08:30:58Z"
+  created_at: "2026-12-02T08:38:51Z"
