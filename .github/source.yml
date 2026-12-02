@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "939a46662c60f8942a84c6670cc8959cffd34e6c"
+  sha: "a14604891152775585a75087862d419713797ce2"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/breeze-feedback-records-contrast"
-  run_id: 46835693122
+  ref_name: "main"
+  run_id: 46839433662
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(breeze): theme feedback records contrast"
+  message: "fix(breeze): theme feedback records contrast (#799)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T07:48:40Z"
+  created_at: "2026-12-02T08:14:21Z"
