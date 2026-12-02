@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "db3184dc37b5b7660da5937747e5bf5227f9a5fb"
+  sha: "a08601b4a764aa45b033982ddaebf8d8953b7807"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46782498485
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-wifi-router-discovery"
+  run_id: 46786979008
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): theme Wi-Fi directory recovery (#778)"
+  message: "fix(mellow): theme Wi-Fi router discovery"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T00:52:12Z"
+  created_at: "2026-12-02T01:25:04Z"
