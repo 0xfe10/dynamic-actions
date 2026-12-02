@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "6677fa355fb9c14ab5ce3a06282eb542d4b8f0fd"
+  sha: "1c5e5cd89dd55a3272e116141a9227d6b2849d6a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46876283044
+  ref_name: "fix/runtime-region-837"
+  run_id: 46881779214
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(platformfeature): bind Home entries to independent Features (#839)\n\n* refactor(platformfeature): bind Home entries to independent features\n\n* test(mercury): exercise the font rollback guard at its migration version\n\n* chore(orion): pin the independent Home editor features"
+  message: "fix(runtime): serve regional catalog text independently of UI locale"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:57:31Z"
+  created_at: "2026-12-02T12:30:42Z"
