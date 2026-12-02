@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e34d7827e8ba8b08db63cdc8ccc78d47838043f3"
+  sha: "9d3dbf52786e10c4b55c0e654bcf7f0e11c5dc88"
   ref_type: "branch"
-  ref_name: "fix/prtmax-1071-border-export"
-  run_id: 46854149264
+  ref_name: "fix/settings-entry-803"
+  run_id: 46855472933
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): await decoded text borders before offscreen export"
+  message: "fix(mellow): stabilize Settings while account security loads"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T09:45:46Z"
+  created_at: "2026-12-02T09:53:18Z"
