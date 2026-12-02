@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5d7fc96a2d1c92b6f2fcbd47141b12f13ce18792"
+  sha: "4600e53dd86afea4d2d533b273c4753bc24d69a4"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46876236211
+  run_id: 46877696959
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mellow): unify device support tabs and browse guides by printer model (#835)\n\n* feat(mellow): unify device guides and browse support by model\n\n* test(localization): refresh device guide fixture digests"
+  message: "feat(template-plaza): add scoped favorites and two-level swipe navigation (#836)\n\n* feat(template-plaza): page through categories and scoped favorites\n\n* fix(template-plaza): preserve explicit breadcrumb drill-down"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:57:23Z"
+  created_at: "2026-12-02T12:06:14Z"
