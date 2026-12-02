@@ -44,6 +44,14 @@ jobs:
             xcodebuild -scheme "$scheme" -destination "$destination" -jobs 2 \
               IPHONEOS_DEPLOYMENT_TARGET=13.0 CODE_SIGNING_ALLOWED=NO build
           done
+      - name: Test Swift appleBle and build for iOS
+        working-directory: swift/frame/device/appleBle
+        run: |
+          swift test -j 2
+          for destination in 'generic/platform=iOS' 'generic/platform=iOS Simulator'; do
+            xcodebuild -scheme appleBle -destination "$destination" -jobs 2 \
+              IPHONEOS_DEPLOYMENT_TARGET=13.0 CODE_SIGNING_ALLOWED=NO build
+          done
       - name: Build PSDK device frameworks
         run: |
           for scheme in adapter ibridge fsc appleble; do
@@ -202,6 +210,15 @@ jobs:
         working-directory: dart/devices/bluetooth_ble
         run: |
           dart analyze . --fatal-infos
+          flutter test --no-pub --concurrency=1
+
+      - name: Check Windows BLE and optional ALLBlue contracts
+        working-directory: dart
+        run: |
+          (cd devices/bluetooth_windows && flutter test --no-pub --concurrency=1)
+          (cd integrations/allblue && flutter test --no-pub --concurrency=1)
+          cd integrations/allblue_consumer_test
+          flutter pub get
           flutter test --no-pub --concurrency=1
 
       - name: Lint psdk
