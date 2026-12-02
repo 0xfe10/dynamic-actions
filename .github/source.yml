@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "bbf39687bf7d4c1473b6b8703047f482bf0cbdad"
+  sha: "c830284e30746eca898fae162ed5d97a0108fd82"
   ref_type: "branch"
-  ref_name: "fix/cosmos-assets-ar"
-  run_id: 46933917192
+  ref_name: "feat/cosmos-781-offline-datasets"
+  run_id: 46934217789
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): align permanent asset and download contracts"
+  message: "feat(mercury): negotiate and verify v4 offline build snapshots"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T17:36:09Z"
+  created_at: "2026-12-02T17:41:34Z"
