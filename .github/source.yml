@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9f671c117e8c4234e43f1451aad2b2d06862123f"
+  sha: "f6bb54029f8bb381d5f5cadcc5e63e34ec2442f2"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46861181972
+  ref_name: "fix/feedback-initial-preview-823"
+  run_id: 46862077852
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mellow): refine home primary menu odd/even and wide-screen bento layout (#826)"
+  message: "fix(feedback): keep the initial problem in ticket previews"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T10:26:43Z"
+  created_at: "2026-12-02T10:32:02Z"
