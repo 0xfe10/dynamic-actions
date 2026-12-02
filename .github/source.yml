@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4acbee576d246839ed55230a92380a6a05cc038b"
+  sha: "050bb88f9f8e8f76e481699a48ee6a68f783f23d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46976686481
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-route-headers"
+  run_id: 46977890058
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): improve slider verification feedback contrast (#857)"
+  message: "fix(mellow): improve secondary authentication header contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T21:39:46Z"
+  created_at: "2026-12-02T21:46:21Z"
