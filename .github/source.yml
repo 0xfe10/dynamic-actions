@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f8e21ce4e691f27a8ed93303bb1fb2884553a20d"
+  sha: "4dade4cbb2b45439a463ce3de990d76067ac5c7b"
   ref_type: "branch"
-  ref_name: "feat/template-plaza-category-navigation"
-  run_id: 46873645636
+  ref_name: "ao/locale-override/fix-shell-locale-818"
+  run_id: 46874043579
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-plaza): preserve explicit breadcrumb drill-down"
+  message: "fix(mellow,breeze,localization): localize default shell menu and bottom bar labels across locale switches"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T11:41:26Z"
+  created_at: "2026-12-02T11:43:53Z"
