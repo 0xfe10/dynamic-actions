@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "eb30de2150a5e473701b275deed47d6a1290b6a3"
+  sha: "a7d3a3580484ca0eb4ea6fe0f6f599ac4429f650"
   ref_type: "branch"
   ref_name: "feat/issue-95-apple-allblue"
-  run_id: 46942628321
+  run_id: 46942950946
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(apple): deliver notifications through scoped ALLBlue subscriptions"
+  message: "fix(ci): select the generated Apple package scheme"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T18:39:22Z"
+  created_at: "2026-12-02T18:41:09Z"

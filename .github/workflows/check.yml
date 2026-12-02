@@ -26,8 +26,22 @@ jobs:
           swift test -j 2 --package-path swift/frame/device/adapter
           cd swift/frame/device/allblueTransport
           swift test -j 2
+          xcodebuild -list -json > "$RUNNER_TEMP/packet-schemes.json"
+          scheme=$(python3 - "$RUNNER_TEMP/packet-schemes.json" <<'PYTHON'
+          import json, sys
+          info = json.load(open(sys.argv[1]))
+          schemes = info.get("workspace", info.get("project", {})).get("schemes", [])
+          print("Available schemes:", schemes, file=sys.stderr)
+          for name in ("allblueTransport", "allblueTransport-Package", "PSDKPacketTransport"):
+              if name in schemes:
+                  print(name)
+                  break
+          else:
+              sys.exit("Missing packet transport package scheme")
+          PYTHON
+          )
           for destination in 'generic/platform=iOS' 'generic/platform=iOS Simulator'; do
-            xcodebuild -scheme PSDKPacketTransport -destination "$destination" -jobs 2 \
+            xcodebuild -scheme "$scheme" -destination "$destination" -jobs 2 \
               IPHONEOS_DEPLOYMENT_TARGET=13.0 CODE_SIGNING_ALLOWED=NO build
           done
       - name: Build PSDK device frameworks
