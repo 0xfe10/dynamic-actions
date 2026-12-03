@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "649c51eecd8ffce0d82de464d19dbbce94ca8e8d"
+  sha: "62b6bb4f4848e772193dbc73d6d4fdd379935ebe"
   ref_type: "branch"
-  ref_name: "ao/allblue-upgrade-2/chore/psdk-js-swift-021"
-  run_id: 47048988189
+  ref_name: "fix/allblue-java-021"
+  run_id: 47049206370
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swift): preserve packet notification delivery threads"
+  message: "fix(java): preserve USB close method modifiers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T06:18:20Z"
+  created_at: "2026-12-03T06:20:13Z"
