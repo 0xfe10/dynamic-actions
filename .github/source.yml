@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7a76397317ea8e067321cf2c1d2ea01e01e0f2ba"
+  sha: "631f6fddf5d89eebe97754eae6793800c997e993"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47031413780
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-version-page-theme"
+  run_id: 47032247595
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve sign-in copy contrast (#874)"
+  message: "fix(mellow): improve app version page contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T03:56:13Z"
+  created_at: "2026-12-03T04:02:53Z"
