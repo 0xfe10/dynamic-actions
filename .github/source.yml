@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d63034066f54cc9e48b3559ce6ab0f019bd44334"
+  sha: "7a76397317ea8e067321cf2c1d2ea01e01e0f2ba"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47030992009
+  run_id: 47031413780
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ui): update personal center, settings, home layout, and easy_refresh wrapper (#869)\n\n* \u4e0b\u62c9\u5237\u65b0\n\n* 1. \u6211\u7684\u9996\u9875\u4fee\u6539\n2. \u8bbe\u7f6e\u754c\u9762bug\u4fee\u6539\n3. \u5237\u65b0\u63d2\u4ef6\n\n* fix(rigel): validate refresh states and updated personal center behavior\n\n---------\n\nCo-authored-by: 0xfe10 <0xfe10@proton.me>"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(mellow): improve sign-in copy contrast (#874)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T03:52:59Z"
+  created_at: "2026-12-03T03:56:13Z"
