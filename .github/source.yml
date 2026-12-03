@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "5d86c2141a6dbe7a8fad38d59d8eb45e6b508523"
+  sha: "ce461f9f128e724ab74c58f89a0550b1560c5094"
   ref_type: "branch"
-  ref_name: "fix/allblue-java-021"
-  run_id: 47051494182
+  ref_name: "main"
+  run_id: 47052508042
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(java): preserve blocking TCP stream reads"
+  message: "feat(dart): upgrade optional ALLBlue transports to 0.2.1 (#116)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T06:38:06Z"
+  created_at: "2026-12-03T06:45:54Z"
