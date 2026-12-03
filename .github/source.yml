@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "f217710f5ac92003cbb8ee3b14ccb1bb6049b4f8"
+  sha: "890f5aa1462e31d5fe342b3d87fd01bd66f77002"
   ref_type: "branch"
-  ref_name: "feat/psdk-allblue-021"
-  run_id: 47048428847
+  ref_name: "fix/allblue-java-021"
+  run_id: 47048683344
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): upgrade optional ALLBlue transports to 0.2.1"
+  message: "fix(java): adopt public ALLBlue 0.2.1 transports"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T06:13:58Z"
+  created_at: "2026-12-03T06:15:53Z"
