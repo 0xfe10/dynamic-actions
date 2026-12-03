@@ -220,13 +220,17 @@ jobs:
           token: '${{ secrets.GH_TOKEN_0XFE10 }}'
           submodules: recursive
 
-      - name: Setup Flutter SDK
+      - name: Setup Flutter 3.38.7
         uses: flutter-actions/setup-flutter@v3
         with:
           channel: stable
+          version: '3.38.7'
+
+      - name: Verify the Dart 3.10.7 baseline
+        run: flutter --version --machine | jq -e '.frameworkVersion == "3.38.7" and .dartSdkVersion == "3.10.7"'
 
       - name: Setup melos
-        run: dart pub global activate melos
+        run: dart pub global activate melos 6.3.3
 
       - name: Bootstrap Dart packages
         working-directory: dart
@@ -242,11 +246,12 @@ jobs:
           dart analyze . --fatal-infos
           flutter test --no-pub --concurrency=1
 
-      - name: Check network, Windows BLE and optional ALLBlue contracts
+      - name: Check the default Dart transport paths
         working-directory: dart
         run: |
-          (cd devices/bluetooth_windows && flutter test --no-pub --concurrency=1)
-          (cd integrations/allblue && flutter test --no-pub --concurrency=1 ../../devices/network/test test)
+          for package in devices/network devices/bluetooth_windows devices/bluetooth_classic devices/usb_android devices/usb_windows integrations/allblue; do
+            (cd "$package" && flutter test --no-pub --concurrency=1)
+          done
           cd integrations/allblue_consumer_test
           flutter pub get
           flutter test --no-pub --concurrency=1
@@ -260,19 +265,6 @@ jobs:
         run: |
           melos bootstrap
           melos run test --no-select
-
-      - name: Setup Flutter 3.32.8 for standalone network consumers
-        uses: flutter-actions/setup-flutter@v3
-        with:
-          channel: stable
-          version: '3.32.8'
-
-      - name: Verify standalone network on Dart 3.8.1
-        working-directory: dart/devices/network
-        run: |
-          flutter --version --machine | jq -e '.frameworkVersion == "3.32.8" and (.dartSdkVersion | startswith("3.8.1"))'
-          flutter pub get
-          flutter test --no-pub --concurrency=1
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
