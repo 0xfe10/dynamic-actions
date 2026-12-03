@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bb2e949527a7b98c2be3b49028967f6db1e655a0"
+  sha: "af59319657bcf50c1955b7d4e0d6b17e2e611e30"
   ref_type: "branch"
-  ref_name: "fix/prtmax-1236-ui-localization"
-  run_id: 47034948658
+  ref_name: "main"
+  run_id: 47036207579
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(localization): reconcile updated shell and personal center catalogs"
-  authors: ["0xfe10","ShuangZiMoYin"]
+  message: "fix(mellow): improve app version page contrast (#875)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T04:24:10Z"
+  created_at: "2026-12-03T04:34:32Z"
