@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "6cea5026fe82f8d8567282fbdae21f4a23ed1bef"
+  sha: "99535613bcd551c278015a9c51a3e76892cb8692"
   ref_type: "branch"
   ref_name: "feat/dart-allblue-consolidation"
-  run_id: 47186371000
+  run_id: 47203486071
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): adopt the live TCP socket through ALLBlue 0.2.3"
+  message: "fix(dart): pin ALLBlue 0.2.4 for TCP writes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T19:34:05Z"
+  created_at: "2026-12-03T21:09:02Z"
