@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "26b3b6735abb2d778f06e604221cd04ca56e5395"
+  sha: "841063d48fa3fc53e367788065d6365baa99749f"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-copy-theme"
-  run_id: 47028097477
+  ref_name: "main"
+  run_id: 47030798800
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve sign-in copy contrast"
-  authors: ["0xfe10"]
+  message: "fix(rigel_build): fallback empty personal-center labels to feature keys (#872)\n\n* \u6587\u672c\u7a7a\u5954\u6e83\u4fee\u590d\n\n* test(assembly): expect feature key for an empty personal center label\n\n---------\n\nCo-authored-by: 0xfe10 <0xfe10@proton.me>"
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-03T03:30:16Z"
+  created_at: "2026-12-03T03:51:25Z"
