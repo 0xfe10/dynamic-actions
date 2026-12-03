@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6e1aa3bc5b82d1913a80ac1f994931bd9659b83f"
+  sha: "c8b3e33f700c9e68dbea22a38f7c722d7831b8ee"
   ref_type: "branch"
-  ref_name: "lxw3"
-  run_id: 47055742865
+  ref_name: "main"
+  run_id: 47055934428
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u610f\u89c1\u53cd\u9988\uff0cUI\u8c03\u6574"
-  authors: ["ShuangZiMoYin"]
+  message: "refactor(wifi): migrate printer networking to ALLBlue 0.2.1 (#881)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T07:10:35Z"
+  created_at: "2026-12-03T07:12:06Z"
