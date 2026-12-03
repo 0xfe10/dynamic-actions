@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3670f7854b547343c5728136fda773e02f1e20aa"
+  sha: "f0a869997d258e5f66278581d9ecafa600f0163b"
   ref_type: "branch"
-  ref_name: "fix/ao-prtmax-1226-catalog-sta"
-  run_id: 47007731924
+  ref_name: "main"
+  run_id: 47011559440
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): honor verified catalog aliases and STA discovery history"
+  message: "fix(mellow): improve primary sign-in action contrast (#866)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T00:59:25Z"
+  created_at: "2026-12-03T01:26:44Z"
