@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0b3e26b213d97c0df3c76f3d87875f5a11e4197a"
+  sha: "a051e00f074df659f9b22eef4c896f5c72a89ec1"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47021207842
+  run_id: 47021563969
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): open diagnostic log details from feedback drafts (#871)"
+  message: "fix(mellow): improve secondary sign-in action contrast (#870)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T02:37:41Z"
+  created_at: "2026-12-03T02:40:39Z"
