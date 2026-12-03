@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5b9e1edd0bbf2559a2aeacbbc0ef3b0f884dc61e"
+  sha: "9f73b7a22c1f3e9bb6f0c24d5decc31363b1c9e8"
   ref_type: "branch"
-  ref_name: "lxw"
-  run_id: 47014093569
+  ref_name: "main"
+  run_id: 47016409052
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "1. \u6211\u7684\u9996\u9875\u4fee\u6539\n2. \u8bbe\u7f6e\u754c\u9762bug\u4fee\u6539\n3. \u5237\u65b0\u63d2\u4ef6"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(mellow): improve sign-in mode chip contrast (#868)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T01:44:55Z"
+  created_at: "2026-12-03T02:02:07Z"
