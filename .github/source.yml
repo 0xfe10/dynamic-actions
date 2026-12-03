@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "45950f6eca462ae4d057941e5930fecc4b7640f2"
+  sha: "dc6531f8388040b1d6fb857b7e59660aeebb49b7"
   ref_type: "branch"
-  ref_name: "feat/allblue-bindings-109"
-  run_id: 46998070712
+  ref_name: "main"
+  run_id: 46999626051
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): select the tagged Go toolchain by version"
+  message: "feat(bindings): integrate ALLBlue 0.2.0 Rust, Go and Clang transports (#113)\n\n* feat(bindings): integrate ALLBlue 0.2.0 Rust, Go and C transports\n\n* fix(ci): select the tagged Go toolchain by version"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T23:49:44Z"
+  created_at: "2026-12-03T00:00:47Z"
