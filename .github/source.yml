@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cf71cd97aa35b439f37353cd5937dd2a9f892241"
+  sha: "5ccb4ea01e7fdaed2bf8dc87fdb4a4ea8f662b6e"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-secondary-theme"
-  run_id: 47017161561
+  ref_name: "fix/mellow-feedback-log-865"
+  run_id: 47017856402
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve secondary sign-in action contrast"
+  message: "fix(mellow): open diagnostic log details from feedback drafts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T02:07:39Z"
+  created_at: "2026-12-03T02:12:46Z"
