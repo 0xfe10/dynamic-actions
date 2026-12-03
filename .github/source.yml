@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "de0454edfb89a3d11db952056e3d1d0326beb4f2"
+  sha: "2d41515d9cbdee278872c101af9a8196e99bafef"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-feedback-diagnostics-theme"
-  run_id: 47041706327
+  ref_name: "main"
+  run_id: 47045556233
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve feedback diagnostics contrast"
+  message: "fix(mellow): improve feedback diagnostics contrast (#878)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T05:19:45Z"
+  created_at: "2026-12-03T05:50:59Z"
