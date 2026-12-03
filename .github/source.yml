@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bf8479be4703a692571abe0531076f88c9b91b22"
+  sha: "712b5d7da2aff3be5bc3e321c659b6237ec54f3d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47065166512
+  ref_name: "fix/android-launch-splash"
+  run_id: 47073270316
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(orion): update interactive image operations (#882)\n\nUse typed filter and adjustment operations in the interactive image editor while preserving draft compatibility, image orientation, and Web preview and export parity."
-  authors: ["chenanshun"]
+  message: "fix(rigel): show the App splash on the launch screen\n\nAndroid drew a plain white window until the first Flutter frame and never\nused the splash written by rigel_build. iOS received the splash only at\n@1x, so devices loading @2x or @3x still showed the transparent template.\n\nrigel_build now fits the Cosmos splash (or the App icon) into a\ntransparent square. Android uses it for the pre-12 launch background and\nthe Android 12+ splash icon. iOS receives all three LaunchImage scales.\nWithout a build overlay, the launch screen falls back to the bundled\nlauncher icon."
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T08:17:29Z"
+  created_at: "2026-12-03T09:09:58Z"
