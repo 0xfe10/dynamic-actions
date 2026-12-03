@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b9728e10aa6deaebb541cf254c46c96af42271c5"
+  sha: "c4f550de231e42e2ffc5de477d2af88fc9dfe044"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47011600619
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-mode-chip-theme"
+  run_id: 47012496530
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): honor verified catalog aliases and STA discovery history (#867)"
+  message: "fix(mellow): improve sign-in mode chip contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T01:27:05Z"
+  created_at: "2026-12-03T01:33:21Z"
