@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "402cc74975a80f9f524bab55e093b4332d953734"
+  sha: "26b3b6735abb2d778f06e604221cd04ca56e5395"
   ref_type: "branch"
-  ref_name: "lxw"
-  run_id: 47027332709
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-copy-theme"
+  run_id: 47028097477
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): validate refresh states and updated personal center behavior"
+  message: "fix(mellow): improve sign-in copy contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T03:24:08Z"
+  created_at: "2026-12-03T03:30:16Z"
