@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "631f6fddf5d89eebe97754eae6793800c997e993"
+  sha: "ec24a734fa999e5c4ca76c62778a25d049ad60ab"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-version-page-theme"
-  run_id: 47032247595
+  ref_name: "fix/prtmax-1236-ui-localization"
+  run_id: 47033375089
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve app version page contrast"
+  message: "fix(localization): route production UI copy through Fluent"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T04:02:53Z"
+  created_at: "2026-12-03T04:11:50Z"
