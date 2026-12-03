@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "58e9d535cb85b5a30a07db386c9a56c35cd4a3d1"
+  sha: "e2be43a437f8fc7675b62b35f3e3a21f095bcc45"
   ref_type: "branch"
-  ref_name: "chore/psdk-97-rust-clang-go-021"
-  run_id: 47049923512
+  ref_name: "main"
+  run_id: 47051027278
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(bindings): upgrade Rust, Clang and Go to ALLBlue 0.2.1"
+  message: "chore(bindings): upgrade Rust, Clang and Go to ALLBlue 0.2.1 (#118)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T06:25:44Z"
+  created_at: "2026-12-03T06:34:33Z"
