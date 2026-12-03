@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a14ef33d8ba395fb694aef190dbbd3d43ef02faa"
+  sha: "49e54ad9086a15be2542d88311d71d9e9bb5d49e"
   ref_type: "branch"
-  ref_name: "fix/breeze-app-update-row"
-  run_id: 47132808623
+  ref_name: "fix/breeze-browse-favorites-chip"
+  run_id: 47133258918
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(breeze): use the shared app update settings row"
+  message: "fix(breeze): use the shared Browse Favorites chip"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T14:58:11Z"
+  created_at: "2026-12-03T15:00:28Z"
