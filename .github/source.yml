@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a2e6e2238a263a500ca96e68e07ef5e35a280510"
+  sha: "9121e33fc9a4bb55a18d81d1c2c93c3882e9e8fd"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47148056586
+  run_id: 47150308052
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(breeze): use the shared Browse Favorites chip (#889)\n\nUse the shared Orion filter chip for Browse Favorites, preserving its localized two-line label, heart states, keyboard focus, and hit target. Refs #579."
+  message: "fix(mellow): keep the consumable feed arrow readable (#890)\n\nRefs #579."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T16:13:56Z"
+  created_at: "2026-12-03T16:25:17Z"
