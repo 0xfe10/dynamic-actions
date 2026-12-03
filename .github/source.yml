@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "383775880d2daa8942a2d294fc2811f797813a15"
+  sha: "0585fce9e4c2f9f5caa6a9dba08f2d2930232339"
   ref_type: "branch"
-  ref_name: "refactor/orion-allblue-net-860"
-  run_id: 47052313894
+  ref_name: "chenas"
+  run_id: 47053946205
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(wifi): migrate printer networking to ALLBlue 0.2.1"
-  authors: ["0xfe10"]
+  message: "Merge remote-tracking branch 'origin/main' into chenas"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-03T06:44:22Z"
+  created_at: "2026-12-03T06:57:28Z"
