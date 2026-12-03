@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9f73b7a22c1f3e9bb6f0c24d5decc31363b1c9e8"
+  sha: "cf71cd97aa35b439f37353cd5937dd2a9f892241"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47016409052
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-secondary-theme"
+  run_id: 47017161561
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve sign-in mode chip contrast (#868)"
+  message: "fix(mellow): improve secondary sign-in action contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T02:02:07Z"
+  created_at: "2026-12-03T02:07:39Z"
