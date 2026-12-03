@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "0060705a3348dcf52e3c375d6b84c83fd3428d89"
+  sha: "ecd4a9016b3603846af4dc8cb40822717f7bfe5b"
   ref_type: "branch"
   ref_name: "feat/dart-allblue-consolidation"
-  run_id: 47100866498
+  run_id: 47104179508
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(dart): preserve hosted iOS printer identity and hotspot state"
+  message: "fix(dart): bound iOS peripheral identity lookups"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T11:57:34Z"
+  created_at: "2026-12-03T12:17:53Z"
