@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4d5e60db1c3c79b7ba9dbf0b5dc512c03423e56d"
+  sha: "78015357ceb3cb038a60edb2cc32a0ec4d7e7883"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47026449944
+  ref_name: "lxw2"
+  run_id: 47026877745
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): share authentication calling-code prefix (#873)"
+  message: "test(assembly): expect feature key for an empty personal center label"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T03:17:26Z"
+  created_at: "2026-12-03T03:20:40Z"
