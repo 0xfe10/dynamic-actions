@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "36a77e387daa8ba3cf028031ee5b9003dba407ab"
+  sha: "e33155450ccb55d3e7f3f3056b45b7d933b325e0"
   ref_type: "branch"
-  ref_name: "ao/orion-pin/chore-orion-allblue-net-021"
-  run_id: 47059710843
-  run_attempt: 1
+  ref_name: "main"
+  run_id: 47135759741
+  run_attempt: 2
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin ALLBlue 0.2.1 printer networking"
+  message: "chore(orion): pin ALLBlue 0.2.1 printer networking (#849)\n\nPart of #847"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T07:39:41Z"
+  created_at: "2026-12-03T15:42:32Z"
