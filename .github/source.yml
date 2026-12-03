@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d4595c5ead52509ba6337ed6d7900cee7868f2f1"
+  sha: "8459a0fb4e8d8eaf53e6ae5154d6c7f78b2aace2"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47073562637
+  ref_name: "chenas2"
+  run_id: 47100542352
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): show the App splash on the launch screen (#886)\n\nAndroid drew a plain white window until the first Flutter frame and never\nused the splash written by rigel_build. iOS received the splash only at\n@1x, so devices loading @2x or @3x still showed the transparent template.\n\nrigel_build now fits the Cosmos splash (or the App icon) into a\ntransparent square. Android uses it for the pre-12 launch background and\nthe Android 12+ splash icon. iOS receives all three LaunchImage scales.\nWithout a build overlay, the launch screen falls back to the bundled\nlauncher icon."
-  authors: ["0xfe10"]
+  message: "1.\u56fe\u7247\u7f16\u8f91\u5668\uff08\u8c03\u6574\uff09"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-03T09:11:40Z"
+  created_at: "2026-12-03T11:55:34Z"
