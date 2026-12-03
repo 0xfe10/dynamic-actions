@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5230e2207b3ad56d096db404cdba4725922d558b"
+  sha: "0b3e26b213d97c0df3c76f3d87875f5a11e4197a"
   ref_type: "branch"
-  ref_name: "lxw2"
-  run_id: 47018305794
+  ref_name: "main"
+  run_id: 47021207842
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u6587\u672c\u7a7a\u5954\u6e83\u4fee\u590d"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(mellow): open diagnostic log details from feedback drafts (#871)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T02:16:21Z"
+  created_at: "2026-12-03T02:37:41Z"
