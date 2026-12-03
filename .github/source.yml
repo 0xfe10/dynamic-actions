@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "e2be43a437f8fc7675b62b35f3e3a21f095bcc45"
+  sha: "0f4ca8d8591194b17b9a2e69e4cbafc2f1081654"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47051027278
+  ref_name: "fix/allblue-java-021"
+  run_id: 47051131519
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(bindings): upgrade Rust, Clang and Go to ALLBlue 0.2.1 (#118)"
+  message: "chore(java): sync with updated main"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T06:34:33Z"
+  created_at: "2026-12-03T06:35:09Z"
