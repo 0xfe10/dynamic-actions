@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "fd65dacfe7a19272d614f0641fbf4643176fedb9"
+  sha: "90476af7f7729e01e94f65433bd5c1b34b293fb5"
   ref_type: "branch"
   ref_name: "feat/dart-allblue-consolidation"
-  run_id: 47089746294
+  run_id: 47090010634
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): consolidate default ALLBlue transports"
+  message: "fix(dart): satisfy the baseline inkjet lint"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T10:48:55Z"
+  created_at: "2026-12-03T10:50:30Z"
