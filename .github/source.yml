@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8166cf1b53fe4dd99e1313e8e58ff1f02856718e"
+  sha: "bf8479be4703a692571abe0531076f88c9b91b22"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 47058222418
+  ref_name: "main"
+  run_id: 47065166512
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): retain the raster paint color exemption"
-  authors: ["0xfe10","ShuangZiMoYin"]
+  message: "fix(orion): update interactive image operations (#882)\n\nUse typed filter and adjustment operations in the interactive image editor while preserving draft compatibility, image orientation, and Web preview and export parity."
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-03T07:28:49Z"
+  created_at: "2026-12-03T08:17:29Z"
