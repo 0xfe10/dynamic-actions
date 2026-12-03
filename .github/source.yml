@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a13a5ebfcc1f001121abfc642365611227b70db9"
+  sha: "fd56190f9b6f43f31626767ce6b80a7a9a056965"
   ref_type: "branch"
-  ref_name: "ao/cosmos-editor-tests/fix-vega-localized-validation"
-  run_id: 47154072874
+  ref_name: "main"
+  run_id: 47159967007
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): scope localized copy to the editor alert"
+  message: "fix(vega): assert localized template editor rejection (#850)\n\nPart of #847."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T16:44:41Z"
+  created_at: "2026-12-03T17:14:18Z"
