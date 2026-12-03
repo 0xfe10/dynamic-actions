@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8459a0fb4e8d8eaf53e6ae5154d6c7f78b2aace2"
+  sha: "a14ef33d8ba395fb694aef190dbbd3d43ef02faa"
   ref_type: "branch"
-  ref_name: "chenas2"
-  run_id: 47100542352
+  ref_name: "fix/breeze-app-update-row"
+  run_id: 47132808623
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "1.\u56fe\u7247\u7f16\u8f91\u5668\uff08\u8c03\u6574\uff09"
-  authors: ["chenanshun"]
+  message: "fix(breeze): use the shared app update settings row"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T11:55:34Z"
+  created_at: "2026-12-03T14:58:11Z"
