@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "af59319657bcf50c1955b7d4e0d6b17e2e611e30"
+  sha: "8c2bb6a287d18c6ae13f6a6c6f2b8e9691610715"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47036207579
+  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-about-page-theme"
+  run_id: 47036934059
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve app version page contrast (#875)"
+  message: "fix(mellow): improve About page contrast"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T04:34:32Z"
+  created_at: "2026-12-03T04:40:24Z"
