@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "dc6531f8388040b1d6fb857b7e59660aeebb49b7"
+  sha: "6972021a3f594071bc1a78f7c5c700cf9eb7bdd5"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46999626051
+  ref_name: "ao/allblue-upgrade-2/chore/psdk-js-swift-021"
+  run_id: 47048089764
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(bindings): integrate ALLBlue 0.2.0 Rust, Go and Clang transports (#113)\n\n* feat(bindings): integrate ALLBlue 0.2.0 Rust, Go and C transports\n\n* fix(ci): select the tagged Go toolchain by version"
+  message: "chore(bindings): upgrade JS and Swift to ALLBlue 0.2.1"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T00:00:47Z"
+  created_at: "2026-12-03T06:11:23Z"
