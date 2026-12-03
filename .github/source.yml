@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9121e33fc9a4bb55a18d81d1c2c93c3882e9e8fd"
+  sha: "7355e3ad7b4bb64c4c600b5e9553c867897e7d32"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47150308052
+  run_id: 47154261479
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): keep the consumable feed arrow readable (#890)\n\nRefs #579."
+  message: "fix(breeze): use the shared app update settings row (#888)\n\nRefs #579"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T16:25:17Z"
+  created_at: "2026-12-03T16:45:13Z"
