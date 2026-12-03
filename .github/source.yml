@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "78015357ceb3cb038a60edb2cc32a0ec4d7e7883"
+  sha: "402cc74975a80f9f524bab55e093b4332d953734"
   ref_type: "branch"
-  ref_name: "lxw2"
-  run_id: 47026877745
+  ref_name: "lxw"
+  run_id: 47027332709
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(assembly): expect feature key for an empty personal center label"
+  message: "fix(rigel): validate refresh states and updated personal center behavior"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T03:20:40Z"
+  created_at: "2026-12-03T03:24:08Z"
