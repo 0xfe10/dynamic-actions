@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "90476af7f7729e01e94f65433bd5c1b34b293fb5"
+  sha: "b9a9c652e1c1e27bc18f589c3709430292d8f92d"
   ref_type: "branch"
   ref_name: "feat/dart-allblue-consolidation"
-  run_id: 47090010634
+  run_id: 47097397571
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(dart): satisfy the baseline inkjet lint"
+  message: "test(dart): isolate hosted iOS discovery regression"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T10:50:30Z"
+  created_at: "2026-12-03T11:35:41Z"
