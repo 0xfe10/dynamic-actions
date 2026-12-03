@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "b9a9c652e1c1e27bc18f589c3709430292d8f92d"
+  sha: "0060705a3348dcf52e3c375d6b84c83fd3428d89"
   ref_type: "branch"
   ref_name: "feat/dart-allblue-consolidation"
-  run_id: 47097397571
+  run_id: 47100866498
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(dart): isolate hosted iOS discovery regression"
+  message: "fix(dart): preserve hosted iOS printer identity and hotspot state"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T11:35:41Z"
+  created_at: "2026-12-03T11:57:34Z"
