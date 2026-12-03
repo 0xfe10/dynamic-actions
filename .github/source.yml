@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b6150a3680a18152034f955810386f219748bfb5"
+  sha: "6e1aa3bc5b82d1913a80ac1f994931bd9659b83f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47055300523
+  ref_name: "lxw3"
+  run_id: 47055742865
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve feedback emoji panel contrast (#880)"
-  authors: ["0xfe10"]
+  message: "\u610f\u89c1\u53cd\u9988\uff0cUI\u8c03\u6574"
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-03T07:07:08Z"
+  created_at: "2026-12-03T07:10:35Z"
