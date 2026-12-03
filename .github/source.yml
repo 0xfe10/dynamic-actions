@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "0f4ca8d8591194b17b9a2e69e4cbafc2f1081654"
+  sha: "ef08b7ef556a49195971c3e79b7cff229fdd111e"
   ref_type: "branch"
-  ref_name: "fix/allblue-java-021"
-  run_id: 47051131519
+  ref_name: "ao/allblue-upgrade-2/chore/psdk-js-swift-021"
+  run_id: 47051276370
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(java): sync with updated main"
+  message: "chore(bindings): sync the Rust CI baseline from main"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T06:35:09Z"
+  created_at: "2026-12-03T06:36:15Z"
