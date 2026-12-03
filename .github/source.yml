@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e2f01d7c11bea75b38353521421d60f570a7af41"
+  sha: "3670f7854b547343c5728136fda773e02f1e20aa"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-primary-theme"
-  run_id: 47007147584
+  ref_name: "fix/ao-prtmax-1226-catalog-sta"
+  run_id: 47007731924
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve primary sign-in action contrast"
+  message: "fix(devices): honor verified catalog aliases and STA discovery history"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T00:55:01Z"
+  created_at: "2026-12-03T00:59:25Z"
