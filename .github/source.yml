@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "5009ad037f264cb0626104baf195ec7203de23d8"
+  sha: "79f6632bcf5f1a2b2a69bc862201746a67711c15"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47052659396
+  run_id: 47052949144
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Upgrade JS and Swift bindings to ALLBlue v0.2.1 (#115)\n\n* chore(bindings): upgrade JS and Swift to ALLBlue 0.2.1\n\n* fix(swift): preserve packet notification delivery threads\n\n* fix(swift): link NetworkExtension for ALLBlue on iOS"
+  message: "fix(java): adopt public ALLBlue 0.2.1 transports (#117)\n\n* fix(java): adopt public ALLBlue 0.2.1 transports\n\n* fix(java): preserve USB close method modifiers\n\n* fix(java): preserve blocking TCP stream reads"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T06:47:12Z"
+  created_at: "2026-12-03T06:50:00Z"
