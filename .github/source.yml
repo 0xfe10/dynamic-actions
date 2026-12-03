@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5ccb4ea01e7fdaed2bf8dc87fdb4a4ea8f662b6e"
+  sha: "5230e2207b3ad56d096db404cdba4725922d558b"
   ref_type: "branch"
-  ref_name: "fix/mellow-feedback-log-865"
-  run_id: 47017856402
+  ref_name: "lxw2"
+  run_id: 47018305794
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): open diagnostic log details from feedback drafts"
-  authors: ["0xfe10"]
+  message: "\u6587\u672c\u7a7a\u5954\u6e83\u4fee\u590d"
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-03T02:12:46Z"
+  created_at: "2026-12-03T02:16:21Z"
