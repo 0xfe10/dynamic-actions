@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a98f5f1e0ec93e247f8b328f7020f1aa7e2aa433"
+  sha: "ce70d41dc160c43abc46b22b2f57f591163cb8cc"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46978782105
+  ref_name: "ao/orion-cutover/pin-orion-allblue-847"
+  run_id: 47000602614
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): add private runtime AI portrait generation (#846)\n\n* feat(mercury): add account-scoped AI portrait jobs and private results\n\n* chore(orion): pin the runtime AI portrait gateway"
+  message: "chore(orion): pin ALLBlue 0.2.0 printer networking"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-02T21:51:41Z"
+  created_at: "2026-12-03T00:07:55Z"
