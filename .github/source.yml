@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d929828611e156fb74466634173e97efb9163b4f"
+  sha: "b6d00e4339103755fa89f1e0bf482ad2b8445d56"
   ref_type: "branch"
-  ref_name: "ao/orion-widgets-theme-audit/fix/mellow-auth-agreement-theme"
-  run_id: 47002349126
+  ref_name: "main"
+  run_id: 47006555179
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mellow): improve sign-in consent contrast"
+  message: "fix(mellow): improve sign-in consent contrast (#864)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-03T00:19:59Z"
+  created_at: "2026-12-03T00:50:35Z"
