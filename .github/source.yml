@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1edcd2a65091a685a62cd02656b67a857e82bb20"
+  sha: "08ab11d40e609abb900b36cacaa1304fc65662a3"
   ref_type: "branch"
-  ref_name: "chore/orion-wifi-only-ble-discovery"
-  run_id: 47250256288
+  ref_name: "main"
+  run_id: 47250275452
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin WIFI-only Bluetooth discovery filter"
+  message: "chore(orion): pin WIFI-only Bluetooth discovery filter (#851)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T02:16:28Z"
+  created_at: "2026-12-04T02:16:31Z"
