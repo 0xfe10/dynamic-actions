@@ -4,8 +4,8 @@ source:
   repository_id: 1036077198
   sha: "26cdb2a67045652514d7b563dec6220d1570dc97"
   ref_type: "tag"
-  ref_name: "v0.7.52"
-  run_id: 47277244865
+  ref_name: "v0.7.53"
+  run_id: 47279559395
   run_attempt: 1
   workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix(firmware): resume unconfirmed upgrades after reconnect"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-04T05:54:17Z"
+  created_at: "2026-12-04T06:12:55Z"
