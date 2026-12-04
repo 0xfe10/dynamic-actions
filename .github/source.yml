@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0ec1bcef03d4e1c5d6d363016253b078dc4f0e19"
+  sha: "378c3b9078d1290fafcb525fa38b4a56834e3e66"
   ref_type: "branch"
   ref_name: "fix/print-keepalive-background"
-  run_id: 47272611817
+  run_id: 47276521830
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(devices): trim print keep-alive narration comments"
+  message: "style(devices): format Wi-Fi printer gateway keep-alive tests"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T05:16:22Z"
+  created_at: "2026-12-04T05:48:15Z"
