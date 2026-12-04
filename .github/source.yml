@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e64c673f357b679a618fa007eb06de9a4d6274cc"
+  sha: "21caae9b33f203ae2862f561af3b16c97529809e"
   ref_type: "branch"
   ref_name: "fix/trunk-foundation-ci"
-  run_id: 47286863490
+  run_id: 47294539071
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(rigel): drop the retired settings sign-in assembly test\n\n#891 removed the sign-in row from signed-out Mellow settings and added\na capability test that asserts it is absent. The assembly test that\ntapped settings-sign-in now contradicts that design."
+  message: "fix(jigsaw): render filter and adjust once for photos with both\n\n#892 dropped the path that rendered a photo's CSS filter and adjust from\nits source. The adjust page still bakes the active filter into the adjust\nbytes, so the canvas painted that filter a second time on top, and the\nexported cover no longer matched the adjust preview.\n\nWhen a photo has both, decode its source and apply filter then adjust,\nthe adjust preview's order, and skip the paint-time filter. Filter-only\nand adjust-only photos keep the #892 paths. Cancelling the filter panel\nnow refreshes that bitmap, as applying a filter already did."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T07:09:05Z"
+  created_at: "2026-12-04T08:05:50Z"
