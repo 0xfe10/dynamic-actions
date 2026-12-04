@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ed429014255dae4b9302c18e72ebdbb14013e822"
+  sha: "f3477527873f7734c7fb26f8815e9dd5a97fd121"
   ref_type: "branch"
-  ref_name: "fix/print-keepalive-background"
-  run_id: 47299928056
+  ref_name: "chenas"
+  run_id: 47308628164
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "merge(main): bring in Foundation CI trunk fixes from #898"
-  authors: ["0xfe10"]
+  message: "1.\u56fe\u7247\u7f16\u8f91\u5668\uff08ui\u7ffb\u8bd1\u4e0e\u62a5\u9519\u5f39\u7a97\u63d0\u793a\u8c03\u6574\uff09"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-04T08:43:03Z"
+  created_at: "2026-12-04T09:40:08Z"
