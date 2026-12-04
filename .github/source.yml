@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "875d832f6c1ea7b1624a080fc4d7db9a0566253e"
+  sha: "12bc0a668128a84dba778a483d750a651eb454c9"
   ref_type: "branch"
-  ref_name: "lxw3"
-  run_id: 47241029504
+  ref_name: "merge/editor-and-settings-ui"
+  run_id: 47244553837
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u6ce8\u9500\u8d26\u53f7\uff0cUI\u8c03\u6574"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(ci): clear analyzer and format for editor and settings merge\n\nKeep the tested editor implementation from #887. Drop the unused\nimage_shaders import and silence the catalog-frame helper that is not\nwired yet. Format the Mellow settings and feedback pages from #891 so\nfoundation checks pass without changing behavior."
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T01:11:18Z"
+  created_at: "2026-12-04T01:34:30Z"
