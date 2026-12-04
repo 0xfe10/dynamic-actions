@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "727de7b2f76054847dc73862d2bae7efbdc493bb"
+  sha: "1994888311b5c786af138c4cd642417cf1827213"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47250230528
+  ref_name: "fix/direct-presence-wifi-first"
+  run_id: 47253678729
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): keep WIFI-only printers out of Bluetooth print search (#893)\n\nFilter print discovery by supportsBluetoothPrint, while Wi-Fi SoftAP/router flows scan with provisioning purpose so BLE credential reads still find those models."
+  message: "fix(devices): prefer SoftAP Wi-Fi before BLE for direct presence\n\nScan nearby SoftAP SSIDs first and only fall back to a BLE MAC scan for direct printers still missing Wi-Fi evidence, cutting routine Bluetooth power and permission pressure."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T02:16:11Z"
+  created_at: "2026-12-04T02:42:45Z"
