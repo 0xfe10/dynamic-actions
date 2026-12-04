@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "08ab11d40e609abb900b36cacaa1304fc65662a3"
+  sha: "1fde7a22265f6b84c7c7f89ab53dd4ab8371c239"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47250275452
+  ref_name: "chore/orion-direct-presence-wifi-first"
+  run_id: 47253757281
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin WIFI-only Bluetooth discovery filter (#851)"
+  message: "chore(orion): pin SoftAP Wi-Fi-first direct presence"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T02:16:31Z"
+  created_at: "2026-12-04T02:43:20Z"
