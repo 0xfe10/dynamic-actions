@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2bd4947058de68e3d891d415b2a520038f0baa5a"
+  sha: "727de7b2f76054847dc73862d2bae7efbdc493bb"
   ref_type: "branch"
-  ref_name: "fix/wifi-only-ble-discovery-purpose"
-  run_id: 47250203189
+  ref_name: "main"
+  run_id: 47250230528
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): keep WIFI-only printers out of Bluetooth print search\n\nFilter print discovery by supportsBluetoothPrint, while Wi-Fi SoftAP/router flows scan with provisioning purpose so BLE credential reads still find those models."
+  message: "fix(devices): keep WIFI-only printers out of Bluetooth print search (#893)\n\nFilter print discovery by supportsBluetoothPrint, while Wi-Fi SoftAP/router flows scan with provisioning purpose so BLE credential reads still find those models."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T02:16:03Z"
+  created_at: "2026-12-04T02:16:11Z"
