@@ -3,15 +3,15 @@ source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
   sha: "26cdb2a67045652514d7b563dec6220d1570dc97"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 47277220121
+  ref_type: "tag"
+  ref_name: "v0.7.52"
+  run_id: 47277244865
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(firmware): resume unconfirmed upgrades after reconnect"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-04T05:54:02Z"
+  created_at: "2026-12-04T05:54:17Z"
