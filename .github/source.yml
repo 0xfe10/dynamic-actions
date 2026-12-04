@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "18fe40a4a91bb5d28f74ff3a9778e59e252b0223"
+  sha: "ed429014255dae4b9302c18e72ebdbb14013e822"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47299893695
+  ref_name: "fix/print-keepalive-background"
+  run_id: 47299928056
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): unblock Foundation checks on main (#898)\n\n* fix(localization): sync zh-CN fixture digest after #892 copy edit\n\n* fix(devices): keep live Bluetooth purpose while a link is connected\n\n* fix(jigsaw): restore catalog frame and contain fit in photo export\n\n#892 dropped the paint() route to _paintCatalogFrame and made\ndrawMainImage always cover the node rect. Catalog frames lost their\noverlay and opening, and ImageFill.origin slots stopped letterboxing.\nRoute catalog frames again, draw the photo into the opening rect, and\nlet free-layout nodes pass their own fit.\n\n* fix(mellow): restore contrast-safe feedback form colors\n\n#891 replaced the foregroundOn() picks in the feedback form with raw\ntheme tokens. With the shipped tokens that puts brand blue on white\n(2.65:1) for the diagnostics switch, brand blue on primaryContainer\n(2.33:1) for the selected category, and white on brand blue (2.65:1)\nfor the submit label, below the 4.5:1 bar the theme tests enforce.\n\nRestore the contrast-aware colors from #878 for the category chips,\nthe diagnostics switch, and the submit button.\n\n* fix(mellow): show the feedback records loading status again\n\n#891 swapped the first-load hourglass for an empty SizedBox inside the\nRefreshIndicator, so opening feedback records showed a blank page until\nthe request returned. Keeping the RefreshIndicator mounted also left a\nsecond pull ignored while its dismiss animation ran.\n\nRestore the full-page MellowLoadingStatus while there are no tickets\nand a load is in flight.\n\n* fix(mellow): open sign-in as soon as the local sign-out lands\n\n#891 opened the auth destination only after SessionCubit.logout()\nreturned, which includes the remote session revoke. On a slow or\nunreachable server the user stayed on a signed-out settings page until\nthe request finished or timed out, then got pushed to sign-in late.\n\nStart the logout, open auth once the local state is signed out, then\nawait the remote revoke.\n\n* test(rigel): drop the retired settings sign-in assembly test\n\n#891 removed the sign-in row from signed-out Mellow settings and added\na capability test that asserts it is absent. The assembly test that\ntapped settings-sign-in now contradicts that design.\n\n* fix(jigsaw): render filter and adjust once for photos with both\n\n#892 dropped the path that rendered a photo's CSS filter and adjust from\nits source. The adjust page still bakes the active filter into the adjust\nbytes, so the canvas painted that filter a second time on top, and the\nexported cover no longer matched the adjust preview.\n\nWhen a photo has both, decode its source and apply filter then adjust,\nthe adjust preview's order, and skip the paint-time filter. Filter-only\nand adjust-only photos keep the #892 paths. Cancelling the filter panel\nnow refreshes that bitmap, as applying a filter already did."
+  message: "merge(main): bring in Foundation CI trunk fixes from #898"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T08:42:51Z"
+  created_at: "2026-12-04T08:43:03Z"
