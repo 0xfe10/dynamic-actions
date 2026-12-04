@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "73ba2cd2515eff48d2096d5e45a8cf8e77ec45b9"
+  sha: "e64c673f357b679a618fa007eb06de9a4d6274cc"
   ref_type: "branch"
   ref_name: "fix/trunk-foundation-ci"
-  run_id: 47279363068
+  run_id: 47286863490
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): restore catalog frame and contain fit in photo export\n\n#892 dropped the paint() route to _paintCatalogFrame and made\ndrawMainImage always cover the node rect. Catalog frames lost their\noverlay and opening, and ImageFill.origin slots stopped letterboxing.\nRoute catalog frames again, draw the photo into the opening rect, and\nlet free-layout nodes pass their own fit."
+  message: "test(rigel): drop the retired settings sign-in assembly test\n\n#891 removed the sign-in row from signed-out Mellow settings and added\na capability test that asserts it is absent. The assembly test that\ntapped settings-sign-in now contradicts that design."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T06:11:23Z"
+  created_at: "2026-12-04T07:09:05Z"
