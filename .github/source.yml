@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "db4e91e7a8b8ac33ef4391df980e6e7d312ea69b"
+  sha: "47c60b1d39c4072eb9ad26d47008f87e10aaa01c"
   ref_type: "branch"
   ref_name: "feat/allblue-full-migration"
-  run_id: 47497801479
+  run_id: 47498933883
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): forward MiniApp access hosts and clear Windows analyze warnings\n\nDiscovery wrapped a host stub without getSetting, so ALLBlue 0.2.7 returned MiniApp access unknown. Windows kept unused adapter/config state that failed melos --fatal-infos."
+  message: "fix(ci): run Windows recovery under package:test and flush UniApp write ready\n\nmelos dart test cannot load flutter_test. UniApp plain-write coverage needs fake timers flushed before subscribe resolves."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T08:11:34Z"
+  created_at: "2026-12-05T08:24:36Z"
