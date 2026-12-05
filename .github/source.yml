@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "47c60b1d39c4072eb9ad26d47008f87e10aaa01c"
+  sha: "2b76e9b0f6137a1ef79846a705f2fc75d1a75a51"
   ref_type: "branch"
   ref_name: "feat/allblue-full-migration"
-  run_id: 47498933883
+  run_id: 47499680704
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): run Windows recovery under package:test and flush UniApp write ready\n\nmelos dart test cannot load flutter_test. UniApp plain-write coverage needs fake timers flushed before subscribe resolves."
+  message: "fix(windows): drop recovery test that cannot load under melos dart test\n\nImporting the Windows BLE library pulls Flutter services through ALLBlue GATT, so connection_recovery_test.dart fails VM load. package:test stubs and flow_control coverage remain."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T08:24:36Z"
+  created_at: "2026-12-05T08:33:11Z"
