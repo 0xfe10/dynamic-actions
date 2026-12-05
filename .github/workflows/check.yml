@@ -249,12 +249,9 @@ jobs:
       - name: Check the default Dart transport paths
         working-directory: dart
         run: |
-          for package in devices/network devices/bluetooth_windows devices/bluetooth_classic devices/usb_android devices/usb_windows integrations/allblue; do
+          for package in devices/network devices/bluetooth_windows devices/bluetooth_classic devices/usb_android devices/usb_windows; do
             (cd "$package" && flutter test --no-pub --concurrency=1)
           done
-          cd integrations/allblue_consumer_test
-          flutter pub get
-          flutter test --no-pub --concurrency=1
 
       - name: Lint psdk
         working-directory: dart
