@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "0dd71a2c3b9b711b90bf34b396569dbb8be99a52"
+  sha: "867cc8a82216d6cd8bdc231dc31ca69e1c1e7b3c"
   ref_type: "branch"
   ref_name: "feat/allblue-full-migration"
-  run_id: 47501480411
+  run_id: 47501683873
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): retrigger checks after infra 429/404"
+  message: "fix(classic): accept displayPin pairing and refresh BLE READMEs\n\nMatch legacy consent for display/passkey challenges and document ALLBlue 0.2.7 as the GATT backend."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T08:54:52Z"
+  created_at: "2026-12-05T08:57:16Z"
