@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "fa9423631e32334ca59c2ab66160fc66270e5126"
+  sha: "3bf1a7b3f276a8c09cea14e9fdfbdce4ce2667ac"
   ref_type: "branch"
   ref_name: "feat/allblue-full-migration"
-  run_id: 47495646713
+  run_id: 47496264948
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(network): drop narrative comments from SoftAP and UDP defaults"
+  message: "fix(ci): clear unused BLE field and align miniapp MTU with ALLBlue 0.2.7\n\ndart analyze --fatal-infos failed on an unused _config field. MiniApp BLE called channel.mtu(n), which 0.2.7 replaced with start(preferredMtu)."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T07:45:59Z"
+  created_at: "2026-12-05T07:53:10Z"
