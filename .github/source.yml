@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9ea758b5b5cd2a85b990356cca4a72b80b95d217"
+  sha: "f6143c1c0ccdcb288f96f4e66be8300feba10b32"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47253788266
+  ref_name: "chore/orion-pin-902"
+  run_id: 47558043714
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin SoftAP Wi-Fi-first direct presence (#852)"
+  message: "chore(orion): pin iOS branding and Mine developer entry (#902)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T02:43:37Z"
+  created_at: "2026-12-05T19:10:49Z"
