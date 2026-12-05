@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b115ea88acae3feebe18b6acb9fd20031cd57d6b"
+  sha: "cae3b3e5adc48ed3c06920b29a5566c7726aba04"
   ref_type: "branch"
-  ref_name: "feat/orion-903-font-languages"
-  run_id: 47571511688
+  ref_name: "main"
+  run_id: 47578154249
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): refresh font picker scope and honor App locale"
+  message: "Adopt region-scoped font languages in the Orion picker (#904)\n\n* fix(ci): unblock Orion Foundation checks\n\n* feat(editor): organize region-eligible fonts by language\n\n* fix(ci): remove unused assembly import\n\n* test(build): cover pinned iOS branding persistence\n\n* test(home): follow Mine developer entry migration\n\n* fix(ci): allow Foundation browser tests to finish\n\n* fix(editor): refresh font picker scope and honor App locale"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T21:30:17Z"
+  created_at: "2026-12-05T22:40:04Z"
