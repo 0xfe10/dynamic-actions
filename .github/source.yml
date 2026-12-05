@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "2a575be4a36643d63e57c6bc2a99cfc92b921752"
+  sha: "f73324c088c914cd0b69b8f12220007ffb63163f"
   ref_type: "branch"
-  ref_name: "refactor/drop-psdk-allblue-host"
-  run_id: 47512709874
+  ref_name: "main"
+  run_id: 47513267891
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(dart): drop psdk_allblue; protocols depend on allblue_flutter\n\nInline Android/Windows USB open paths into the device packages, move the\nWindows printerInstance plugin under psdk_usb_windows, and let each\ntransport pull allblue_flutter directly so apps no longer need a host shell."
+  message: "refactor(dart): drop psdk_allblue; protocols depend on allblue_flutter (#122)\n\nInline Android/Windows USB open paths into the device packages, move the\nWindows printerInstance plugin under psdk_usb_windows, and let each\ntransport pull allblue_flutter directly so apps no longer need a host shell."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T11:06:10Z"
+  created_at: "2026-12-05T11:12:38Z"
