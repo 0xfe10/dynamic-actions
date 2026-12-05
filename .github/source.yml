@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f6143c1c0ccdcb288f96f4e66be8300feba10b32"
+  sha: "41802b73835f728caebd840c3e9d313f5288bd08"
   ref_type: "branch"
-  ref_name: "chore/orion-pin-902"
-  run_id: 47558043714
+  ref_name: "main"
+  run_id: 47558082941
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin iOS branding and Mine developer entry (#902)"
+  message: "chore(orion): pin iOS branding and Mine developer entry (#902) (#853)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T19:10:49Z"
+  created_at: "2026-12-05T19:11:06Z"
