@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "3bf1a7b3f276a8c09cea14e9fdfbdce4ce2667ac"
+  sha: "d9cd479b9388943aa499526fd29989012144d83a"
   ref_type: "branch"
   ref_name: "feat/allblue-full-migration"
-  run_id: 47496264948
+  run_id: 47497172174
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): clear unused BLE field and align miniapp MTU with ALLBlue 0.2.7\n\ndart analyze --fatal-infos failed on an unused _config field. MiniApp BLE called channel.mtu(n), which 0.2.7 replaced with start(preferredMtu)."
+  message: "fix(ci): path-override consumer_test and grant MiniApp BLE access in mocks\n\nConsumer pub get mixed path and hosted psdk_bluetooth_ble. ALLBlue miniapp 0.2.7 requires an authorized scope.bluetooth grant before discovery."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T07:53:10Z"
+  created_at: "2026-12-05T08:04:10Z"
