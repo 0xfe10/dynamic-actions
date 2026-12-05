@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f3477527873f7734c7fb26f8815e9dd5a97fd121"
+  sha: "98d12e307cb8f18f59f6af065807b2a158831a46"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 47308628164
+  ref_name: "fix/qa697-hd-export-pr"
+  run_id: 47537239882
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "1.\u56fe\u7247\u7f16\u8f91\u5668\uff08ui\u7ffb\u8bd1\u4e0e\u62a5\u9519\u5f39\u7a97\u63d0\u793a\u8c03\u6574\uff09"
-  authors: ["chenanshun"]
+  message: "fix(editor): export single photos at bounded source resolution"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-04T09:40:08Z"
+  created_at: "2026-12-05T15:37:19Z"
