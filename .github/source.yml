@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e1c5c7dd4b7f92cc7eb924479469c26975b5c7e4"
+  sha: "b115ea88acae3feebe18b6acb9fd20031cd57d6b"
   ref_type: "branch"
   ref_name: "feat/orion-903-font-languages"
-  run_id: 47567693093
+  run_id: 47571511688
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): allow Foundation browser tests to finish"
+  message: "fix(editor): refresh font picker scope and honor App locale"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T20:50:14Z"
+  created_at: "2026-12-05T21:30:17Z"
