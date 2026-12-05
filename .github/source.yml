@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ed3d061e0d1f0e96f3eeebaef8811353ddf773fb"
+  sha: "61999246078faef9d3bd03fdd7cfacfe0feb1962"
   ref_type: "branch"
-  ref_name: "feat/ios-branding-developer-entry"
-  run_id: 47557939904
+  ref_name: "main"
+  run_id: 47558012556
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ios): persist bootstrap branding and Mine developer entry\n\nWrite native app name/icons during bootstrap/assemble without xcconfig\nquote leakage, reduce cold-start white flash, and open developer tools\nvia a two-finger hold on Mine with a floating close control."
+  message: "fix(ios): persist bootstrap branding and Mine developer entry (#902)\n\nWrite native app name/icons during bootstrap/assemble without xcconfig\nquote leakage, reduce cold-start white flash, and open developer tools\nvia a two-finger hold on Mine with a floating close control."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T19:09:46Z"
+  created_at: "2026-12-05T19:10:34Z"
