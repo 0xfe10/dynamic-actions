@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "98ef4858b28007256479a83a3da303044b8312f7"
+  sha: "d3c67b38ad46da73796e53f75a8d28d55e2276b7"
   ref_type: "branch"
   ref_name: "feat/orion-903-font-languages"
-  run_id: 47562472568
+  run_id: 47563344948
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): remove unused assembly import"
+  message: "test(build): cover pinned iOS branding persistence"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T19:56:57Z"
+  created_at: "2026-12-05T20:05:47Z"
