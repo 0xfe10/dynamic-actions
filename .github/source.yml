@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6a211214e5b7fb35d5def49cfa83a276a901df4e"
+  sha: "d2724d1bf95a3b16a36ba048887f353950f44b4b"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 47539609810
+  ref_name: "main"
+  run_id: 47541726462
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor-tests): update browser localization lookup"
+  message: "fix(editor): export HD single photos to album (#901)\n\n* fix(editor): export single photos at bounded source resolution\n\n* fix(ci): run editor tests with shader assets"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T16:02:07Z"
+  created_at: "2026-12-05T16:23:28Z"
