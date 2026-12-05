@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "a2c7939018138d53918b0ef7539377416947e51e"
+  sha: "53edfa4d9cf2aa1eff096b7e9c5197c8e2acd53c"
   ref_type: "branch"
   ref_name: "feat/allblue-0.2.8-net-webusb-cleanup"
-  run_id: 47507745566
+  run_id: 47508568612
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor: finish Net shell purge and WebUSB ALLBlue I/O\n\nStub Android/iOS MethodChannel plugins now that SoftAP/LAN go through\nALLBlue, and require WebUSB connections to bind every transfer to the\n@allbluex/web channel (no raw navigator.usb fallback)."
+  message: "fix(dart): adapt SoftAP bind lookup and hotspot mock for ALLBlue 0.2.8\n\nResolve SoftAP source addresses from ALLBlueNet.interfaces without\ndiscovery filters, and implement WifiHotspotSession.watchState in the\npsdk_allblue network channel test mock."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T10:07:47Z"
+  created_at: "2026-12-05T10:17:19Z"
