@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d9cd479b9388943aa499526fd29989012144d83a"
+  sha: "83726e5940feeee337fa2fefd10dd508a0c4749a"
   ref_type: "branch"
   ref_name: "feat/allblue-full-migration"
-  run_id: 47497172174
+  run_id: 47497183236
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): path-override consumer_test and grant MiniApp BLE access in mocks\n\nConsumer pub get mixed path and hosted psdk_bluetooth_ble. ALLBlue miniapp 0.2.7 requires an authorized scope.bluetooth grant before discovery."
+  message: "fix(dart): commit consumer_test path overrides in pubspec.yaml\n\npubspec_overrides.yaml is gitignored for melos packages, so the non-workspace consumer package keeps its path graph in pubspec.yaml."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T08:04:10Z"
+  created_at: "2026-12-05T08:04:20Z"
