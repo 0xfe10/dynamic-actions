@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3605f6258d44547b774c8892c6afd69db11d2e2b"
+  sha: "f1820e47ad9c84636d743a64f308be165a51a6c1"
   ref_type: "branch"
   ref_name: "feat/font-languages-scheme-a"
-  run_id: 47561076600
+  run_id: 47563445213
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(fonts): separate languages from data regions"
+  message: "test(nativecatalog): align permissions with pinned Orion"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T19:42:01Z"
+  created_at: "2026-12-05T20:06:51Z"
