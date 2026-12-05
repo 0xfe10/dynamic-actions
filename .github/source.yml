@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6a211214e5b7fb35d5def49cfa83a276a901df4e"
+  sha: "d6abe3775945f42d77b21b640bd0efc583df0ba9"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 47542956873
+  ref_name: "fix/print-keepalive-background"
+  run_id: 47548521874
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor-tests): update browser localization lookup"
-  authors: ["0xfe10","chenanshun"]
+  message: "fix(devices): scope print keep-alive to active transfers"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T16:36:08Z"
+  created_at: "2026-12-05T17:33:31Z"
