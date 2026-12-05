@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f3eaff868f941f222c58acdcd6afc813ca259c30"
+  sha: "ca947fbde7ce98ee0af1a58d73a0a2fe8dd8b128"
   ref_type: "branch"
   ref_name: "feat/font-languages-scheme-a"
-  run_id: 47577945875
+  run_id: 47578968043
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(fonts): enforce language migration and input invariants"
+  message: "chore(orion): pin merged font language client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T22:37:49Z"
+  created_at: "2026-12-05T22:49:02Z"
