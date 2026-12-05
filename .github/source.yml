@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "43f9dd1aa4a696d9d39c40e681e4eda18b32a10d"
+  sha: "a2c7939018138d53918b0ef7539377416947e51e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47503610324
+  ref_name: "feat/allblue-0.2.8-net-webusb-cleanup"
+  run_id: 47507745566
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): route BLE, Classic, USB, and LAN through ALLBlue 0.2.7 (#120)\n\n* chore(dart): pin allblue packages to 0.2.7\n\nSwap BLE package manifests off bluetooth_low_energy toward allblue_ble\nahead of the transport rewrite.\n\n* feat(dart): route Android USB and LAN through ALLBlue 0.2.7\n\nDrop android_usb_printer from the Android USB provider in favor of ALLBlue\nenumeration, access, hotplug, and deviceId opens. Align LAN discovery and\nSoftAP sessions with ALLBlue interfaces, UDP match policy, and process binding.\n\n* feat(dart): route classic bluetooth through ALLBlueClassic\n\nReplace flutter_spp discovery, pairing, and SPP fallback with ALLBlueClassic discover/open and AccessRequest pairing while preserving the public ClassicBluetooth provider surface.\n\n* feat(ble): route PSDK GATT through ALLBlue 0.2.7\n\nReplace bluetooth_low_energy and the NativeGattChannel half-path with\nAllBlueBleGattAdapter (discover/connect/write via BleEndpoint, IVT via\nWriteMode.ivtFf03). Windows provider delegates to the same stack; tests\ndrop low_energy fakes.\n\n* chore(allblue): drop re-exported NativeGattChannel facade\n\n* fix(dart): harden USB disconnect and SoftAP/UDP discovery defaults\n\nMake Android USB disconnect idempotent, keep UDP LAN scans listening for multiple printers, and close SoftAP association before process binding so desktop tests avoid native link-poll races.\n\n* chore(network): drop narrative comments from SoftAP and UDP defaults\n\n* fix(ci): clear unused BLE field and align miniapp MTU with ALLBlue 0.2.7\n\ndart analyze --fatal-infos failed on an unused _config field. MiniApp BLE called channel.mtu(n), which 0.2.7 replaced with start(preferredMtu).\n\n* fix(ci): path-override consumer_test and grant MiniApp BLE access in mocks\n\nConsumer pub get mixed path and hosted psdk_bluetooth_ble. ALLBlue miniapp 0.2.7 requires an authorized scope.bluetooth grant before discovery.\n\n* fix(dart): commit consumer_test path overrides in pubspec.yaml\n\npubspec_overrides.yaml is gitignored for melos packages, so the non-workspace consumer package keeps its path graph in pubspec.yaml.\n\n* fix(ci): forward MiniApp access hosts and clear Windows analyze warnings\n\nDiscovery wrapped a host stub without getSetting, so ALLBlue 0.2.7 returned MiniApp access unknown. Windows kept unused adapter/config state that failed melos --fatal-infos.\n\n* fix(ci): run Windows recovery under package:test and flush UniApp write ready\n\nmelos dart test cannot load flutter_test. UniApp plain-write coverage needs fake timers flushed before subscribe resolves.\n\n* fix(windows): drop recovery test that cannot load under melos dart test\n\nImporting the Windows BLE library pulls Flutter services through ALLBlue GATT, so connection_recovery_test.dart fails VM load. package:test stubs and flow_control coverage remain.\n\n* chore(ci): retrigger checks after infra 429/404\n\n* fix(classic): accept displayPin pairing and refresh BLE READMEs\n\nMatch legacy consent for display/passkey challenges and document ALLBlue 0.2.7 as the GATT backend."
+  message: "refactor: finish Net shell purge and WebUSB ALLBlue I/O\n\nStub Android/iOS MethodChannel plugins now that SoftAP/LAN go through\nALLBlue, and require WebUSB connections to bind every transfer to the\n@allbluex/web channel (no raw navigator.usb fallback)."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T09:19:12Z"
+  created_at: "2026-12-05T10:07:47Z"
