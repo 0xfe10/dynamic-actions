@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "53edfa4d9cf2aa1eff096b7e9c5197c8e2acd53c"
+  sha: "4dca0bfb2f79c4a3f8e1ea18cf4ca2055abca686"
   ref_type: "branch"
-  ref_name: "feat/allblue-0.2.8-net-webusb-cleanup"
-  run_id: 47508568612
+  ref_name: "main"
+  run_id: 47509087237
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(dart): adapt SoftAP bind lookup and hotspot mock for ALLBlue 0.2.8\n\nResolve SoftAP source addresses from ALLBlueNet.interfaces without\ndiscovery filters, and implement WifiHotspotSession.watchState in the\npsdk_allblue network channel test mock."
+  message: "refactor: ALLBlue 0.2.8 Net shell cleanup + WebUSB\u6536\u53e3 (#121)\n\n* chore(deps): pin ALLBlue packages to 0.2.8\n\nBump Dart allblue_* and JS @allbluex/* pins. Drop flutter_nsd from psdk_network ahead of the Net shell cleanup.\n\n* refactor(network): route discovery and Wi-Fi through ALLBlue\n\nDrop flutter_nsd and MethodChannel SoftAP/LAN hooks in favor of\nAllBlueMdnsSource, WifiHotspot.connect, and ALLBlueNet.interfaces().\n\n* refactor: finish Net shell purge and WebUSB ALLBlue I/O\n\nStub Android/iOS MethodChannel plugins now that SoftAP/LAN go through\nALLBlue, and require WebUSB connections to bind every transfer to the\n@allbluex/web channel (no raw navigator.usb fallback).\n\n* fix(dart): adapt SoftAP bind lookup and hotspot mock for ALLBlue 0.2.8\n\nResolve SoftAP source addresses from ALLBlueNet.interfaces without\ndiscovery filters, and implement WifiHotspotSession.watchState in the\npsdk_allblue network channel test mock."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T10:17:19Z"
+  created_at: "2026-12-05T10:23:44Z"
