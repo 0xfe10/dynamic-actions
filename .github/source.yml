@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "2b76e9b0f6137a1ef79846a705f2fc75d1a75a51"
+  sha: "0dd71a2c3b9b711b90bf34b396569dbb8be99a52"
   ref_type: "branch"
   ref_name: "feat/allblue-full-migration"
-  run_id: 47499680704
+  run_id: 47501480411
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(windows): drop recovery test that cannot load under melos dart test\n\nImporting the Windows BLE library pulls Flutter services through ALLBlue GATT, so connection_recovery_test.dart fails VM load. package:test stubs and flow_control coverage remain."
+  message: "chore(ci): retrigger checks after infra 429/404"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T08:33:11Z"
+  created_at: "2026-12-05T08:54:52Z"
