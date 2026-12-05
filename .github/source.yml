@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "41802b73835f728caebd840c3e9d313f5288bd08"
+  sha: "3605f6258d44547b774c8892c6afd69db11d2e2b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47558082941
+  ref_name: "feat/font-languages-scheme-a"
+  run_id: 47561076600
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin iOS branding and Mine developer entry (#902) (#853)"
+  message: "feat(fonts): separate languages from data regions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T19:11:06Z"
+  created_at: "2026-12-05T19:42:01Z"
