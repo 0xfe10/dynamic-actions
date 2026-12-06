@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "55075871e8fb42a2786b745ed973213e83c9cc60"
+  sha: "522f23363b1ce0f1236ff9457686be2d5fc3ecab"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47616937094
+  ref_name: "feat/font-language-catalog"
+  run_id: 47633886328
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): pin psdk BLE connect Completer race fix (#905)\n\nBump psdk_bluetooth_ble (and sibling overrides) to da7b8c1a so iOS\nGATT connect no longer throws Future already completed after\nSTATE_CONNECTED and aborts an otherwise successful printer link."
+  message: "fix(runtime): accept catalog font language tags"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T06:15:11Z"
+  created_at: "2026-12-06T09:35:13Z"
