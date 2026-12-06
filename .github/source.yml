@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "834fd32f96d6e76b1705b91f938fc8d194b83f3c"
+  sha: "c31f8d1d36d66308ce88837a2a4a80d36b4a131c"
   ref_type: "branch"
   ref_name: "ao/windows-ble-mtu/fix-ble-ready-mtu"
-  run_id: 47624963933
+  run_id: 47625606257
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): expose Windows MTU when ready"
+  message: "fix(ci): run Windows BLE tests with Flutter"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T07:52:22Z"
+  created_at: "2026-12-06T08:00:36Z"
