@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0b24bd7bf82d53262689658231a86c3a18a82454"
+  sha: "fde4dec755d70d0f08559c725fb1a6e85f7c9f5e"
   ref_type: "branch"
-  ref_name: "feat/home-feed-sections"
-  run_id: 47697191231
+  ref_name: "main"
+  run_id: 47702207397
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(vega): verify App Shell without the phone preview"
+  message: "feat(app-shell): add regional Home editorial feeds (#867)\n\n* feat(app-shell): add regional Home editorial feeds\n\n* chore(runtime): pin merged Home feed client\n\n* test(vega): verify App Shell without the phone preview"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T20:22:12Z"
+  created_at: "2026-12-06T21:10:41Z"
