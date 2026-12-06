@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f54d7f3e7494c1792bf55021bfced7724876c636"
+  sha: "fc99db87fb3c61689652ad80b118d7f1b12e8212"
   ref_type: "branch"
-  ref_name: "feat/lucid-device-ui"
-  run_id: 47702728890
+  ref_name: "feat/lucid-print-preview"
+  run_id: 47703204088
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): apply device review and Android layout findings"
+  message: "feat(lucid): implement Wave 1 Print Preview and ImagePrint editor embed"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:15:37Z"
+  created_at: "2026-12-06T21:20:03Z"
