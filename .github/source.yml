@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "54d6b5e85cf31987eab7e1037a3ea094626e9d46"
+  sha: "24663872a2ff49853c494cc5410c7845197982da"
   ref_type: "branch"
-  ref_name: "feat/font-language-catalog"
-  run_id: 47637973928
+  ref_name: "feat/device-product-media"
+  run_id: 47638424793
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(fonts): match Chinese tags by their script"
+  message: "test(vega): fix media recovery fixture lint"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T10:21:20Z"
+  created_at: "2026-12-06T10:26:18Z"
