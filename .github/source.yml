@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8bb3a58d58be83438c836ed55c5d2971e8b9d7b3"
+  sha: "fe200484575888e91338b47aa0de7a71b880d3f8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47661867745
+  ref_name: "fix/softap-sta-device-mgmt-hardening"
+  run_id: 47667904737
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): regenerate device product media client (#916)"
+  message: "fix(devices): harden SoftAP join and device-management Wi-Fi flows\n\nExtend SoftAP association timeout and logging, lengthen sublimation mesh SoftAP reads, allow Path A select during scan, and fix device-management back navigation when not searching."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T14:36:54Z"
+  created_at: "2026-12-06T15:36:12Z"
