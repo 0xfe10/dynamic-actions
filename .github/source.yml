@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1ee3bafc1089928596d34cd1d0515a0b0c0bf7b3"
+  sha: "b3d02f1f692507c44348f801323d641a8da8d533"
   ref_type: "branch"
   ref_name: "feat/lucid-device-ui"
-  run_id: 47708036994
+  run_id: 47708453252
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): connect Home to unified printer discovery"
+  message: "fix(lucid): deduplicate shared Home device dependency"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T22:07:14Z"
+  created_at: "2026-12-06T22:10:52Z"
