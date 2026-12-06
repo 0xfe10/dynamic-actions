@@ -194,11 +194,6 @@ jobs:
         working-directory: go
         run: go test -p 2 ./frame/father/... ./frame/toolkit/... ./fruits/...
 
-      - uses: actions/setup-go@v6
-        with:
-          go-version: '1.22.x'
-          cache-dependency-path: go/allblue.sum
-
       - name: Test the pinned Go native transport
         working-directory: go
         run: |
@@ -206,7 +201,7 @@ jobs:
           sudo apt-get install -y libdbus-1-dev
           make allblue-native
           export CGO_ENABLED=1 CGO_LDFLAGS="-L$PWD/native/$(go env GOOS)_$(go env GOARCH)"
-          go test -p 2 -modfile=allblue.mod -tags allblue ./frame/device/bluetooth/manager
+          go test -p 2 -tags allblue ./frame/device/bluetooth/manager
 
   check-dart:
     name: Check psdk-dart
