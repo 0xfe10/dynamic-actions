@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1b19bb9be456a0cd92d90c400e2a852987f0cfc8"
+  sha: "f68a2741f5794ded96c0fb971ca63e41363d6af9"
   ref_type: "branch"
   ref_name: "feat/font-language-catalog"
-  run_id: 47634047574
+  run_id: 47634245060
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(fonts): source applicable languages from the platform catalog"
+  message: "test(vega): match responsive font language badges"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T09:37:02Z"
+  created_at: "2026-12-06T09:39:19Z"
