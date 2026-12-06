@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ffd149dd9a3e7f9f0c838c20eb256828c0b2b5a1"
+  sha: "6dfb6f4360299fae5f5f83eff35adff1bbc7bc1f"
   ref_type: "branch"
-  ref_name: "chore/orion-pin-905"
-  run_id: 47617206641
+  ref_name: "main"
+  run_id: 47617223849
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin BLE connect Completer race fix (#905)"
+  message: "chore(orion): pin BLE connect Completer race fix (#905) (#856)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T06:18:07Z"
+  created_at: "2026-12-06T06:18:21Z"
