@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b6e913dfff670017d2c58d0848d9e3fbecfdb450"
+  sha: "c5c0ad718e3e8acddb4cf898ea589fb4de807674"
   ref_type: "branch"
-  ref_name: "feat/home-feed-sections"
-  run_id: 47690572309
+  ref_name: "main"
+  run_id: 47691800623
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(app-shell): add regional Home editorial feeds"
+  message: "feat(style): register LUCID style family and Lucid (Light) theme (#866)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:18:16Z"
+  created_at: "2026-12-06T19:30:09Z"
