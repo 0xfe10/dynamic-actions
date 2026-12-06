@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "094c1ba38f28b3634c46b5f3c629af0be40e483a"
+  sha: "55075871e8fb42a2786b745ed973213e83c9cc60"
   ref_type: "branch"
-  ref_name: "fix/ble-connect-completer-race"
-  run_id: 47616923724
+  ref_name: "main"
+  run_id: 47616937094
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): pin psdk BLE connect Completer race fix\n\nBump psdk_bluetooth_ble (and sibling overrides) to da7b8c1a so iOS\nGATT connect no longer throws Future already completed after\nSTATE_CONNECTED and aborts an otherwise successful printer link."
+  message: "fix(devices): pin psdk BLE connect Completer race fix (#905)\n\nBump psdk_bluetooth_ble (and sibling overrides) to da7b8c1a so iOS\nGATT connect no longer throws Future already completed after\nSTATE_CONNECTED and aborts an otherwise successful printer link."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T06:14:44Z"
+  created_at: "2026-12-06T06:15:11Z"
