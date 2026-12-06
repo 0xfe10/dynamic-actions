@@ -11,6 +11,55 @@ env:
 
 jobs:
 
+  check-apple-transport:
+    name: Check PSDK Apple packet transport
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/psdk
+          token: '${{ secrets.GH_TOKEN_0XFE10 }}'
+      - name: Test Swift and Objective-C packet bridge
+        run: |
+          python3 swift/frame/device/allblueTransport/Tests/public_contract.py
+          swift test -j 2 --package-path swift/frame/device/adapter
+          cd swift/frame/device/allblueTransport
+          swift test -j 2
+          xcodebuild -list -json > "$RUNNER_TEMP/packet-schemes.json"
+          scheme=$(python3 - "$RUNNER_TEMP/packet-schemes.json" <<'PYTHON'
+          import json, sys
+          info = json.load(open(sys.argv[1]))
+          schemes = info.get("workspace", info.get("project", {})).get("schemes", [])
+          print("Available schemes:", schemes, file=sys.stderr)
+          for name in ("allblueTransport", "allblueTransport-Package", "PSDKPacketTransport"):
+              if name in schemes:
+                  print(name)
+                  break
+          else:
+              sys.exit("Missing packet transport package scheme")
+          PYTHON
+          )
+          for destination in 'generic/platform=iOS' 'generic/platform=iOS Simulator'; do
+            xcodebuild -scheme "$scheme" -destination "$destination" -jobs 2 \
+              IPHONEOS_DEPLOYMENT_TARGET=13.0 CODE_SIGNING_ALLOWED=NO build
+          done
+      - name: Test Swift appleBle and build for iOS
+        working-directory: swift/frame/device/appleBle
+        run: |
+          swift test -j 2
+          for destination in 'generic/platform=iOS' 'generic/platform=iOS Simulator'; do
+            xcodebuild -scheme appleBle -destination "$destination" -jobs 2 \
+              IPHONEOS_DEPLOYMENT_TARGET=13.0 CODE_SIGNING_ALLOWED=NO build
+          done
+      - name: Build PSDK device frameworks
+        run: |
+          for scheme in adapter ibridge fsc appleble; do
+            xcodebuild -workspace objectivec/psdk.xcworkspace -scheme "$scheme" \
+              -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/psdk-device" \
+              -jobs 2 CODE_SIGNING_ALLOWED=NO build
+          done
+
   check-java:
     name: Check psdk-java
     runs-on: ubuntu-latest
@@ -35,13 +84,17 @@ jobs:
         uses: stCarolas/setup-maven@v5.1
         with:
           maven-version: 3.9.11
-      - name: Setup Maven settings
-        uses: s4u/maven-settings-action@v4.0.0
-
-
-      - name: Check psdk
+      - name: Check PSDK
         working-directory: java
-        run: mvn clean package -Dmaven.test.skip=true
+        run: mvn -T 2 clean package
+
+      - name: Verify published ALLBlue artifacts and network runtime
+        working-directory: java/verification/allblue
+        run: |
+          mvn -B -ntp -T 2 test dependency:build-classpath -Dmdep.outputFile=target/classpath
+          classpath="target/classes:$(cat target/classpath)"
+          java -cp "$classpath" NetworkConsumer tcp
+          java -cp "$classpath" NetworkConsumer discovery 127.0.0.1
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
@@ -55,6 +108,8 @@ jobs:
 
   check-rust:
     name: Check psdk-rust
+    env:
+      CARGO_BUILD_JOBS: "4"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -79,6 +134,10 @@ jobs:
       - name: Check psdk
         working-directory: rust
         run: cargo build
+
+      - name: Test ALLBlue transport through ConnectedDevice
+        working-directory: rust
+        run: cargo test -p psdk-father --features allblue-transport
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
@@ -108,6 +167,12 @@ jobs:
           cd compatible/hjinfo
           ./scripts/build.sh
 
+      - name: Verify the ALLBlue release header and shared library
+        run: |
+          cmake -S clang/allblue -B build/allblue -DCMAKE_C_COMPILER=clang
+          cmake --build build/allblue --parallel 2
+          ctest --test-dir build/allblue --output-on-failure
+
   check-go:
     name: Check psdk-go
     runs-on: ubuntu-latest
@@ -127,7 +192,16 @@ jobs:
 
       - name: Check psdk
         working-directory: go
-        run: go test ./frame/father/... ./frame/toolkit/... ./fruits/...
+        run: go test -p 2 ./frame/father/... ./frame/toolkit/... ./fruits/...
+
+      - name: Test the pinned Go native transport
+        working-directory: go
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libdbus-1-dev
+          make allblue-native
+          export CGO_ENABLED=1 CGO_LDFLAGS="-L$PWD/native/$(go env GOOS)_$(go env GOARCH)"
+          go test -p 2 -tags allblue ./frame/device/bluetooth/manager
 
   check-dart:
     name: Check psdk-dart
@@ -141,13 +215,17 @@ jobs:
           token: '${{ secrets.GH_TOKEN_0XFE10 }}'
           submodules: recursive
 
-      - name: Setup Flutter SDK
+      - name: Setup Flutter 3.38.7
         uses: flutter-actions/setup-flutter@v3
         with:
           channel: stable
+          version: '3.38.7'
+
+      - name: Verify the Dart 3.10.7 baseline
+        run: flutter --version --machine | jq -e '.frameworkVersion == "3.38.7" and .dartSdkVersion == "3.10.7"'
 
       - name: Setup melos
-        run: dart pub global activate melos
+        run: dart pub global activate melos 6.3.3
 
       - name: Bootstrap Dart packages
         working-directory: dart
@@ -162,6 +240,13 @@ jobs:
         run: |
           dart analyze . --fatal-infos
           flutter test --no-pub --concurrency=1
+
+      - name: Check the default Dart transport paths
+        working-directory: dart
+        run: |
+          for package in devices/network devices/bluetooth_windows devices/bluetooth_classic devices/usb_android devices/usb_windows; do
+            (cd "$package" && flutter test --no-pub --concurrency=1)
+          done
 
       - name: Lint psdk
         working-directory: dart
