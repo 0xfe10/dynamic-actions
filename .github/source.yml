@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e28445fbf9e68ebe943a7b87742f6390e253e482"
+  sha: "a3afa33b7d0e13da0e720e1f0cb6d733ef58ccb1"
   ref_type: "branch"
-  ref_name: "feat/font-language-catalog"
-  run_id: 47650875021
+  ref_name: "main"
+  run_id: 47654965924
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin merged font language catalog client"
+  message: "Use the platform locale catalog for font languages (#857)\n\n* feat(fonts): source applicable languages from the platform catalog\n\n* test(vega): match responsive font language badges\n\n* fix(fonts): match Chinese tags by their script\n\n* chore(orion): pin merged font language catalog client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T12:43:42Z"
+  created_at: "2026-12-06T13:26:23Z"
