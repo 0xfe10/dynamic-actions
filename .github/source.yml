@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "92126bccd1cd26d72ee63b9393c4ca84124a020a"
+  sha: "7d6641a7f1609960d3330a29a0233238cd3a727f"
   ref_type: "branch"
-  ref_name: "feat/lucid-device-ui"
-  run_id: 47692848734
+  ref_name: "main"
+  run_id: 47693261839
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add unified printer setup and photo paper selection"
+  message: "feat(runtime): regenerate Home feed client (#929)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:40:22Z"
+  created_at: "2026-12-06T19:44:31Z"
