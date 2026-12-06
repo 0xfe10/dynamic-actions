@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "dc48f1f4537edfc1c7c917db82916c7ce6b3518d"
+  sha: "8c2fb2ff5c92ec28566cc006409e00d94c5fc853"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47614580557
+  ref_name: "fix/ble-connect-completer-race"
+  run_id: 47616853324
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): upgrade ALLBlue to 0.2.9 (#123)\n\n* chore(deps): upgrade ALLBlue to 0.2.9\n\n* chore(go): pin the merged ALLBlue upgrade"
+  message: "fix(ble): avoid double-completing the connect future after STATE_CONNECTED\n\niOS GATT connect emits STATE_CONNECTED before connect() returns. Awaiting\nisConnected() let that event complete the connect Completer first, then\nthe follow-up complete(true) threw Future already completed and aborted\nan otherwise successful link."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T05:45:43Z"
+  created_at: "2026-12-06T06:13:53Z"
