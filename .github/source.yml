@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "253262ef95af6c76f4bc4b7efd1aebe29df9a1cb"
+  sha: "8fbf63b1eea17a1fd0a5969657674f98968d3232"
   ref_type: "branch"
-  ref_name: "feat/lucid-profile-works"
-  run_id: 47701181365
+  ref_name: "main"
+  run_id: 47702249244
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add profile, works, settings, language, and feedback screens"
+  message: "feat(lucid): add support, authentication, and personal info (#930)\n\n* feat(lucid): add support, authentication, and account presentations\n\n* fix(lucid): lay out about links in a scroll view"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:01:12Z"
+  created_at: "2026-12-06T21:11:03Z"
