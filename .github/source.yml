@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ec4f7e77211d3d717315dd2008d25c3678819914"
+  sha: "990dbe09b16cf13a7ff0b48ab61f8f4322f362a2"
   ref_type: "branch"
-  ref_name: "feat/lucid-device-ui"
-  run_id: 47704003733
+  ref_name: "feat/lucid-creative-flows"
+  run_id: 47706909444
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(lucid): sync device branch with Orion main"
+  message: "chore(lucid): sync creative flows with main"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:27:35Z"
+  created_at: "2026-12-06T21:56:08Z"
