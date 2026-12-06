@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "6dfb6f4360299fae5f5f83eff35adff1bbc7bc1f"
+  sha: "1b19bb9be456a0cd92d90c400e2a852987f0cfc8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47617223849
+  ref_name: "feat/font-language-catalog"
+  run_id: 47634047574
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin BLE connect Completer race fix (#905) (#856)"
+  message: "feat(fonts): source applicable languages from the platform catalog"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T06:18:21Z"
+  created_at: "2026-12-06T09:37:02Z"
