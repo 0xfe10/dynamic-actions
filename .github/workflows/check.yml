@@ -25,7 +25,7 @@ jobs:
   check:
     needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     concurrency:
       group: orion-check-${{ needs.prepare.outputs.ref_name || github.run_id }}
       cancel-in-progress: ${{ needs.prepare.outputs.main != 'true' }}

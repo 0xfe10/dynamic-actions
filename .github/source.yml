@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cae3b3e5adc48ed3c06920b29a5566c7726aba04"
+  sha: "094c1ba38f28b3634c46b5f3c629af0be40e483a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47578154249
+  ref_name: "fix/ble-connect-completer-race"
+  run_id: 47616923724
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Adopt region-scoped font languages in the Orion picker (#904)\n\n* fix(ci): unblock Orion Foundation checks\n\n* feat(editor): organize region-eligible fonts by language\n\n* fix(ci): remove unused assembly import\n\n* test(build): cover pinned iOS branding persistence\n\n* test(home): follow Mine developer entry migration\n\n* fix(ci): allow Foundation browser tests to finish\n\n* fix(editor): refresh font picker scope and honor App locale"
+  message: "fix(devices): pin psdk BLE connect Completer race fix\n\nBump psdk_bluetooth_ble (and sibling overrides) to da7b8c1a so iOS\nGATT connect no longer throws Future already completed after\nSTATE_CONNECTED and aborts an otherwise successful printer link."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-05T22:40:04Z"
+  created_at: "2026-12-06T06:14:44Z"
