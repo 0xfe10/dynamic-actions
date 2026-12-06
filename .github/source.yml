@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a3afa33b7d0e13da0e720e1f0cb6d733ef58ccb1"
+  sha: "7a21748103945d5fecbf546dc65b1ceea2578253"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47654965924
+  ref_name: "feat/device-product-media"
+  run_id: 47657004514
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Use the platform locale catalog for font languages (#857)\n\n* feat(fonts): source applicable languages from the platform catalog\n\n* test(vega): match responsive font language badges\n\n* fix(fonts): match Chinese tags by their script\n\n* chore(orion): pin merged font language catalog client"
+  message: "chore(devicecatalog): regenerate rebased media contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T13:26:23Z"
+  created_at: "2026-12-06T13:47:25Z"
