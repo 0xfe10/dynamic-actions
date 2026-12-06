@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ae1610816a7ba865e76e4ae973a3cf73e2505258"
+  sha: "0b24bd7bf82d53262689658231a86c3a18a82454"
   ref_type: "branch"
   ref_name: "feat/home-feed-sections"
-  run_id: 47693653408
+  run_id: 47697191231
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(runtime): pin merged Home feed client"
+  message: "test(vega): verify App Shell without the phone preview"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:48:23Z"
+  created_at: "2026-12-06T20:22:12Z"
