@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "684bde75b179b3908a129ac10b9361e7c7f951d6"
+  sha: "dc48f1f4537edfc1c7c917db82916c7ce6b3518d"
   ref_type: "branch"
-  ref_name: "chore/allblue-v0.2.9"
-  run_id: 47608924292
+  ref_name: "main"
+  run_id: 47614580557
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(go): pin the merged ALLBlue upgrade"
+  message: "chore(deps): upgrade ALLBlue to 0.2.9 (#123)\n\n* chore(deps): upgrade ALLBlue to 0.2.9\n\n* chore(go): pin the merged ALLBlue upgrade"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T04:35:16Z"
+  created_at: "2026-12-06T05:45:43Z"
