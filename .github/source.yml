@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b5906b40b659e460939a7dfcc73259075db763cc"
+  sha: "69706f74ff9893ec7e4fd3869019a94c69c77f66"
   ref_type: "branch"
-  ref_name: "chore/pin-orion-softap-sta-hardening"
-  run_id: 47667930073
+  ref_name: "main"
+  run_id: 47668788484
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin SoftAP and device-management Wi-Fi hardening\n\nTrack orion#917 SoftAP timeout/logging, sublimation mesh SoftAP reads, Path A select-during-scan, and device-management back navigation."
+  message: "Redesign device product media (#858)\n\n* feat(devicecatalog): redesign device product media\n\n* test(vega): fix media recovery fixture lint\n\n* fix(devicecatalog): address product media review findings\n\n* fix(vega): preserve device media preview fallbacks\n\n* chore(devicecatalog): regenerate rebased media contracts\n\n* chore(orion): pin merged device media runtime client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T15:36:24Z"
+  created_at: "2026-12-06T15:45:02Z"
