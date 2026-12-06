@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "895e7f96f85281017a1efdf4b6c0950509b613d1"
+  sha: "0a4e8b3e356af92e42faa85e29b683d6cdf5b167"
   ref_type: "branch"
-  ref_name: "feat/font-language-catalog"
-  run_id: 47644983723
+  ref_name: "main"
+  run_id: 47650667946
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): reserve built-in font tab IDs"
+  message: "Accept catalog font language tags in Orion (#914)\n\n* fix(runtime): accept catalog font language tags\n\n* fix(editor): normalize font picker language tabs\n\n* fix(editor): reserve built-in font tab IDs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T11:39:48Z"
+  created_at: "2026-12-06T12:41:24Z"
