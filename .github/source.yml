@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "371f121a620cd2e602badbc3861d4ec49a0f7577"
+  sha: "6762cc462f36d58fcf0a52ef545f3d47f221f49b"
   ref_type: "branch"
-  ref_name: "feat/lucid-support-auth-account"
-  run_id: 47691781436
+  ref_name: "feat/lucid-home"
+  run_id: 47692535252
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add support, authentication, and account presentations"
+  message: "feat(lucid): add Home and native photo source handling"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:29:56Z"
+  created_at: "2026-12-06T19:37:06Z"
