@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1d70bb3b79bde233f8cab1addcd6ad40915d4a5f"
+  sha: "ffd149dd9a3e7f9f0c838c20eb256828c0b2b5a1"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47608139615
+  ref_name: "chore/orion-pin-905"
+  run_id: 47617206641
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Separate font languages from data regions (#855)\n\n* feat(fonts): separate languages from data regions\n\n* test(nativecatalog): align permissions with pinned Orion\n\n* chore(orion): pin green font language client\n\n* fix(fonts): enforce language migration and input invariants\n\n* chore(orion): pin merged font language client"
+  message: "chore(orion): pin BLE connect Completer race fix (#905)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T04:25:41Z"
+  created_at: "2026-12-06T06:18:07Z"
