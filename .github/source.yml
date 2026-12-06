@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "4f7fae2653f0b7319ad2c0c7a510658b56858d6c"
+  sha: "8ebdf58ae9aaecdb140991e5fc93f633c5137add"
   ref_type: "branch"
-  ref_name: "fix/ci-maven-mirror"
-  run_id: 47677939011
+  ref_name: "main"
+  run_id: 47680765643
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): prefer the Google Maven Central mirror"
+  message: "fix(ci): prefer the Google Maven Central mirror (#126)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T17:15:01Z"
+  created_at: "2026-12-06T17:42:58Z"
