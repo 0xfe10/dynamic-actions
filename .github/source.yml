@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b78b863c3e270f99fdf12c0e04618f4d846b31d6"
+  sha: "8bb3a58d58be83438c836ed55c5d2971e8b9d7b3"
   ref_type: "branch"
-  ref_name: "feat/device-product-media-runtime"
-  run_id: 47656702495
+  ref_name: "main"
+  run_id: 47661867745
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): regenerate device product media client"
+  message: "feat(runtime): regenerate device product media client (#916)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T13:44:25Z"
+  created_at: "2026-12-06T14:36:54Z"
