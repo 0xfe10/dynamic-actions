@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "567870f3b65f6c848935551b056a30bbc31d49b6"
+  sha: "db8bab77c604067ddf355773f2fb6ab483b19f56"
   ref_type: "branch"
-  ref_name: "feat/unified-device-connect"
-  run_id: 47683697088
+  ref_name: "main"
+  run_id: 47687761663
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(devices): unify local printer discovery and connection"
+  message: "feat(lucid): scaffold the presentation family (#927)\n\n* feat(lucid): scaffold the presentation family\n\n* fix(lucid): omit bottom navigation from Lucid assemblies"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T18:11:40Z"
+  created_at: "2026-12-06T18:51:12Z"
