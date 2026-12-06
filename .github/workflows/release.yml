@@ -62,7 +62,7 @@ jobs:
 
       - name: Deploy maven
         working-directory: java
-        run: mvn clean deploy -P release -D maven.test.skip=true -s ~/ci_settings.xml
+        run: mvn -T 2 clean deploy -P release -D maven.test.skip=true -s ~/ci_settings.xml
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
