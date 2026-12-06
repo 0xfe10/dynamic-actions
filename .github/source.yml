@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c71edf9c2a88545cde3fd51e3a3f09a3e953bf20"
+  sha: "ec4f7e77211d3d717315dd2008d25c3678819914"
   ref_type: "branch"
-  ref_name: "feat/lucid-home"
-  run_id: 47703986519
+  ref_name: "feat/lucid-device-ui"
+  run_id: 47704003733
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): retain live no-tab development shell seeds"
+  message: "chore(lucid): sync device branch with Orion main"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:27:24Z"
+  created_at: "2026-12-06T21:27:35Z"
