@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6762cc462f36d58fcf0a52ef545f3d47f221f49b"
+  sha: "92126bccd1cd26d72ee63b9393c4ca84124a020a"
   ref_type: "branch"
-  ref_name: "feat/lucid-home"
-  run_id: 47692535252
+  ref_name: "feat/lucid-device-ui"
+  run_id: 47692848734
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add Home and native photo source handling"
+  message: "feat(lucid): add unified printer setup and photo paper selection"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:37:06Z"
+  created_at: "2026-12-06T19:40:22Z"
