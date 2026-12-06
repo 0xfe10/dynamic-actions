@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8cf4efe5ecd81371012da8d88523f8c1c2237843"
+  sha: "69bc5bce921118191e43a3c76bd62b7aa767eed4"
   ref_type: "branch"
-  ref_name: "feat/lucid-home"
-  run_id: 47693902982
+  ref_name: "feat/lucid-creative-flows"
+  run_id: 47693925653
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): track every section in a short Home feed"
+  message: "feat(lucid): add creative photo presentations"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:50:45Z"
+  created_at: "2026-12-06T19:51:01Z"
