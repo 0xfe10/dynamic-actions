@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cfce24007d7e883b8aacf38db3b46a740710b703"
+  sha: "62647c01e5cd7f208378f242968eed656046fa60"
   ref_type: "branch"
-  ref_name: "feat/lucid-creative-flows"
-  run_id: 47708836562
+  ref_name: "main"
+  run_id: 47711893194
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): preserve creative photo picking with Home"
+  message: "feat(lucid): add unified printer setup and photo paper selection (#932)\n\n* feat(lucid): add unified printer setup and photo paper selection\n\n* fix(lucid): translate device controls in bundled fallback locales\n\n* fix(lucid): apply device review and Android layout findings\n\n* fix(lucid): deduplicate shared Home device dependency"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T22:14:26Z"
+  created_at: "2026-12-06T22:44:26Z"
