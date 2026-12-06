@@ -79,19 +79,27 @@ jobs:
           cache: maven
           cache-dependency-path: |
             java/**/pom.xml
+            java/.mvn/ci-settings.xml
           overwrite-settings: false
       - name: Setup Maven
-        uses: stCarolas/setup-maven@v5.1
-        with:
-          maven-version: 3.9.11
+        working-directory: ${{ runner.temp }}
+        run: |
+          maven=apache-maven-3.9.11
+          archive="$maven-bin.tar.gz"
+          path="org/apache/maven/apache-maven/3.9.11/$archive"
+          curl -fsSLo "$archive" "https://maven-central.storage-download.googleapis.com/maven2/$path" ||
+            curl -fsSLo "$archive" "https://repo.maven.apache.org/maven2/$path"
+          echo "bcfe4fe305c962ace56ac7b5fc7a08b87d5abd8b7e89027ab251069faebee516b0ded8961445d6d91ec1985dfe30f8153268843c89aa392733d1a3ec956c9978  $archive" | sha512sum -c
+          tar -xzf "$archive"
+          echo "$RUNNER_TEMP/$maven/bin" >> "$GITHUB_PATH"
       - name: Check PSDK
         working-directory: java
-        run: mvn -T 2 clean package
+        run: mvn -T 2 -s .mvn/ci-settings.xml clean package
 
       - name: Verify published ALLBlue artifacts and network runtime
         working-directory: java/verification/allblue
         run: |
-          mvn -B -ntp -T 2 test dependency:build-classpath -Dmdep.outputFile=target/classpath
+          mvn -B -ntp -T 2 -s ../../.mvn/ci-settings.xml test
           classpath="target/classes:$(cat target/classpath)"
           java -cp "$classpath" NetworkConsumer tcp
           java -cp "$classpath" NetworkConsumer discovery 127.0.0.1
@@ -220,6 +228,9 @@ jobs:
         with:
           channel: stable
           version: '3.38.7'
+          cache-sdk: true
+          cache: true
+          cache-key: ${{ hashFiles('dart/**/pubspec.yaml', 'dart/**/pubspec.lock') }}
 
       - name: Verify the Dart 3.10.7 baseline
         run: flutter --version --machine | jq -e '.frameworkVersion == "3.38.7" and .dartSdkVersion == "3.10.7"'
@@ -254,9 +265,7 @@ jobs:
 
       - name: Check psdk
         working-directory: dart
-        run: |
-          melos bootstrap
-          melos run test --no-select
+        run: melos run test --no-select
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()

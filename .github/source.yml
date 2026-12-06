@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "3e83615bebba3e730979736b846d94d3d540d5a0"
+  sha: "4f7fae2653f0b7319ad2c0c7a510658b56858d6c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47630982608
+  ref_name: "fix/ci-maven-mirror"
+  run_id: 47677939011
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): expose Windows MTU when ready (#125)\n\n* fix(ble): expose Windows MTU when ready\n\n* fix(ci): run Windows BLE tests with Flutter"
+  message: "fix(ci): prefer the Google Maven Central mirror"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T09:02:41Z"
+  created_at: "2026-12-06T17:15:01Z"

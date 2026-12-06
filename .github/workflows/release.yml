@@ -30,39 +30,25 @@ jobs:
           cache: maven
           cache-dependency-path: |
             java/**/pom.xml
+            java/.mvn/ci-settings.xml
           overwrite-settings: false
       - name: Setup Maven
-        uses: stCarolas/setup-maven@v5.1
-        with:
-          maven-version: 3.9.11
-      - name: Setup Maven settings
-        uses: s4u/maven-settings-action@v4.0.0
-
-      - name: Setup maven authorization
+        working-directory: ${{ runner.temp }}
         run: |
-          echo '<?xml version="1.0" encoding="UTF-8"?>
-          <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
-            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-            xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
-            <servers>
-              <server>
-                <id>gitlab-maven</id>
-                <configuration>
-                  <httpHeaders>
-                    <property>
-                      <name>Private-Token</name>
-                      <value>${{ secrets.GITLAB_PAT_DEV }}</value>
-                    </property>
-                  </httpHeaders>
-                </configuration>
-              </server>
-            </servers>
-          </settings>
-          ' > ~/ci_settings.xml
+          maven=apache-maven-3.9.11
+          archive="$maven-bin.tar.gz"
+          path="org/apache/maven/apache-maven/3.9.11/$archive"
+          curl -fsSLo "$archive" "https://maven-central.storage-download.googleapis.com/maven2/$path" ||
+            curl -fsSLo "$archive" "https://repo.maven.apache.org/maven2/$path"
+          echo "bcfe4fe305c962ace56ac7b5fc7a08b87d5abd8b7e89027ab251069faebee516b0ded8961445d6d91ec1985dfe30f8153268843c89aa392733d1a3ec956c9978  $archive" | sha512sum -c
+          tar -xzf "$archive"
+          echo "$RUNNER_TEMP/$maven/bin" >> "$GITHUB_PATH"
 
       - name: Deploy maven
         working-directory: java
-        run: mvn -T 2 clean deploy -P release -D maven.test.skip=true -s ~/ci_settings.xml
+        env:
+          GITLAB_PAT_DEV: ${{ secrets.GITLAB_PAT_DEV }}
+        run: mvn -T 2 -s .mvn/ci-settings.xml clean deploy -P release -D maven.test.skip=true
 
       # - uses: fewensa/actions/tepusher@main
       #   if: failure()
