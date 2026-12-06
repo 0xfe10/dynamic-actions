@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e40ea481f83e897da2714d9010dcad0fc2ff491c"
+  sha: "7755d00b52c782b394b2680650ec3ede15ef9a48"
   ref_type: "branch"
   ref_name: "feat/lucid-scaffold"
-  run_id: 47681197820
+  run_id: 47682946404
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): scaffold the presentation family"
+  message: "fix(lucid): omit bottom navigation from Lucid assemblies"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T17:47:15Z"
+  created_at: "2026-12-06T18:04:32Z"
