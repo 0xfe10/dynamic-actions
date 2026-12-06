@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "990dbe09b16cf13a7ff0b48ab61f8f4322f362a2"
+  sha: "a47d9b55f2df87db071a3b9c40b7faa8ac4310ef"
   ref_type: "branch"
-  ref_name: "feat/lucid-creative-flows"
-  run_id: 47706909444
+  ref_name: "main"
+  run_id: 47706980253
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(lucid): sync creative flows with main"
+  message: "feat(lucid): implement Home and native photo source handling (#931)\n\n* feat(lucid): add Home and native photo source handling\n\n* fix(lucid): track every section in a short Home feed\n\n* fix(lucid): retain live no-tab development shell seeds"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:56:08Z"
+  created_at: "2026-12-06T21:57:02Z"
