@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "2498babb2d731cf484861a34886d282689ac9ffa"
+  sha: "37ae1ef2a21c35f5ec2d99851420b3830f989e9b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47680719240
+  ref_name: "feat/font-pure-languages"
+  run_id: 47681470312
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(vega): remove client live preview (#862)\n\nDrop the top-bar Client Live Preview drawer, its copy, and the workflow test that opened it."
+  message: "fix(fonts): align language migration with runtime matching"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T17:42:29Z"
+  created_at: "2026-12-06T17:50:13Z"
