@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "ae4d0b0089dd17db74b284bacfc34cd0ac2e3fd7"
+  sha: "d90c42f167f0de6fdcc9751d836bc3bb1cbfa6b7"
   ref_type: "branch"
-  ref_name: "fix/bt-spp-scan-disconnect"
-  run_id: 47683565588
+  ref_name: "main"
+  run_id: 47686944798
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(bluetooth): select SPP and await BLE teardown"
+  message: "fix(bluetooth): select SPP and await BLE teardown (#127)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T18:10:32Z"
+  created_at: "2026-12-06T18:43:01Z"
