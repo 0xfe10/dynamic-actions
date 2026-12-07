@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d0b3843d71e3cc17eafd6e6d2c4ae0cafff85cd0"
+  sha: "f318bf8d62539deedb562b9bda2584ee602163e9"
   ref_type: "branch"
-  ref_name: "fix/lucid-template-library-surface"
-  run_id: 47873315160
+  ref_name: "main"
+  run_id: 47873578648
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): use templatePlazaSurface after removal of templatePlazaHomeSurface"
+  message: "fix(lucid): overhaul device support (#959)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:00:27Z"
+  created_at: "2026-12-07T17:01:30Z"
