@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "98424f994ea6639e70230ad61c3904d37889c53e"
+  sha: "d30c7a82781ccfdf15d32599014b1c0f82edbd4b"
   ref_type: "branch"
-  ref_name: "fix/lucid-personal-center-buckets"
-  run_id: 47871999766
+  ref_name: "main"
+  run_id: 47872177152
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): group personal center rows into fixed cards"
+  message: "fix(lucid): honor the default photo layout in print preview (#957)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T16:53:45Z"
+  created_at: "2026-12-07T16:54:36Z"
