@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e2bb0b99e52764a7fa3e74195dc8b39d79b57524"
+  sha: "01be25290dec61bfa7240ea8e11ac38f85baa9f8"
   ref_type: "branch"
-  ref_name: "fix/developer-mode-gesture-and-overlay"
-  run_id: 47880336551
+  ref_name: "main"
+  run_id: 47881767815
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(app-shell): harden Mine two-finger hold and restore floating tool menu tap"
+  message: "fix(lucid): render editorial sections as horizontal 2:3 photo-paper strips (#949)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:34:43Z"
+  created_at: "2026-12-07T17:41:39Z"
