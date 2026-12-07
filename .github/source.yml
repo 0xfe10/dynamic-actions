@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d30c7a82781ccfdf15d32599014b1c0f82edbd4b"
+  sha: "b80cbb655d8939ea133654a0ff3cba7309d2c1f3"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47872177152
+  ref_name: "fix/lucid-device-support"
+  run_id: 47872780919
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): honor the default photo layout in print preview (#957)"
+  message: "fix(lucid): overhaul device support"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T16:54:36Z"
+  created_at: "2026-12-07T16:57:39Z"
