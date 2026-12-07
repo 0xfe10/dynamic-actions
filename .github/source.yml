@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9c3a4170981fe387df97073f5f47f7ce2cddb163"
+  sha: "3e01a9e3010c52d751fb68bad5825f81d4a3db5f"
   ref_type: "branch"
-  ref_name: "feat/mercury-language-packs"
-  run_id: 47866851140
+  ref_name: "main"
+  run_id: 47868963261
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): protect published Fluent references during archival"
+  message: "feat(mercury): publish language-code packs and unified app bundles (#884)\n\n* feat(mercury): publish localization by language code\n\n* fix(mercury): keep published language bundles valid\n\n* fix(mercury): protect published Fluent references during archival"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T16:29:00Z"
+  created_at: "2026-12-07T16:38:49Z"
