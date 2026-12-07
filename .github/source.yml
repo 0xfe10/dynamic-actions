@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "25fe39dbecfac7db0cb6dcc2c6f1492314dc7d9c"
+  sha: "057c44df0c7aa4a2ad8ed099ac1e8cda89c9d0b3"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47889977689
+  run_id: 47890008351
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(app-shell): harden Mine two-finger hold and restore floating tool menu tap (#956)\n\n* fix(app-shell): harden Mine two-finger hold and restore floating tool menu tap\n\n* fix(app-shell): require a continuous developer gesture pair"
+  message: "perf(ci): parallelize Orion Foundation checks (#968)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T18:23:26Z"
+  created_at: "2026-12-07T18:23:57Z"

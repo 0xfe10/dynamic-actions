@@ -14,6 +14,7 @@ jobs:
     outputs:
       ref_name: ${{ steps.source.outputs.ref_name }}
       main: ${{ steps.source.outputs.matches }}
+      matrix: ${{ steps.plan.outputs.matrix }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - id: source
@@ -21,13 +22,86 @@ jobs:
         with:
           repository: prtmax/orion
           branches: main
+      - if: steps.source.outputs.ref_type == 'branch' && steps.source.outputs.matches != 'true'
+        continue-on-error: true
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/orion
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+      - name: Select Foundation lanes
+        id: plan
+        env:
+          SOURCE_SHA: ${{ steps.source.outputs.sha }}
+          SOURCE_REF_TYPE: ${{ steps.source.outputs.ref_type }}
+          SOURCE_IS_MAIN: ${{ steps.source.outputs.matches }}
+        run: |
+          scope=all
+          changed=$(mktemp)
+          # Only narrow the plan for an isolated change on a verified source branch.
+          # A missing baseline, mixed scope or shared/configuration change runs everything.
+          if [[ "$SOURCE_REF_TYPE" == branch && "$SOURCE_IS_MAIN" != true ]] &&
+             [[ $(git rev-parse HEAD) == "$SOURCE_SHA" ]] &&
+             base=$(git merge-base "$SOURCE_SHA" refs/remotes/origin/main) &&
+             git diff --name-only --no-renames -z "$base" "$SOURCE_SHA" > "$changed"; then
+            scopes=()
+            while IFS= read -r -d '' path; do
+              candidate=all
+              if [[ "$path" =~ ^apps/rigel/test/[^/]+_test\.dart$ ]]; then
+                candidate=rigel-tests
+              elif [[ "$path" =~ ^packages/(components|features|presentations)/.+/test/[^/]+_test\.dart$ ]]; then
+                candidate=package-tests
+              else
+                case "$path" in
+                  apps/template_editor_web/test/*) candidate=template-tests ;;
+                  apps/rigel/lib/*|packages/presentations/breeze/lib/*|packages/presentations/lucid/lib/*|packages/presentations/mellow/lib/*)
+                    candidate=mobile ;;
+                esac
+              fi
+              scopes+=("$candidate")
+            done < "$changed"
+            if (( ${#scopes[@]} )); then
+              scope=${scopes[0]}
+              for candidate in "${scopes[@]}"; do
+                if [[ "$candidate" != "$scope" ]]; then
+                  scope=all
+                  break
+                fi
+              done
+            fi
+          fi
+          rm "$changed"
+          echo "Foundation scope: $scope"
+          matrix=$(jq -cn --arg scope "$scope" '
+            [{name: "check", task: "static"}]
+            + [range(3) | {name: "Rigel build tools \(. + 1)/3", task: "tools", shards: 3, index: .}]
+            + [range(2) | {name: "Package libraries \(. + 1)/2", task: "packages", suite: "libraries", shards: 2, index: .}]
+            + [{name: "Package hosts", task: "packages", suite: "hosts"},
+               {name: "Image Editor host", task: "packages", suite: "packages/components/editor_color_jigsaw"}]
+            + [range(2) | {name: "Rigel platform \(. + 1)/2", task: "packages", suite: "packages/rigel_platform", shards: 2, index: .}]
+            + [range(6) | {name: "Rigel app \(. + 1)/6", task: "rigel", suite: "apps/rigel", shards: 6, index: .}]
+            + [{name: "Template editor VM", task: "template", suite: "apps/template_editor_web"},
+               {name: "Template editor Chrome contract", task: "browser", mode: "chrome-contract"},
+               {name: "Template editor Chrome host", task: "browser", mode: "chrome-host"},
+               {name: "Template editor Wasm", task: "browser", mode: "wasm"}]
+            | {include: map(select(
+                $scope == "all" or .task == "static"
+                or ($scope == "mobile" and (.task == "tools" or .task == "packages" or .task == "rigel"))
+                or ($scope == "rigel-tests" and .task == "rigel")
+                or ($scope == "package-tests" and .task == "packages")
+                or ($scope == "template-tests" and (.task == "template" or .task == "browser"))
+              ))}')
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
 
   check:
     needs: prepare
+    name: ${{ matrix.name }}
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
     concurrency:
-      group: orion-check-${{ needs.prepare.outputs.ref_name || github.run_id }}
+      group: orion-check-${{ needs.prepare.outputs.ref_name || github.run_id }}-${{ matrix.name }}
       cancel-in-progress: ${{ needs.prepare.outputs.main != 'true' }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
@@ -37,18 +111,18 @@ jobs:
         with:
           repository: prtmax/orion
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
-      - uses: dart-lang/setup-dart@6afc89df92d6eb3834022f73cd65adc8cdfcb92d # v1
-        with:
-          sdk: '3.13.2'
       - name: Read the pinned Flutter version
         id: toolchain
-        run: dart tools/rigel_build/bin/flutter_version.dart
+        run: |
+          version=$(jq -er '.flutter | strings | select(test("^[0-9]+\\.[0-9]+\\.[0-9]+$"))' .fvmrc)
+          echo "flutter=$version" >> "$GITHUB_OUTPUT"
       - uses: subosito/flutter-action@fd55f4c5af5b953cc57a2be44cb082c8f6635e8e # v2.21.0
         with:
           flutter-version: ${{ steps.toolchain.outputs.flutter }}
           channel: stable
           cache: true
-      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+      - id: pub-cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ~/.pub-cache
           key: pub-${{ runner.os }}-${{ hashFiles('pubspec.lock', 'tools/rigel_build/pubspec.lock', 'tools/tonik/pubspec.lock') }}
@@ -57,6 +131,7 @@ jobs:
       - name: Resolve locked development tools
         run: dart pub --directory tools/rigel_build get --enforce-lockfile
       - name: Set up Just
+        if: matrix.task == 'tools'
         uses: extractions/setup-just@f8a3cce218d9f83db3a2ecd90e41ac3de6cdfd9b # v3.1.0
       - name: Resolve dependencies including the private printer SDK
         env:
@@ -64,14 +139,47 @@ jobs:
           GIT_CONFIG_COUNT: "1"
           GIT_CONFIG_KEY_0: credential.https://github.com.helper
           GIT_CONFIG_VALUE_0: "!gh auth git-credential"
+        run: flutter pub get --enforce-lockfile
+      - name: Verify format, analysis and local resources
+        if: matrix.task == 'static'
         run: |
-          flutter pub get --enforce-lockfile
-          dart pub --directory tools/tonik get --enforce-lockfile
+          dart run tools/rigel_build/bin/develop.dart format-check
+          dart run tools/rigel_build/bin/develop.dart analyze
           dart run tools/rigel_build/bin/verify_local_resources.dart
-      - run: dart run tools/rigel_build/bin/develop.dart check
+          dart pub --directory tools/tonik get --enforce-lockfile
+      - name: Save shared Pub dependencies
+        if: matrix.task == 'static' && steps.pub-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ~/.pub-cache
+          key: ${{ steps.pub-cache.outputs.cache-primary-key }}
+      - name: Test build tools
+        if: matrix.task == 'tools'
+        env:
+          SHARDS: ${{ matrix.shards }}
+          SHARD_INDEX: ${{ matrix.index }}
+        run: |
+          dart run tools/rigel_build/bin/develop.dart test-tools \
+            --concurrency="$(nproc)" --total-shards="$SHARDS" --shard-index="$SHARD_INDEX"
+      - name: Test Flutter workspace suites
+        if: matrix.suite != ''
+        env:
+          SUITE: ${{ matrix.suite }}
+          SHARDS: ${{ matrix.shards }}
+          SHARD_INDEX: ${{ matrix.index }}
+        run: |
+          arguments=(--concurrency="$(nproc)")
+          if [[ -n "$SHARDS" ]]; then
+            arguments+=(--total-shards="$SHARDS" --shard-index="$SHARD_INDEX")
+          fi
+          dart run tools/rigel_build/bin/develop.dart test-flutter "$SUITE" "${arguments[@]}"
       - uses: ./.github/actions/bundle-template-editor
+        if: matrix.task == 'browser'
       - name: Verify Rasto bundle and template editor browser tests
+        if: matrix.task == 'browser'
         working-directory: apps/template_editor_web
+        env:
+          BROWSER_MODE: ${{ matrix.mode }}
         run: |
           (cd build/web/assets/packages/rasto_image/assets/wasm && sha256sum --check SHA256SUMS)
           ln -s ../build/web/assets test/assets
@@ -84,14 +192,15 @@ jobs:
             sleep 0.2
           done
           media_fixture_port=$(cat "$media_fixture_dir/port")
-          for suite in browser_contract_test browser_host_test; do
-            flutter test --no-pub --platform chrome \
-              --dart-define="ORION_MEDIA_REDIRECT_PORT=$media_fixture_port" \
-              --dart-define="ORION_BROWSER_RUN=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$suite" "test/$suite.dart"
-          done
-          flutter test --no-pub --platform chrome --wasm \
-            --dart-define="ORION_MEDIA_REDIRECT_PORT=$media_fixture_port" \
-            test/browser_contract_test.dart test/browser_host_test.dart
+          arguments=(--no-pub --platform chrome --dart-define="ORION_MEDIA_REDIRECT_PORT=$media_fixture_port")
+          case "$BROWSER_MODE" in
+            chrome-contract) suites=(test/browser_contract_test.dart) ;;
+            chrome-host) suites=(test/browser_host_test.dart) ;;
+            wasm) suites=(--wasm test/browser_contract_test.dart test/browser_host_test.dart) ;;
+            *) exit 2 ;;
+          esac
+          flutter test "${arguments[@]}" \
+            --dart-define="ORION_BROWSER_RUN=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$BROWSER_MODE" "${suites[@]}"
 
   windows-just:
     needs: prepare
