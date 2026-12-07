@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2e3630b527162edb084f045762bb38b6c00414b3"
+  sha: "f5b1b82893d557a7d81eb29bf301c0b9c299dc62"
   ref_type: "branch"
-  ref_name: "fix/rigel-pin-required-appearance"
-  run_id: 47873583647
+  ref_name: "main"
+  run_id: 47874727600
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): use the public plaza surface for template details"
+  message: "fix(lucid): adopt dual frosted-glass home chrome capsules and outlined shell icons (#943)\n\n* fix(lucid): adopt dual frosted-glass home chrome capsules and outlined shell icons\n\n* fix(lucid): keep home chrome fixed at top while scrolling across hero banner"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:01:39Z"
+  created_at: "2026-12-07T17:06:57Z"
