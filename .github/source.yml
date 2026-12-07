@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6f1bf4e17bb36107f38eda88357a6dc3f342bf97"
+  sha: "7af11a85a817014756ea4669988fdd43eef3d46b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47874957064
+  run_id: 47875425649
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): require pinned Spec for IDE appearance (#936)\n\n* fix(rigel): require pinned Spec for IDE appearance\n\nStop inventing style via unpinned bootstrap or ORION_DEV_LUCID_* dart-defines.\nIDE runs take appearance only from a pinned App Spec; handwritten assembly stays Mellow-only for tests.\n\n* chore(rigel): strip apology comments after pin-required bootstrap\n\n* fix(ci): generate template editor theme assets before analysis\n\n* fix(lucid): use the public plaza surface for template details"
+  message: "fix(lucid): use templatePlazaSurface after removal of templatePlazaHomeSurface (#961)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:08:05Z"
+  created_at: "2026-12-07T17:10:22Z"
