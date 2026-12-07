@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d85a9742461df27cfa8be2fe29e2086ac9efb2c0"
+  sha: "a8d4d8d466422786f0563b030a057bd9106efc97"
   ref_type: "branch"
-  ref_name: "fix/lucid-print-default-layout"
-  run_id: 47871088632
+  ref_name: "main"
+  run_id: 47871211769
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): honor the default photo layout in print preview"
+  message: "feat(lucid): add AI_PHOTO and TEMPLATE_LIBRARY presentations (#947)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T16:49:17Z"
+  created_at: "2026-12-07T16:49:45Z"
