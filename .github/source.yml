@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bc99122a3991f46c2d9e6045ac71374ba661dc4c"
+  sha: "a6bd7bdbf2e481c8dbbe83f73cdb213e90b58364"
   ref_type: "branch"
-  ref_name: "fix/lucid-home-feed"
-  run_id: 47858684446
+  ref_name: "fix/rigel-pin-required-appearance"
+  run_id: 47859692222
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): filter unrecognized editorial shortcut keys"
+  message: "fix(ci): generate template editor theme assets before analysis"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:49:15Z"
+  created_at: "2026-12-07T15:54:14Z"
