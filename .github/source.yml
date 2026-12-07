@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "101e30f4704d350b4b7e432fc6e1edf06ea4b301"
+  sha: "08a3731ea8c90c7f08c9ada7c29bc95f596adcdb"
   ref_type: "branch"
-  ref_name: "fix/rigel-pin-required-appearance"
-  run_id: 47867277582
+  ref_name: "fix/lucid-home-chrome-glass"
+  run_id: 47869864644
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): reconcile pinned appearance with main"
+  message: "fix(lucid): fit home chrome with the published feed\n\nKeep the fixed chrome while integrating the published feed and its tests. Let the printer label shrink on narrow screens so the shell actions stay visible at large text sizes."
   authors: ["0xfe10","chenanshun"]
 dispatch:
-  created_at: "2026-12-07T16:30:36Z"
+  created_at: "2026-12-07T16:43:11Z"
