@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f0f50e200b1c53be246dcba4f2e7714d1dc84aef"
+  sha: "dee592124ea9edf913f48ea15dc9218d507580b6"
   ref_type: "branch"
-  ref_name: "feat/vega-platform-languages"
-  run_id: 47847810838
+  ref_name: "main"
+  run_id: 47849539256
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): manage base and regional platform languages"
+  message: "feat(vega): manage base and regional platform languages (#881)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T14:56:37Z"
+  created_at: "2026-12-07T15:04:57Z"
