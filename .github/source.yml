@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cf1ec7e75ecdea02a7ba293566a685d9dad46faa"
+  sha: "220c79d2a5ca146daa7fd00281a65e645353c44c"
   ref_type: "branch"
-  ref_name: "fix/developer-mode-gesture-and-overlay"
-  run_id: 47875529524
+  ref_name: "fix/lucid-template-library-search-icon"
+  run_id: 47876527915
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(app-shell): harden Mine two-finger hold and restore floating tool menu tap"
+  message: "fix(lucid): use bundled template search icons after removal of lucidSupportSearch"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:11:01Z"
+  created_at: "2026-12-07T17:16:15Z"
