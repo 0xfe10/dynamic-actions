@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "496da285a8963a73c4c88f0088fbf63787657f77"
+  sha: "1e2affa55a64be1de3aef7d9a9bb54145e0d5fd9"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47851946552
+  ref_name: "feat/mercury-language-packs"
+  run_id: 47857222110
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): include imageEditor in copywriting default surfaces (#883)"
+  message: "feat(mercury): publish localization by language code"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:16:22Z"
+  created_at: "2026-12-07T15:42:14Z"
