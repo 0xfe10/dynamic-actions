@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "08d56df9c3916f2d457e5fcd0e7897af6510242c"
+  sha: "ced9161ca57a7363d290c4476aff0bbd54827f88"
   ref_type: "branch"
   ref_name: "feat/lucid-print-preview"
-  run_id: 47720268338
+  run_id: 47724565860
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): implement Wave 1 Print Preview and ImagePrint editor embed"
+  message: "fix(lucid): complete standalone editor asset closure and guard connect-and-print resume"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T00:07:52Z"
+  created_at: "2026-12-07T00:46:10Z"
