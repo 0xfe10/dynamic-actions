@@ -58,14 +58,16 @@ jobs:
         run: dart pub --directory tools/rigel_build get --enforce-lockfile
       - name: Set up Just
         uses: extractions/setup-just@f8a3cce218d9f83db3a2ecd90e41ac3de6cdfd9b # v3.1.0
-      # Foundation checks use the bundled development shell.
       - name: Resolve dependencies including the private printer SDK
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
           GIT_CONFIG_COUNT: "1"
           GIT_CONFIG_KEY_0: credential.https://github.com.helper
           GIT_CONFIG_VALUE_0: "!gh auth git-credential"
-        run: dart run tools/rigel_build/bin/develop.dart bootstrap --offline
+        run: |
+          flutter pub get --enforce-lockfile
+          dart pub --directory tools/tonik get --enforce-lockfile
+          dart run tools/rigel_build/bin/verify_local_resources.dart
       - run: dart run tools/rigel_build/bin/develop.dart check
       - uses: ./.github/actions/bundle-template-editor
       - name: Verify Rasto bundle and template editor browser tests
