@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "85abc4123a4dd575487a8f7bc7d551a957ca7d94"
+  sha: "2a1f8a3bc29505eeca07d2e8bb0569e89f3d7dc6"
   ref_type: "branch"
-  ref_name: "feat/lucid-auth-prototype"
-  run_id: 47856784615
+  ref_name: "chenas"
+  run_id: 47856923769
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): adapt authentication screens to Lucid prototype"
+  message: "fix(orion): use template panel close control in test"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:40:03Z"
+  created_at: "2026-12-07T15:40:33Z"
