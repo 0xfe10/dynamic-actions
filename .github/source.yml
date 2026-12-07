@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "2cfee38cadddbabe3f05418beda7ac6e9ff9870c"
+  sha: "ec071a4ed58632f91ebf3ae764349c77a2f14426"
   ref_type: "branch"
   ref_name: "feat/wave4b-device-consumables"
-  run_id: 47911133567
+  run_id: 47914938719
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(vega): cover localized device schema options"
+  message: "fix(catalog): resolve localized copy in runtime responses"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T20:25:23Z"
+  created_at: "2026-12-07T20:45:04Z"
