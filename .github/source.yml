@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "ae5568215761e2c9c0c5b8a60ecfc7b8fae60f3a"
+  sha: "6e213622417fcde8c155e849e315a4e0e07027d4"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46547667883
+  run_id: 47767185254
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat: \u652f\u6301\u673a\u578b\u53ca\u5206\u7c7b\u6309\u5730\u533a\u6392\u9664\u4e0a\u67b6"
+  message: "fix(rubus): \u540e\u53f0\u673a\u578b\u548c\u5206\u7c7b\u5217\u8868\u4e0d\u6309\u5730\u533a\u6392\u9664"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-01T00:44:44Z"
+  created_at: "2026-12-07T06:52:09Z"
