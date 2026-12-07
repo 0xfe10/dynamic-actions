@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c304ea1d1abbbe038c92b41393440de2d64a188c"
+  sha: "b24433292d79a6755f071c0ac8e7863497e79331"
   ref_type: "branch"
-  ref_name: "fix/lucid-home-chrome-glass"
-  run_id: 47861691707
+  ref_name: "main"
+  run_id: 47862355261
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): preserve home regression tests when merging main"
+  message: "feat(lucid): adapt authentication screens to Lucid prototype (#951)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T16:03:59Z"
+  created_at: "2026-12-07T16:07:10Z"
