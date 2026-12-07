@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a9889872ad35ba237f8527e49b94a8f6ee2873b2"
+  sha: "917693d1f07a6baa3ce79bc76c50acea364f1f4c"
   ref_type: "branch"
-  ref_name: "feat/vega-shell-home-feed-ux"
-  run_id: 47890719361
+  ref_name: "main"
+  run_id: 47892108144
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): verify Home Feed editing against Mercury"
+  message: "feat(vega): redesign Home Feed configuration and preview (#893)\n\n* feat(vega): redesign Home Feed configuration and preview\n\n* fix(vega): verify Home Feed editing against Mercury"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T18:27:23Z"
+  created_at: "2026-12-07T18:34:17Z"
