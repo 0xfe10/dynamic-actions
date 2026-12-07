@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "927cbb79e24c7d03628ba93845ebf8d826e23187"
+  sha: "496da285a8963a73c4c88f0088fbf63787657f77"
   ref_type: "branch"
-  ref_name: "fix/copywriting-default-surface"
-  run_id: 47850764954
+  ref_name: "main"
+  run_id: 47851946552
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): include imageEditor in copywriting default surfaces"
+  message: "fix(mercury): include imageEditor in copywriting default surfaces (#883)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:10:38Z"
+  created_at: "2026-12-07T15:16:22Z"
