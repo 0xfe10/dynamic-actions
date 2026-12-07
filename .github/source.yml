@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f5d2f03cc7dd8a8c3b5b18cec0837b8f578089c6"
+  sha: "4679965ec84d3cebdfdacb8e6f37d0ce1c5a6dcd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47892205706
+  ref_name: "ao/orion-polish-pass/chore-orion-polish-pass"
+  run_id: 47898503516
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(localization): add creation-source fallback to language bundles (#967)\n\n* feat(localization): add creation-source fallback to language bundles\n\n* fix(localization): prioritize app bundle text over compiled messages\n\n* test(localization): expect app default wifi retry label"
+  message: "chore(orion): polish runtime docs and Lucid flows"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T18:34:36Z"
+  created_at: "2026-12-07T19:06:58Z"
