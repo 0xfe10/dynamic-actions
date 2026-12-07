@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c83f15b682ea6ed14473c7898651a5aaa0ba1f96"
+  sha: "4a0a86997e5c8206af4328efeeeed9b15fe8c1d2"
   ref_type: "branch"
-  ref_name: "feat/api-keys-revoked-tab"
-  run_id: 47754357696
+  ref_name: "fix/releasebuild-no-appbar-lucid"
+  run_id: 47756617943
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): separate revoked API keys"
+  message: "fix(releasebuild): allow Lucid builds without App Bar"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T05:11:10Z"
+  created_at: "2026-12-07T05:29:18Z"
