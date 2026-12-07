@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9a3fb0f49354c6ae33f300667b3edfb5eec998d0"
+  sha: "79c244c3987d2948500df5d18c974e36fba4d7f3"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47888207751
+  ref_name: "feat/dynamic-ftl-backend"
+  run_id: 47889040743
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ui): add multilingual Fluent input and catalog filter (#894)"
+  message: "feat(mercury): add dynamic Fluent localization"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T18:14:23Z"
+  created_at: "2026-12-07T18:18:40Z"
