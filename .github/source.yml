@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f972fb312cd3ac0ee3f8ed7af9fa0abc55e75a21"
+  sha: "b865b59280ca089b3b67bf307e2a523fc9ad2171"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 47854044682
+  ref_name: "main"
+  run_id: 47854112638
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(orion): check shared search icon once"
+  message: "fix(lucid): unify editorial feed card sizes and quote card fallback (#944)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:26:25Z"
+  created_at: "2026-12-07T15:26:44Z"
