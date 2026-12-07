@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9e8c636a541cafb73c2529448ad1f88fa70503b4"
+  sha: "2cfee38cadddbabe3f05418beda7ac6e9ff9870c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47909358866
+  ref_name: "feat/wave4b-device-consumables"
+  run_id: 47911133567
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Adopt shared Fluent inputs across shell, styles, and creative catalog (#898)\n\n* feat(localization): adopt Fluent bindings for shell and creative forms\n\n* fix(localization): preserve creation-source fallback on edits\n\n* fix(localization): preserve language fallbacks and published bindings\n\n* fix(appsupport): use eligible runtime languages for about copy"
+  message: "test(vega): cover localized device schema options"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T20:16:20Z"
+  created_at: "2026-12-07T20:25:23Z"
