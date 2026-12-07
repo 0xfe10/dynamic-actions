@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "32561a8315d0d7a3c167753e73d4a96cee2aac28"
+  sha: "a07d6391d50fe4c609ee794365b86805a97f4b16"
   ref_type: "branch"
-  ref_name: "feat/wave4a-shell-creative"
-  run_id: 47904115018
+  ref_name: "feat/wave4c-ops-help-compliance"
+  run_id: 47904882182
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(localization): adopt Fluent bindings for shell and creative forms"
+  message: "fix(help-center): preserve locale semantics on edit and delivery"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T19:50:41Z"
+  created_at: "2026-12-07T19:54:01Z"
