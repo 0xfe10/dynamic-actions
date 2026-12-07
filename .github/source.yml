@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b7584a65d5281ef50525df11adacbf672197328f"
+  sha: "9a3fb0f49354c6ae33f300667b3edfb5eec998d0"
   ref_type: "branch"
-  ref_name: "chore/pin-orion-plan2"
-  run_id: 47885036912
+  ref_name: "main"
+  run_id: 47888207751
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(releasebuild): pin Orion Plan 2 localization"
+  message: "feat(ui): add multilingual Fluent input and catalog filter (#894)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:58:15Z"
+  created_at: "2026-12-07T18:14:23Z"
