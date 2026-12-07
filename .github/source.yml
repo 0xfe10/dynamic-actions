@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a6bd7bdbf2e481c8dbbe83f73cdb213e90b58364"
+  sha: "c304ea1d1abbbe038c92b41393440de2d64a188c"
   ref_type: "branch"
-  ref_name: "fix/rigel-pin-required-appearance"
-  run_id: 47859692222
+  ref_name: "fix/lucid-home-chrome-glass"
+  run_id: 47861691707
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): generate template editor theme assets before analysis"
+  message: "fix(lucid): preserve home regression tests when merging main"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:54:14Z"
+  created_at: "2026-12-07T16:03:59Z"
