@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "08e8dcc8fff4343a19e5c1d75323f2fc36694311"
+  sha: "d6d9603cff47f8ad0ef7ae156d64bcd617e4167d"
   ref_type: "branch"
   ref_name: "fix/rigel-pin-required-appearance"
-  run_id: 47786102111
+  run_id: 47786743415
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): require pinned Spec for IDE appearance\n\nStop inventing style via unpinned bootstrap or ORION_DEV_LUCID_* dart-defines.\nIDE runs take appearance only from a pinned App Spec; handwritten assembly stays Mellow-only for tests."
+  message: "chore(rigel): strip apology comments after pin-required bootstrap"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T09:04:03Z"
+  created_at: "2026-12-07T09:07:26Z"
