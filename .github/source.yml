@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9664244d94e7a981f894ec8c8290f893e1eb7e6e"
+  sha: "e3c0a2fe64c3183f047fe87f61f77bf2476540fb"
   ref_type: "branch"
-  ref_name: "fix/releasebuild-no-appbar-lucid"
-  run_id: 47758153124
+  ref_name: "main"
+  run_id: 47761559442
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(releasebuild): reject empty v4 App Bar menus"
+  message: "fix(vega): restore scrolling in dialog popovers (#873)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T05:41:34Z"
+  created_at: "2026-12-07T06:09:28Z"
