@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4c721e014e3d6f3e76be483d45351fe51a6b3305"
+  sha: "e67b553559cd14e63397ddcc976d8db78d8b1e12"
   ref_type: "branch"
-  ref_name: "feat/lucid-ai-photo-and-template-library"
-  run_id: 47852866353
+  ref_name: "chenas"
+  run_id: 47853264722
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add AI_PHOTO and TEMPLATE_LIBRARY presentations"
+  message: "fix(orion): complete editor icon packaging"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:20:55Z"
+  created_at: "2026-12-07T15:22:40Z"
