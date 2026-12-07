@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2e3cf21a35ba24b3c72b980347e9d3b0d5ae2fa2"
+  sha: "7736c97c9eefa85a7f47b2cec12a02c064ccb68c"
   ref_type: "branch"
-  ref_name: "feat/rigel-build-plan2-i18n"
-  run_id: 47877999434
+  ref_name: "main"
+  run_id: 47878268813
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): remove retired Lucid template search icon requirement"
+  message: "feat(rigel_build): freeze and publish synthesized language bundles by canonical language code (#960)\n\n* feat(rigel_build): freeze and publish language-code bundles\n\n* fix(rigel): remove retired Lucid template search icon requirement"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:23:10Z"
+  created_at: "2026-12-07T17:24:18Z"
