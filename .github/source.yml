@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "4a0a86997e5c8206af4328efeeeed9b15fe8c1d2"
+  sha: "2f3e095fb01f625580fe4e8a4b2b71b4bdc038f1"
   ref_type: "branch"
-  ref_name: "fix/releasebuild-no-appbar-lucid"
-  run_id: 47756617943
+  ref_name: "fix/language-dialog-scroll"
+  run_id: 47757614018
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(releasebuild): allow Lucid builds without App Bar"
+  message: "fix(vega): restore scrolling in dialog popovers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T05:29:18Z"
+  created_at: "2026-12-07T05:37:16Z"
