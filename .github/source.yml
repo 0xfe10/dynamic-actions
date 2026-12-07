@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1e2affa55a64be1de3aef7d9a9bb54145e0d5fd9"
+  sha: "a82db9c387663a7d5000bd2d41fe349dc37052e0"
   ref_type: "branch"
   ref_name: "feat/mercury-language-packs"
-  run_id: 47857222110
+  run_id: 47864144858
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): publish localization by language code"
+  message: "fix(mercury): keep published language bundles valid"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:42:14Z"
+  created_at: "2026-12-07T16:15:35Z"
