@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3ba04095526a7b38e99c4c1467562f6cb03a2ab6"
+  sha: "e3fd5ef8c4967c1a462d328bce813ed92d692420"
   ref_type: "branch"
   ref_name: "feat/platform-languages-variants"
-  run_id: 47832430609
+  run_id: 47836445703
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): add platform language variants"
+  message: "fix(mercury): retain saved font tags and resolve language labels"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T13:37:05Z"
+  created_at: "2026-12-07T13:58:45Z"
