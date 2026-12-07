@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a25d6c1e2848602d02f693b3a5b410cfaf7e3136"
+  sha: "85abc4123a4dd575487a8f7bc7d551a957ca7d94"
   ref_type: "branch"
-  ref_name: "feat/orion-plan2-localization"
-  run_id: 47856405425
+  ref_name: "feat/lucid-auth-prototype"
+  run_id: 47856784615
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(localization): use published manifests in Rigel fixtures"
+  message: "feat(lucid): adapt authentication screens to Lucid prototype"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:38:13Z"
+  created_at: "2026-12-07T15:40:03Z"
