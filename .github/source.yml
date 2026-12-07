@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0a8373a306662195108363b571957f2119573cff"
+  sha: "9813390c447e354f4a50072c3a1f7d52e628956e"
   ref_type: "branch"
-  ref_name: "feat/localization-source-fallback"
-  run_id: 47882959810
+  ref_name: "chore/orion-ci-speed"
+  run_id: 47886208010
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(localization): add creation-source fallback to language bundles"
+  message: "perf(ci): parallelize Orion Foundation checks"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:47:33Z"
+  created_at: "2026-12-07T18:04:23Z"
