@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d90c42f167f0de6fdcc9751d836bc3bb1cbfa6b7"
+  sha: "1be935598451d7cd88c0cee85afde51bc3cc8f51"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47686944798
+  ref_name: "fix/classic-discovery-exclude-cached"
+  run_id: 47761390222
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(bluetooth): select SPP and await BLE teardown (#127)"
+  message: "fix(classic): exclude bonded snapshots from discovery\n\nALLBlue Classic discover defaults to includeCached, which listed every\npreviously paired printer during search. Request live inquiry only and\ndrop paired entries that have no RSSI."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T18:43:01Z"
+  created_at: "2026-12-07T06:08:06Z"
