@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "703bed7a5f435f2485e2c14e01bb4ac77d838a2b"
+  sha: "461237ba780d6503b5db5fd31769405cefacb30f"
   ref_type: "branch"
-  ref_name: "feat/wave4c-ops-help-compliance"
-  run_id: 47906888847
+  ref_name: "feat/wave4a-shell-creative"
+  run_id: 47907345832
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(help-center): follow the effective App Languages default"
+  message: "fix(localization): preserve language fallbacks and published bindings"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T20:03:47Z"
+  created_at: "2026-12-07T20:06:07Z"
