@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e2f07727abf9b3141d86c62ad1ed0b98c7e942fb"
+  sha: "81f9a0cc7b2dac9b8a328b10c2d9f2afca9232d4"
   ref_type: "branch"
-  ref_name: "fix/softap-sta-device-mgmt-hardening"
-  run_id: 47733682872
+  ref_name: "main"
+  run_id: 47734196914
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): harden SoftAP join and device-management Wi-Fi flows\n\nExtend SoftAP association timeout and logging, lengthen sublimation mesh SoftAP reads, allow Path A select during scan, and fix device-management back navigation when not searching."
+  message: "Upgrade Orion to PSDK and ALLBlue 0.2.9 (#918)\n\n* feat(devices): upgrade PSDK and ALLBlue transports\n\n* chore(android): remove legacy BLE plugin configuration\n\n* fix(devices): pin PSDK Bluetooth reliability fixes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T02:09:54Z"
+  created_at: "2026-12-07T02:14:15Z"
