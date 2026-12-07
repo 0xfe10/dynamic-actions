@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1ae6c172c80804850935c30ca6aa57cc0d03180f"
+  sha: "9995368161ae0569e75391ce1ec83f950e11424e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47876572471
+  ref_name: "fix/lucid-editorial-photo-paper-ratio"
+  run_id: 47877060202
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): use bundled template search icons after removal of lucidSupportSearch (#963)"
+  message: "fix(lucid): render editorial sections as horizontal 2:3 photo-paper strips"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:16:16Z"
+  created_at: "2026-12-07T17:18:15Z"
