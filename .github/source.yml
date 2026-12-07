@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "cd237010150059a542fa0a4d72576d2bad4954f6"
+  sha: "7b30d69e885d14e32fa79699f932e898c056f079"
   ref_type: "branch"
-  ref_name: "feat/wave4c-ops-help-compliance"
-  run_id: 47919644826
+  ref_name: "main"
+  run_id: 47920298960
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(localization): merge main into Wave 4C\n\nKeep the runtime API aligned with main by serving localized Help Center text through the existing response fields."
+  message: "feat(vega): adopt multilingual inputs for operations copy (#897)\n\n* feat(localization): adopt multilingual operations copy editors\n\n* fix(help-center): preserve locale semantics on edit and delivery\n\n* fix(help-center): use App Languages for bound questions\n\n* fix(help-center): follow the effective App Languages default"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T21:09:57Z"
+  created_at: "2026-12-07T21:13:09Z"
