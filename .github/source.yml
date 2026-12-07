@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bbf96b82f8dd08fb7cc621f62df3a58847c52fbf"
+  sha: "789eb800b62b573b07027ad97d6e5af8031b418e"
   ref_type: "branch"
-  ref_name: "fix/lucid-home-chrome-glass"
-  run_id: 47846152004
+  ref_name: "fix/lucid-editorial-uniform-cards"
+  run_id: 47847940872
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): keep home chrome fixed at top while scrolling across hero banner"
+  message: "fix(lucid): unify editorial feed card sizes and quote card fallback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T14:48:01Z"
+  created_at: "2026-12-07T14:57:13Z"
