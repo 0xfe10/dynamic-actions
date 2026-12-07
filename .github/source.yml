@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4679965ec84d3cebdfdacb8e6f37d0ce1c5a6dcd"
+  sha: "0087b39f00c8740afa4a351657d9a494670b4838"
   ref_type: "branch"
-  ref_name: "ao/orion-polish-pass/chore-orion-polish-pass"
-  run_id: 47898503516
+  ref_name: "main"
+  run_id: 47902865216
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): polish runtime docs and Lucid flows"
+  message: "chore(orion): polish runtime docs and Lucid flows (#969)\n\n* chore(orion): polish runtime docs and Lucid flows\n\n* fix(orion): sync localization docs and app test expectations\n\n* chore(ci): retry Orion Foundation checks"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T19:06:58Z"
+  created_at: "2026-12-07T19:45:12Z"
