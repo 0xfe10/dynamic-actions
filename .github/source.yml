@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a744ecbdb5c06658f1977a454a8d0c4b1e900263"
+  sha: "4fc97081318a46175f2b8d3140365aa86cf54da4"
   ref_type: "branch"
-  ref_name: "chore/sync-runtime-client-wave4"
-  run_id: 47927483193
+  ref_name: "main"
+  run_id: 47928093391
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(home): localize Lucid actions and cache editorial feed"
+  message: "chore(runtime-api): sync Cosmos Wave 4 runtime client (#970)\n\n* chore(runtime-api): sync Cosmos Wave 4 runtime client\n\n* fix(localization): resolve runtime home and shell message keys\n\n* fix(home): localize Lucid actions and cache editorial feed"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T21:51:07Z"
+  created_at: "2026-12-07T21:54:29Z"
