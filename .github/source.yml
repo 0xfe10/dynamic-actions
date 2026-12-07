@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b79127458742dda481ccdb40390047c49651d997"
+  sha: "25afae599f2958ef11e2bdc9eb1a150cb37ec9a5"
   ref_type: "branch"
-  ref_name: "feat/vega-localization-workbench"
-  run_id: 47871345413
+  ref_name: "main"
+  run_id: 47872147672
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): build shared localization workbench"
+  message: "feat(vega): build shared localization workbench (#885)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T16:50:29Z"
+  created_at: "2026-12-07T16:54:33Z"
