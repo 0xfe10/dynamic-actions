@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fb8f8612dacdc8148ed42f81d9caad283558d596"
+  sha: "19142bf893852318d7dba1534ccc1da49d7da8ef"
   ref_type: "branch"
-  ref_name: "fix/lucid-home-feed"
-  run_id: 47855176407
+  ref_name: "fix/lucid-auth-design"
+  run_id: 47856077645
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): load the published Home editorial feed"
+  message: "fix(lucid): align auth screens with the Lucid prototype"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:32:05Z"
+  created_at: "2026-12-07T15:36:22Z"
