@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3e01a9e3010c52d751fb68bad5825f81d4a3db5f"
+  sha: "b79127458742dda481ccdb40390047c49651d997"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47868963261
+  ref_name: "feat/vega-localization-workbench"
+  run_id: 47871345413
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): publish language-code packs and unified app bundles (#884)\n\n* feat(mercury): publish localization by language code\n\n* fix(mercury): keep published language bundles valid\n\n* fix(mercury): protect published Fluent references during archival"
+  message: "feat(vega): build shared localization workbench"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T16:38:49Z"
+  created_at: "2026-12-07T16:50:29Z"
