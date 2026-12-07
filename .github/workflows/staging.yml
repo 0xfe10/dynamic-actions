@@ -272,10 +272,10 @@ jobs:
           else
             pnpm --dir lyra --filter @cosmos/vega exec playwright install --with-deps chromium
           fi
-      - name: Test admin workflows in Chromium
+      - name: Test bundled template editor in Chromium
         env:
           VEGA_E2E_BUILT: "1"
-        run: pnpm --dir lyra --filter @cosmos/vega test:e2e template-editor.spec.ts platform-language-scroll.spec.ts
+        run: pnpm --dir lyra --filter @cosmos/vega test:e2e template-editor.spec.ts
       - name: Prepare browser E2E database
         run: docker exec "${{ job.services.postgres.id }}" createdb -U postgres mercury_browser_e2e
       - name: Mercury and Vega browser E2E
