@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "262e1ac086b6254fe90e10cfa3c331bbc22a511e"
+  sha: "9e8c636a541cafb73c2529448ad1f88fa70503b4"
   ref_type: "branch"
-  ref_name: "feat/wave4a-shell-creative"
-  run_id: 47908905639
+  ref_name: "main"
+  run_id: 47909358866
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(appsupport): use eligible runtime languages for about copy"
+  message: "Adopt shared Fluent inputs across shell, styles, and creative catalog (#898)\n\n* feat(localization): adopt Fluent bindings for shell and creative forms\n\n* fix(localization): preserve creation-source fallback on edits\n\n* fix(localization): preserve language fallbacks and published bindings\n\n* fix(appsupport): use eligible runtime languages for about copy"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T20:14:22Z"
+  created_at: "2026-12-07T20:16:20Z"
