@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c6bb0229f20aa2b5390cac554d7ebcb268b61746"
+  sha: "e2f07727abf9b3141d86c62ad1ed0b98c7e942fb"
   ref_type: "branch"
-  ref_name: "feat/psdk-allblue-029"
-  run_id: 47730360482
+  ref_name: "fix/softap-sta-device-mgmt-hardening"
+  run_id: 47733682872
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): pin PSDK Bluetooth reliability fixes"
+  message: "fix(devices): harden SoftAP join and device-management Wi-Fi flows\n\nExtend SoftAP association timeout and logging, lengthen sublimation mesh SoftAP reads, allow Path A select during scan, and fix device-management back navigation when not searching."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T01:38:56Z"
+  created_at: "2026-12-07T02:09:54Z"
