@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f569f2f7a382ee6c7522e0270c1ebb85f2cf43d6"
+  sha: "c6b287aaa8665524d549f3416b964f4f15f64d70"
   ref_type: "branch"
-  ref_name: "ao/cosmos-887-final-orion-pin/chore-pin-orion-wave4"
-  run_id: 47929405895
+  ref_name: "main"
+  run_id: 47930069800
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin Wave 4 runtime client"
+  message: "chore(orion): pin Wave 4 runtime client (#900)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T22:01:30Z"
+  created_at: "2026-12-07T22:05:02Z"
