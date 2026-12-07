@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "64cf54ad5ae823c3284758843136c9ecfa96f977"
+  sha: "1d8f4743b90c31c219704ef8bf6af5ef91211a9d"
   ref_type: "branch"
-  ref_name: "feat/wave4c-ops-help-compliance"
-  run_id: 47905454135
+  ref_name: "feat/wave4a-shell-creative"
+  run_id: 47905544590
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(help-center): use App Languages for bound questions"
+  message: "fix(localization): preserve creation-source fallback on edits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T19:56:39Z"
+  created_at: "2026-12-07T19:56:57Z"
