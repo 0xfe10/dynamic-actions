@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "461237ba780d6503b5db5fd31769405cefacb30f"
+  sha: "9182c47119931a50df2876bea03ac8f81ef2a70e"
   ref_type: "branch"
-  ref_name: "feat/wave4a-shell-creative"
-  run_id: 47907345832
+  ref_name: "feat/wave4b-device-consumables"
+  run_id: 47908901436
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(localization): preserve language fallbacks and published bindings"
+  message: "fix(catalog): preserve legacy copy on metadata edits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T20:06:07Z"
+  created_at: "2026-12-07T20:14:19Z"
