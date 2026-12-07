@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fde4dec755d70d0f08559c725fb1a6e85f7c9f5e"
+  sha: "47edfaa3d5d974a7a33591b5b4ddd12c35874358"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47702207397
+  ref_name: "chore/cosmos-lucid-release"
+  run_id: 47733694873
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(app-shell): add regional Home editorial feeds (#867)\n\n* feat(app-shell): add regional Home editorial feeds\n\n* chore(runtime): pin merged Home feed client\n\n* test(vega): verify App Shell without the phone preview"
+  message: "chore(cosmos): pin Orion Lucid release"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:10:41Z"
+  created_at: "2026-12-07T02:09:55Z"
