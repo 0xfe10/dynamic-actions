@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fd8996d30070b3e4b2bf5bfd50bafc3bb440465c"
+  sha: "5a9a391ca93a7d2fdc526c40ef2f000a6390bf11"
   ref_type: "branch"
-  ref_name: "fix/lucid-home-banner-autoplay"
-  run_id: 47793599408
+  ref_name: "main"
+  run_id: 47793625317
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): autoplay the home hero banner\n\nThe carousel only advanced on a swipe, so a multi-image home.hero slot looked stuck on the first slide."
+  message: "fix(lucid): autoplay the home hero banner (#937)\n\nThe carousel only advanced on a swipe, so a multi-image home.hero slot looked stuck on the first slide."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T09:48:00Z"
+  created_at: "2026-12-07T09:48:09Z"
