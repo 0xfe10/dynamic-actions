@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e531418d70e1c7e661f157316a56f935667e08f6"
+  sha: "bee5ce606c8928e443044620c7d27c517db67283"
   ref_type: "branch"
-  ref_name: "chore/pin-orion-plan2"
-  run_id: 47903713385
+  ref_name: "main"
+  run_id: 47903789182
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(releasebuild): pin Orion with dynamic Fluent support"
+  message: "chore(releasebuild): pin Orion Plan 2 localization (#895)\n\n* chore(releasebuild): pin Orion Plan 2 localization\n\n* fix(ci): prepare Orion without pinning a local app\n\n* chore(releasebuild): pin Orion with dynamic Fluent support"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T19:48:57Z"
+  created_at: "2026-12-07T19:49:27Z"
