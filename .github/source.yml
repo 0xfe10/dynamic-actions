@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "08a3731ea8c90c7f08c9ada7c29bc95f596adcdb"
+  sha: "285b23b4a91e813dd85a3c72882732f788f9b039"
   ref_type: "branch"
-  ref_name: "fix/lucid-home-chrome-glass"
-  run_id: 47869864644
+  ref_name: "feat/rigel-build-plan2-i18n"
+  run_id: 47870638840
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): fit home chrome with the published feed\n\nKeep the fixed chrome while integrating the published feed and its tests. Let the printer label shrink on narrow screens so the shell actions stay visible at large text sizes."
-  authors: ["0xfe10","chenanshun"]
+  message: "feat(rigel_build): freeze and publish language-code bundles"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T16:43:11Z"
+  created_at: "2026-12-07T16:47:19Z"
