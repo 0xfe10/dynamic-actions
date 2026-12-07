@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f5b1b82893d557a7d81eb29bf301c0b9c299dc62"
+  sha: "6f1bf4e17bb36107f38eda88357a6dc3f342bf97"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47874727600
+  run_id: 47874957064
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): adopt dual frosted-glass home chrome capsules and outlined shell icons (#943)\n\n* fix(lucid): adopt dual frosted-glass home chrome capsules and outlined shell icons\n\n* fix(lucid): keep home chrome fixed at top while scrolling across hero banner"
+  message: "fix(rigel): require pinned Spec for IDE appearance (#936)\n\n* fix(rigel): require pinned Spec for IDE appearance\n\nStop inventing style via unpinned bootstrap or ORION_DEV_LUCID_* dart-defines.\nIDE runs take appearance only from a pinned App Spec; handwritten assembly stays Mellow-only for tests.\n\n* chore(rigel): strip apology comments after pin-required bootstrap\n\n* fix(ci): generate template editor theme assets before analysis\n\n* fix(lucid): use the public plaza surface for template details"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T17:06:57Z"
+  created_at: "2026-12-07T17:08:05Z"
