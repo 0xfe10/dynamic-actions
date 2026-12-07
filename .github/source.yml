@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "bee5ce606c8928e443044620c7d27c517db67283"
+  sha: "32561a8315d0d7a3c167753e73d4a96cee2aac28"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47903789182
+  ref_name: "feat/wave4a-shell-creative"
+  run_id: 47904115018
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(releasebuild): pin Orion Plan 2 localization (#895)\n\n* chore(releasebuild): pin Orion Plan 2 localization\n\n* fix(ci): prepare Orion without pinning a local app\n\n* chore(releasebuild): pin Orion with dynamic Fluent support"
+  message: "feat(localization): adopt Fluent bindings for shell and creative forms"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T19:49:27Z"
+  created_at: "2026-12-07T19:50:41Z"
