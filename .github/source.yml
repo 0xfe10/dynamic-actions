@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9813390c447e354f4a50072c3a1f7d52e628956e"
+  sha: "8348652ae3358adb6de55cde05e8d1dca1c9aac8"
   ref_type: "branch"
-  ref_name: "chore/orion-ci-speed"
-  run_id: 47886208010
+  ref_name: "fix/developer-mode-gesture-and-overlay"
+  run_id: 47886883192
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(ci): parallelize Orion Foundation checks"
+  message: "fix(app-shell): require a continuous developer gesture pair"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T18:04:23Z"
+  created_at: "2026-12-07T18:07:37Z"
