@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "79c244c3987d2948500df5d18c974e36fba4d7f3"
+  sha: "840d2419d77cd98fc5b6d5ba50440e3a0e6191f1"
   ref_type: "branch"
-  ref_name: "feat/dynamic-ftl-backend"
-  run_id: 47889040743
+  ref_name: "chore/pin-orion-plan2"
+  run_id: 47889063955
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): add dynamic Fluent localization"
+  message: "fix(ci): prepare Orion without pinning a local app"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T18:18:40Z"
+  created_at: "2026-12-07T18:18:45Z"

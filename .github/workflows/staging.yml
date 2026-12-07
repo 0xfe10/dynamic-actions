@@ -380,7 +380,9 @@ jobs:
           cd orion
           flutter --version
           dart pub --directory tools/rigel_build get --enforce-lockfile
-          dart run tools/rigel_build/bin/develop.dart bootstrap
+          flutter pub get --enforce-lockfile
+          dart pub --directory tools/tonik get --enforce-lockfile
+          dart run tools/rigel_build/bin/verify_local_resources.dart
       - name: Check Orion formatting and static analysis
         run: |
           cd orion

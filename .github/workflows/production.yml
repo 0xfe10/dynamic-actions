@@ -261,7 +261,9 @@ jobs:
           fvm install
           fvm flutter --version
           fvm dart pub --directory tools/rigel_build get --enforce-lockfile
-          fvm dart run tools/rigel_build/bin/develop.dart bootstrap
+          fvm flutter pub get --enforce-lockfile
+          fvm dart pub --directory tools/tonik get --enforce-lockfile
+          fvm dart run tools/rigel_build/bin/verify_local_resources.dart
       - name: Check Orion formatting and static analysis
         run: |
           cd orion
