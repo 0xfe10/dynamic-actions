@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0f34392f5b556af709e08b03575db0c9fdc0856d"
+  sha: "25fe39dbecfac7db0cb6dcc2c6f1492314dc7d9c"
   ref_type: "branch"
-  ref_name: "feat/localization-source-fallback"
-  run_id: 47889689185
+  ref_name: "main"
+  run_id: 47889977689
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(localization): prioritize app bundle text over compiled messages"
+  message: "fix(app-shell): harden Mine two-finger hold and restore floating tool menu tap (#956)\n\n* fix(app-shell): harden Mine two-finger hold and restore floating tool menu tap\n\n* fix(app-shell): require a continuous developer gesture pair"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T18:21:58Z"
+  created_at: "2026-12-07T18:23:26Z"
