@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cc9790cfdfee7dd2596a7a1e695e300f3f564846"
+  sha: "43facc634331982219c2dfd23dc3124fbf88b181"
   ref_type: "branch"
   ref_name: "refactor/core-orn-banner"
-  run_id: 47800404141
+  run_id: 47803196464
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(widgets): share the banner carousel across presentations"
+  message: "fix(widgets): preserve banner slides and taps during autoplay"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T10:28:07Z"
+  created_at: "2026-12-07T10:45:10Z"
