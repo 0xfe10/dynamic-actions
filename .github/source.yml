@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4fc97081318a46175f2b8d3140365aa86cf54da4"
+  sha: "52ff4d58168f2e3b339ec25515cfa23a1da36fcc"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47928093391
+  ref_name: "fix/three-finger-5s-developer-shortcut"
+  run_id: 47984805244
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(runtime-api): sync Cosmos Wave 4 runtime client (#970)\n\n* chore(runtime-api): sync Cosmos Wave 4 runtime client\n\n* fix(localization): resolve runtime home and shell message keys\n\n* fix(home): localize Lucid actions and cache editorial feed"
+  message: "fix(app-shell): trigger Developer Settings with 3-finger 5-second hold on Personal Center"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T21:54:29Z"
+  created_at: "2026-12-08T04:13:05Z"
