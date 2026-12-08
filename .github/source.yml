@@ -3,15 +3,15 @@ source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
   sha: "9a274212805b91ccc5dde7b34e4d2f4abba2d6cf"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 48062276730
+  ref_type: "tag"
+  ref_name: "v0.7.56"
+  run_id: 48062546490
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(device): recover MQTT print and firmware tasks after reconnect"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-08T12:41:55Z"
+  created_at: "2026-12-08T12:43:37Z"
