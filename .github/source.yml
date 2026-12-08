@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e936e82f39dd700c2602c9f4563668fdd1cc310b"
+  sha: "226c99ad30fc84560224e278f5d99d9ad658d705"
   ref_type: "branch"
-  ref_name: "codex/chenas-editor-fonts"
-  run_id: 48031850050
+  ref_name: "main"
+  run_id: 48048329100
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(editor): fix font picker test import"
+  message: "fix(editor): use template tabs and toggle applied fonts (#974)\n\n* \u5b57\u4f53\n\n* chore(editor): fix font picker test import"
   authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-08T09:41:11Z"
+  created_at: "2026-12-08T11:17:59Z"
