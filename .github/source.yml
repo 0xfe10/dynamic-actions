@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "29e2876d48a848bf37039498052673c296166e5f"
+  sha: "d84e5d15da5ece291ef6bc2522fc444612fdf9ae"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48087368420
+  ref_name: "refactor/editor-font-directory-976"
+  run_id: 48091348098
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(lucid): eliminate Home vertical scroll rebuilds and reduce glass blur cost (#973)\n\n* perf(lucid): eliminate Home vertical scroll rebuilds and reduce glass blur cost\n\n* fix(lucid): address Home scroll and image review findings\n\n* fix(lucid): block taps through pinned Home chrome"
+  message: "refactor(editor): centralize font directory loading and scope"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T14:56:32Z"
+  created_at: "2026-12-08T15:16:04Z"
