@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ad053e92c2a8c939f87e1f2c0d3c9c80d0979224"
+  sha: "29e2876d48a848bf37039498052673c296166e5f"
   ref_type: "branch"
-  ref_name: "perf/lucid-home-scroll-smoothness"
-  run_id: 48054503973
+  ref_name: "main"
+  run_id: 48087368420
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): block taps through pinned Home chrome"
+  message: "perf(lucid): eliminate Home vertical scroll rebuilds and reduce glass blur cost (#973)\n\n* perf(lucid): eliminate Home vertical scroll rebuilds and reduce glass blur cost\n\n* fix(lucid): address Home scroll and image review findings\n\n* fix(lucid): block taps through pinned Home chrome"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T11:56:12Z"
+  created_at: "2026-12-08T14:56:32Z"
