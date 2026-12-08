@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d84e5d15da5ece291ef6bc2522fc444612fdf9ae"
+  sha: "8c2eb38f8edce87577caa03343326645dcb508a9"
   ref_type: "branch"
   ref_name: "refactor/editor-font-directory-976"
-  run_id: 48091348098
+  run_id: 48095854088
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(editor): centralize font directory loading and scope"
+  message: "fix(editor): scope font applies and memoize cached faces"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T15:16:04Z"
+  created_at: "2026-12-08T15:37:50Z"
