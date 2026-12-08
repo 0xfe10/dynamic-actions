@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "4510429a69583449c6fe13d4f0b318051e8bfc38"
+  sha: "afd03f6d6aefc3fabe597498ff6a87dd9f4ff11e"
   ref_type: "branch"
   ref_name: "feat/consumable-standalone-editor-909"
-  run_id: 48115206290
+  run_id: 48119919585
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(consumables): add standalone editor and live preview"
+  message: "fix(consumables): preserve filters and validate preview geometry"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T17:11:33Z"
+  created_at: "2026-12-08T17:34:49Z"
