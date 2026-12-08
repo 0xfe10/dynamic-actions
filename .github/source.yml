@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f6c9a1036214e24c837a7da16ce3ea4d0ce50688"
+  sha: "513ff36add481e9fd0fac3dab9f3386eaf29a9df"
   ref_type: "branch"
-  ref_name: "fix/staging-e2e-dedupe-app-profile"
-  run_id: 48103375916
+  ref_name: "ci/decouple-deploy-from-tests-907"
+  run_id: 48106524938
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): use Traditional Chinese in app profile E2E"
+  message: "fix(ci): decouple image deployment from test jobs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T16:14:26Z"
+  created_at: "2026-12-08T16:29:36Z"

@@ -441,8 +441,8 @@ jobs:
   build-and-deploy:
     name: Build Staging Images
     runs-on: ubuntu-latest
-    needs: [prepare, api, admin, android]
-    if: ${{ success() && needs.prepare.outputs.main == 'true' }}
+    needs: [prepare]
+    if: ${{ needs.prepare.outputs.main == 'true' }}
     steps:
       - uses: actions/checkout@v6
       - name: Checkout

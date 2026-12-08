@@ -320,7 +320,6 @@ jobs:
   build-and-deploy:
     name: Build Production Images
     runs-on: ubuntu-latest
-    needs: [api, admin, android]
     steps:
       - uses: actions/checkout@v6
       - name: Checkout
