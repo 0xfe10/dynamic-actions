@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f5555e31863a3df7057e094a20afcd446c691d10"
+  sha: "e936e82f39dd700c2602c9f4563668fdd1cc310b"
   ref_type: "branch"
-  ref_name: "perf/lucid-home-scroll-smoothness"
-  run_id: 47996343602
+  ref_name: "codex/chenas-editor-fonts"
+  run_id: 48031850050
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(lucid): eliminate Home vertical scroll rebuilds and reduce glass blur cost"
-  authors: ["0xfe10"]
+  message: "chore(editor): fix font picker test import"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-08T05:42:34Z"
+  created_at: "2026-12-08T09:41:11Z"
