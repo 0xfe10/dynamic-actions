@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "4a14f82ef8975125b4b677987b7155e382c9d58a"
+  sha: "ae1de385dfd7da9ee617e7340ef8bcdd17d93241"
   ref_type: "branch"
-  ref_name: "fix/ftl-locale-label"
-  run_id: 47989788525
+  ref_name: "main"
+  run_id: 47989949384
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): respect legacy Chinese script hints"
+  message: "Fix multilingual field locale resolution in Vega (#903)\n\n* fix(vega): resolve multilingual field source languages\n\n* fix(vega): validate legacy translation language codes\n\n* fix(vega): respect legacy Chinese script hints"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T04:52:14Z"
+  created_at: "2026-12-08T04:53:24Z"
