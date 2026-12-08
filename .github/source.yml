@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b9c461069dd1608d3958dbdadc0e2d4d0c278639"
+  sha: "a047e2dfc26197c367c815f467046a3a79527ee9"
   ref_type: "branch"
   ref_name: "fix/runtime-fonts-limit-200"
-  run_id: 48089508546
+  run_id: 48092890066
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): raise runtime font page limit to 200"
+  message: "fix(mercury): keep font pagination cursors within query limits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T15:07:05Z"
+  created_at: "2026-12-08T15:23:27Z"
