@@ -3,15 +3,15 @@ source:
   repository: "prtmax/openapps"
   repository_id: 1026076912
   sha: "aa8ec2ecff29bf43adb3fe3d28b53a7b55a7f2af"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 48062266699
+  ref_type: "tag"
+  ref_name: "v0.7.74"
+  run_id: 48062521386
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "docs(protocol): clarify device checksums and reconnect behavior"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-08T12:41:58Z"
+  created_at: "2026-12-08T12:43:21Z"
