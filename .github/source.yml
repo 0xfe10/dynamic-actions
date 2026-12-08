@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b903ca6538b11344c7958a4323851c0fa578b1c8"
+  sha: "8b9324f3e55e6cbc533782fc4fd6f799a35632d0"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47968063305
+  ref_name: "fix/template-editor-e2e"
+  run_id: 47973524365
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): restore staging checks for Fluent inputs (#901)"
+  message: "fix(vega): restore template editor browser fixtures"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T02:06:24Z"
+  created_at: "2026-12-08T02:46:39Z"
