@@ -4,8 +4,8 @@ source:
   repository_id: 1110430942
   sha: "c90242081ae8fa463ed8847f5403dc0db1db699a"
   ref_type: "branch"
-  ref_name: "codex/rubus-cloud-print-bind-errors"
-  run_id: 47809862313
+  ref_name: "main"
+  run_id: 47964312567
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix(rubus): \u4fdd\u7559\u4e91\u6253\u5370\u8bbe\u5907\u7ed1\u5b9a\u9519\u8bef\u63d0\u793a"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-07T11:25:12Z"
+  created_at: "2026-12-08T01:39:07Z"
