@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e3c80535056e28f3a01c0918ebd8f67b42e92c5e"
+  sha: "4510429a69583449c6fe13d4f0b318051e8bfc38"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48111782718
+  ref_name: "feat/consumable-standalone-editor-909"
+  run_id: 48115206290
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): raise runtime font page limit to 200 (#905)\n\n* fix(mercury): raise runtime font page limit to 200\n\n* fix(mercury): keep font pagination cursors within query limits"
+  message: "feat(consumables): add standalone editor and live preview"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T16:55:17Z"
+  created_at: "2026-12-08T17:11:33Z"
