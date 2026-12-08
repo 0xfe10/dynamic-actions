@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "52ff4d58168f2e3b339ec25515cfa23a1da36fcc"
+  sha: "64a1810f115a4112e7e017d395d47071e1fc3e5e"
   ref_type: "branch"
-  ref_name: "fix/three-finger-5s-developer-shortcut"
-  run_id: 47984805244
+  ref_name: "main"
+  run_id: 47986477150
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(app-shell): trigger Developer Settings with 3-finger 5-second hold on Personal Center"
+  message: "fix(app-shell): trigger Developer Settings with 3-finger 5-second hold on Personal Center (#971)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T04:13:05Z"
+  created_at: "2026-12-08T04:25:58Z"
