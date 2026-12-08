@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3b7be83a1227877fb7f419c4db22c223bde0475d"
+  sha: "1d7359585171aaf10843678d436e5dbfc2c9ee60"
   ref_type: "branch"
   ref_name: "feat/consumable-margin-borders-978"
-  run_id: 48115288139
+  run_id: 48120680461
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(consumables): unify paper margins and canvas borders"
+  message: "fix(consumables): honor fixed stock and catalog roll margins"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T17:11:54Z"
+  created_at: "2026-12-08T17:38:31Z"
