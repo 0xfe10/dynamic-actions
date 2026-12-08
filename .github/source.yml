@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "86225b24528b2af47ed59302ada39de250f35624"
+  sha: "4a14f82ef8975125b4b677987b7155e382c9d58a"
   ref_type: "branch"
   ref_name: "fix/ftl-locale-label"
-  run_id: 47988814465
+  run_id: 47989788525
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): validate legacy translation language codes"
+  message: "fix(vega): respect legacy Chinese script hints"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T04:44:39Z"
+  created_at: "2026-12-08T04:52:14Z"
