@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "513ff36add481e9fd0fac3dab9f3386eaf29a9df"
+  sha: "cdbc42261b52d958d19b3328acbeb31f88f7a690"
   ref_type: "branch"
-  ref_name: "ci/decouple-deploy-from-tests-907"
-  run_id: 48106524938
+  ref_name: "main"
+  run_id: 48110328196
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): decouple image deployment from test jobs"
+  message: "fix(ci): decouple image deployment from test jobs (#908)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T16:29:36Z"
+  created_at: "2026-12-08T16:47:50Z"
