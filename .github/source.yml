@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "afd03f6d6aefc3fabe597498ff6a87dd9f4ff11e"
+  sha: "f137441a356638279152f8d8c4817324da220739"
   ref_type: "branch"
   ref_name: "feat/consumable-standalone-editor-909"
-  run_id: 48119919585
+  run_id: 48122101649
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(consumables): preserve filters and validate preview geometry"
+  message: "fix(consumables): round measurements at decimal precision"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T17:34:49Z"
+  created_at: "2026-12-08T17:45:45Z"
