@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8b9324f3e55e6cbc533782fc4fd6f799a35632d0"
+  sha: "d0b93396f09df23150b5420c4b179bdd4741532c"
   ref_type: "branch"
-  ref_name: "fix/template-editor-e2e"
-  run_id: 47973524365
+  ref_name: "main"
+  run_id: 47973620132
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): restore template editor browser fixtures"
+  message: "fix(vega): restore template editor browser fixtures (#902)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T02:46:39Z"
+  created_at: "2026-12-08T02:47:27Z"
