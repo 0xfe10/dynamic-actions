@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/openapps"
   repository_id: 1026076912
-  sha: "7bdf559329e80932786d7d6cd37f70cdf0157f83"
-  ref_type: "tag"
-  ref_name: "v0.7.73"
-  run_id: 44649265019
+  sha: "aa8ec2ecff29bf43adb3fe3d28b53a7b55a7f2af"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 48062266699
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(landing): add QR488 and QR588 instruction redirects"
+  message: "docs(protocol): clarify device checksums and reconnect behavior"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-11-20T00:52:20Z"
+  created_at: "2026-12-08T12:41:58Z"
