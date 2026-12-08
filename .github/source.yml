@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f137441a356638279152f8d8c4817324da220739"
+  sha: "fd4799304a0e73bcd0a35eb3f3c5f899df9b344f"
   ref_type: "branch"
-  ref_name: "feat/consumable-standalone-editor-909"
-  run_id: 48122101649
+  ref_name: "main"
+  run_id: 48128201314
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(consumables): round measurements at decimal precision"
+  message: "Add standalone consumable editors and live preview (#910)\n\n* feat(consumables): add standalone editor and live preview\n\n* fix(consumables): preserve filters and validate preview geometry\n\n* fix(consumables): round measurements at decimal precision"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T17:45:45Z"
+  created_at: "2026-12-08T18:16:43Z"
