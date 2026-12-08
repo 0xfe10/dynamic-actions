@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ae1de385dfd7da9ee617e7340ef8bcdd17d93241"
+  sha: "b9c461069dd1608d3958dbdadc0e2d4d0c278639"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47989949384
+  ref_name: "fix/runtime-fonts-limit-200"
+  run_id: 48089508546
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Fix multilingual field locale resolution in Vega (#903)\n\n* fix(vega): resolve multilingual field source languages\n\n* fix(vega): validate legacy translation language codes\n\n* fix(vega): respect legacy Chinese script hints"
+  message: "fix(mercury): raise runtime font page limit to 200"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T04:53:24Z"
+  created_at: "2026-12-08T15:07:05Z"
