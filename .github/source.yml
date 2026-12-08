@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c6b287aaa8665524d549f3416b964f4f15f64d70"
+  sha: "56ea241a7bcd416755dd7a39aac320fb116acf83"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47930069800
+  ref_name: "fix/admin-checks-staging"
+  run_id: 47967284302
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin Wave 4 runtime client (#900)"
+  message: "fix(vega): restore staging checks for Fluent inputs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T22:05:02Z"
+  created_at: "2026-12-08T02:01:11Z"
