@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5dc6badc5353b37cdb8f47340880747d52a4a56d"
+  sha: "594982067f51b0a03ab4bb9789be0b8f112bff28"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48376072903
+  run_id: 48379231298
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(help-center): require app adoption of public library items (#923)\n\n* feat(help-center): require app adoption of public library items\n\n* fix(help-center): preserve rollout and audience compatibility\n\n* fix(help-center): synchronize article adoption during rollout"
+  message: "Standardize Vega table row actions on icons and tooltips (#922)\n\n* refactor(vega): standardize icon-only row actions\n\n* fix(vega): follow local bindings in the table action guard\n\n* fix(vega): inspect imported table action triggers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T18:37:38Z"
+  created_at: "2026-12-09T18:53:35Z"
