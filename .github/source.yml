@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4e7e8f1afb3cc591d69a4c1e3bba77043f32222b"
+  sha: "3b9b3e1bd78ce64adc65c7a1844dec06988c2c61"
   ref_type: "branch"
   ref_name: "feat/home-and-creative-disk-cache"
-  run_id: 48351349761
+  run_id: 48355041137
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(home): add stale-while-revalidate disk cache for editorial feed and creative catalog"
+  message: "fix(rigel_platform): serialize catalog file store per namespace and folder"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T16:37:36Z"
+  created_at: "2026-12-09T16:55:50Z"
