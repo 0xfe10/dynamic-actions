@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "b3539a2c0f096e7b17d4b436b0790d8301692486"
+  sha: "79fdcad4e0ab56f1ab4f958365ba253b83dff1ad"
   ref_type: "branch"
-  ref_name: "fix/classic-system-pairing-fallback"
-  run_id: 48254754133
+  ref_name: "main"
+  run_id: 48254798508
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(classic): fall back to host pairing when pairing handler is unsupported"
+  message: "fix(classic): fall back to host pairing when pairing handler is unsupported (#130)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T07:46:01Z"
+  created_at: "2026-12-09T07:46:17Z"
