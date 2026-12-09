@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c3013f70e6666c10a27a007e03e437d230b7d40c"
+  sha: "57c090f8372eebd507c327633f9631efe2418bea"
   ref_type: "branch"
   ref_name: "feat/vega-region-ui-919"
-  run_id: 48384292033
+  run_id: 48391896092
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(vega): project resolved regions in shell feed fixtures"
+  message: "fix(vega): preserve regions with unresolved groups"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T19:19:00Z"
+  created_at: "2026-12-09T19:57:26Z"
