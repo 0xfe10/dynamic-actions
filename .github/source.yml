@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "342d313250d37c9de4d5311ad8a4aade9b07aa8d"
+  sha: "8b911db93ee4c122f4444f02b89298219a8428d7"
   ref_type: "branch"
-  ref_name: "fix/web-editor-icons-988"
-  run_id: 48328900344
+  ref_name: "fix/editor-filter-panel-selection-and-cache"
+  run_id: 48335082750
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-editor): tolerate failed icon warmups and invalid cutout progress"
+  message: "fix(editor): fix filter panel selection highlight, category retry, and locale cache invalidation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T14:51:23Z"
+  created_at: "2026-12-09T15:20:51Z"
