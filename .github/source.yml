@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4ee82ce09ce5ff4b98b43048cf0509dc0457face"
+  sha: "3bb65a0309727319d14024b0f59616dc623b16b6"
   ref_type: "branch"
   ref_name: "chenas"
-  run_id: 48293544138
+  run_id: 48318924023
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u5b57\u4f53\u8c03\u6574"
-  authors: ["chenanshun"]
+  message: "fix(editor): restore creative actions and repair Foundation checks"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T11:39:21Z"
+  created_at: "2026-12-09T14:02:20Z"
