@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fd4799304a0e73bcd0a35eb3f3c5f899df9b344f"
+  sha: "8d4421465b75403b0850d3d29d859dfaedd39f07"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48128201314
+  ref_name: "feat/runtime-font-languages-911"
+  run_id: 48239750272
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Add standalone consumable editors and live preview (#910)\n\n* feat(consumables): add standalone editor and live preview\n\n* fix(consumables): preserve filters and validate preview geometry\n\n* fix(consumables): round measurements at decimal precision"
+  message: "feat(mercury): add runtime font languages and ID filtering"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T18:16:43Z"
+  created_at: "2026-12-09T05:56:06Z"
