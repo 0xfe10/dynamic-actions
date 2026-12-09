@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "63692b6c66cbd06d30dc57484d1bc2625102b826"
+  sha: "7d1d057b916f7b629b4ff326eed5fedfb2effd7b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48295464420
+  run_id: 48298239993
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(rubus): cache hot reads and index document and template lookups"
+  message: "fix(rubus): resume interrupted online index migrations safely"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-09T11:50:43Z"
+  created_at: "2026-12-09T12:07:07Z"
