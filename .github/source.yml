@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a430a7c408d1cd86009b0ee4faf4cb59bd732be4"
+  sha: "342d313250d37c9de4d5311ad8a4aade9b07aa8d"
   ref_type: "branch"
   ref_name: "fix/web-editor-icons-988"
-  run_id: 48324696338
+  run_id: 48328900344
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-editor): preload photo toolbar icons and extend cutout timeout"
+  message: "fix(template-editor): tolerate failed icon warmups and invalid cutout progress"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T14:30:55Z"
+  created_at: "2026-12-09T14:51:23Z"
