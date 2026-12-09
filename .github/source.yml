@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c646ed1719323187f7d9dddfcc2b551c0240abde"
+  sha: "eb9d9d5bb417e84c6b9c359ce641a66e441e853e"
   ref_type: "branch"
-  ref_name: "fix/web-editor-icons-988"
-  run_id: 48346804902
+  ref_name: "main"
+  run_id: 48348089373
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-editor): initialize Skwasm readback before widget tests"
+  message: "Fix delayed web editor toolbar icons and cutout timeouts (#989)\n\n* fix(template-editor): preload photo toolbar icons and extend cutout timeout\n\n* fix(template-editor): tolerate failed icon warmups and invalid cutout progress\n\n* fix(template-editor): isolate failed warmup asset in browser tests\n\n* fix(template-editor): initialize Skwasm readback before widget tests"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T16:16:09Z"
+  created_at: "2026-12-09T16:22:12Z"
