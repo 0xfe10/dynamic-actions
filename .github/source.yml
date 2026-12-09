@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "efe4a08894a955d2cdb13e8292847b35ee2f2371"
+  sha: "b509ab79b3bf0ed41dc8446742a824e3a7ae1d33"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48127567271
+  ref_name: "chore/runtime-font-client-980"
+  run_id: 48244435918
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(consumables): unify paper margins and canvas borders (#979)\n\n* feat(consumables): unify paper margins and canvas borders\n\n* fix(consumables): honor fixed stock and catalog roll margins\n\n* fix(consumables): validate roll sizes and trace irregular stock"
+  message: "chore(runtime-api): regenerate font catalog client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T18:13:30Z"
+  created_at: "2026-12-09T06:31:53Z"
