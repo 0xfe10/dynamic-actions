@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5b8b25fc939a456c1afd1cfe98d5c5cb31da792b"
+  sha: "3d013293401ad7042fbea0dbb3f8c4fa5a3c820f"
   ref_type: "branch"
   ref_name: "feat/runtime-font-languages-911"
-  run_id: 48241048921
+  run_id: 48247465697
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): reject empty and repeated fontIds parameters"
+  message: "chore(orion): pin runtime font catalog client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T06:06:14Z"
+  created_at: "2026-12-09T06:54:42Z"
