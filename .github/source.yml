@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2f101af006781000e858a0a805f08bdcee690d3d"
+  sha: "69acd05be7e43f776c4aec1d2a56ab75571c29ca"
   ref_type: "branch"
   ref_name: "feat/web-cutout-bridge-984"
-  run_id: 48279703894
+  run_id: 48284828127
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(template-editor-web): bridge automatic photo cutout"
+  message: "fix(template-editor-web): refresh cutout availability and time out stalled requests"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T10:18:30Z"
+  created_at: "2026-12-09T10:48:22Z"
