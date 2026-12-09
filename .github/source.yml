@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8e639b8163509251719475bd0a3c8f485dc1324c"
+  sha: "d7337dde233148a8fe398b366081fa06dd5b1a5e"
   ref_type: "branch"
   ref_name: "feat/runtime-fonts-all-913"
-  run_id: 48271296217
+  run_id: 48275870714
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): omit runtime font query schema default"
+  message: "chore(orion): pin unpaginated runtime font client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T09:30:08Z"
+  created_at: "2026-12-09T09:56:20Z"
