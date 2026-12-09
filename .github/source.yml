@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4ae3aa1c2a2352a8ff8949b5e3ab8455ee54125e"
+  sha: "476b8cf1419f39f3d4bc26d0f1cc2d73d4ce141c"
   ref_type: "branch"
-  ref_name: "fix/preset-handoff-review"
-  run_id: 48382585443
+  ref_name: "main"
+  run_id: 48385360029
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): revalidate staged editor presets at launch"
+  message: "Fix Orion editor preset handoff review findings (#993)\n\n* fix(lucid): harden editor preset handoff\n\n* fix(rigel): cover locale-driven preset invalidation\n\n* fix(lucid): revalidate staged editor presets at launch"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T19:10:14Z"
+  created_at: "2026-12-09T19:23:58Z"
