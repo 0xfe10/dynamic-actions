@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7d7a11cfb965cd23a9ac6999e2099c22bef8e21d"
+  sha: "e46eb9424fa9137230a8448a41c65d892e53d690"
   ref_type: "branch"
-  ref_name: "feat/home-to-editor-preset-handoff"
-  run_id: 48365239091
+  ref_name: "main"
+  run_id: 48365345422
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): scaffold Home-to-Editor launch preset handoff"
+  message: "feat(lucid): scaffold Home-to-Editor launch preset handoff (#992)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T17:44:19Z"
+  created_at: "2026-12-09T17:44:59Z"
