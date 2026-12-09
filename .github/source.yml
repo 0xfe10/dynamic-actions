@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "acf555d7ed0d8edb8a879a479a576e848a75044e"
+  sha: "a4b94c3a86aee1d66de563caf88842c8666ed823"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48398981714
+  ref_name: "feat/materials-lang-ui-920"
+  run_id: 48403240612
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): unify creative locale and region controls (#924)\n\n* feat(vega): unify creative locale and region controls\n\n* fix(creative): preserve read-only copy and effective region targets\n\n* fix(vega): simplify empty effective region badges\n\n* fix(vega): resolve effective regions through scoped catalogs\n\n* test(vega): project resolved regions in shell feed fixtures\n\n* fix(vega): preserve regions with unresolved groups"
+  message: "feat(vega): make app materials and languages opt-in"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T20:33:37Z"
+  created_at: "2026-12-09T20:55:54Z"
