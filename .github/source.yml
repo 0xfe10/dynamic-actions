@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "79fdcad4e0ab56f1ab4f958365ba253b83dff1ad"
+  sha: "054a17a00376bbfb4c4ae9e964812aa0b610e604"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48254798508
+  ref_name: "fix/ble-unknown-state-enabled"
+  run_id: 48259634614
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(classic): fall back to host pairing when pairing handler is unsupported (#130)"
+  message: "fix(ble): do not treat unknown adapter state as powered off"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T07:46:17Z"
+  created_at: "2026-12-09T08:18:43Z"
