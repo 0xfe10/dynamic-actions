@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/openapps"
   repository_id: 1026076912
-  sha: "aa8ec2ecff29bf43adb3fe3d28b53a7b55a7f2af"
-  ref_type: "tag"
-  ref_name: "v0.7.74"
-  run_id: 48062521386
+  sha: "c512bc541edfb110de65c42ff948459d31c78d56"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 48219499999
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "docs(protocol): clarify device checksums and reconnect behavior"
+  message: "docs(protocol): clarify OTA dispatch and print reconnect settlement"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-08T12:43:21Z"
+  created_at: "2026-12-09T03:15:48Z"
