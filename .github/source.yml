@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d9c5159a463d5530b9af1c5429faa36e52734bf4"
+  sha: "c3f6a8a042b34960d44cb456a27b65b4d26b9468"
   ref_type: "branch"
   ref_name: "feat/vega-region-ui-919"
-  run_id: 48366731230
+  run_id: 48368651485
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative): preserve read-only copy and effective region targets"
+  message: "fix(vega): simplify empty effective region badges"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T17:51:43Z"
+  created_at: "2026-12-09T18:01:26Z"
