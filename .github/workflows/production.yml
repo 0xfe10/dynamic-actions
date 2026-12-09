@@ -244,6 +244,7 @@ jobs:
   build-ar-recognition-image:
     name: Build AR recognition image
     runs-on: ubuntu-latest
+    if: vars.LABELIX_ENABLE_AR_RECOGNITION_RELEASE == 'true'
     steps:
       - uses: actions/checkout@v6
       - name: Checkout
