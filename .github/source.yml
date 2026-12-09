@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "fd2eb49e76753153b50e56723e17d9a2278b444d"
-  ref_type: "tag"
-  ref_name: "v0.0.157"
-  run_id: 48252590915
+  sha: "b2e788b8b60e756a224e514ad46ebf5e0655d21e"
+  ref_type: "branch"
+  ref_name: "fix/rubus-home-capabilities-perf"
+  run_id: 48293452786
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rubus): \u5c06\u626b\u63cf\u548c\u56fa\u4ef6\u63a8\u9001\u63a5\u53e3\u8d85\u65f6\u5ef6\u957f\u81f3 60 \u79d2"
-  authors: ["mijjjj"]
+  message: "fix(rubus): cache home capabilities and index a_relation locale exclusions"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T07:30:46Z"
+  created_at: "2026-12-09T11:38:49Z"
