@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8152e788cd8b20b454cba31e81041df420afa130"
+  sha: "fe76d81ef96450102f2c35bbca03b91c90657536"
   ref_type: "branch"
-  ref_name: "feat/vega-region-ui-919"
-  run_id: 48350889719
+  ref_name: "main"
+  run_id: 48357295567
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): unify creative locale and region controls"
+  message: "fix(vega): precompress and cache hashed static assets (#918)\n\n* fix(vega): precompress and cache hashed static assets\n\n* fix(vega): revalidate unversioned template editor assets\n\n* fix(vega): pin Orion editor icon and timeout fixes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T16:35:42Z"
+  created_at: "2026-12-09T17:05:55Z"
