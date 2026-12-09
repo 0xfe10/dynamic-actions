@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "b2e788b8b60e756a224e514ad46ebf5e0655d21e"
+  sha: "730f183b3677df8970e8604c9f65c15728aeb2d4"
   ref_type: "branch"
-  ref_name: "fix/rubus-home-capabilities-perf"
-  run_id: 48293452786
+  ref_name: "main"
+  run_id: 48293587499
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rubus): cache home capabilities and index a_relation locale exclusions"
+  message: "fix(rubus): cache home capabilities and index a_relation locale exclusions (#213)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T11:38:49Z"
+  created_at: "2026-12-09T11:40:26Z"
