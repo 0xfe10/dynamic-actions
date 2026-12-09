@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a861814d470d226efaa072f3ca770107869491fe"
+  sha: "52bb3eff38a1d0e685a98125f547573b9c5f2610"
   ref_type: "branch"
-  ref_name: "fix/editor-filter-panel-selection-and-cache"
-  run_id: 48358586516
+  ref_name: "main"
+  run_id: 48361511918
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): fix filter panel selection highlight, category retry, and scope-keyed category cache"
+  message: "fix(editor): fix filter panel selection highlight, category retry, and scope-keyed category cache (#990)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T17:11:56Z"
+  created_at: "2026-12-09T17:26:58Z"
