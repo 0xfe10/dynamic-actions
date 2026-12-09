@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "66f0e9233627fddc8236ba6ccc221056e01d85cb"
+  sha: "1c48109e5b292e6c6a2041bd06e4ab1898c9e777"
   ref_type: "branch"
-  ref_name: "feat/vega-onnx-cutout-915"
-  run_id: 48288633742
+  ref_name: "main"
+  run_id: 48295580451
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin the template editor photo cutout bridge"
+  message: "feat(vega): run template photo cutout in a browser worker (#916)\n\n* feat(vega): run template photo cutout in a browser worker\n\n* fix(vega): address photo cutout review findings\n\n* chore(orion): pin the template editor photo cutout bridge"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T11:10:37Z"
+  created_at: "2026-12-09T11:52:10Z"
