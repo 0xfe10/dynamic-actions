@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "594982067f51b0a03ab4bb9789be0b8f112bff28"
+  sha: "c3013f70e6666c10a27a007e03e437d230b7d40c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48379231298
+  ref_name: "feat/vega-region-ui-919"
+  run_id: 48384292033
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Standardize Vega table row actions on icons and tooltips (#922)\n\n* refactor(vega): standardize icon-only row actions\n\n* fix(vega): follow local bindings in the table action guard\n\n* fix(vega): inspect imported table action triggers"
+  message: "test(vega): project resolved regions in shell feed fixtures"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T18:53:35Z"
+  created_at: "2026-12-09T19:19:00Z"
