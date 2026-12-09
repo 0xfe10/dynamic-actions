@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e4dddc9b1cd359e38bc4a9002b2b1b30df789b25"
+  sha: "06c69fff8f435d6b5ccb0b1ed17a2a03fd3bfb01"
   ref_type: "branch"
-  ref_name: "feat/help-center-optin-920"
-  run_id: 48360256186
+  ref_name: "refactor/table-icon-actions-921"
+  run_id: 48362116881
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(help-center): preserve rollout and audience compatibility"
+  message: "fix(vega): follow local bindings in the table action guard"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T17:20:11Z"
+  created_at: "2026-12-09T17:29:02Z"
