@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "62ce235c3489a03c40c4c3eadeb7653d60c30b2d"
+  sha: "aed36938b3c788bb5f6ad5f28d7eb2150050b070"
   ref_type: "branch"
-  ref_name: "fix/vega-wasm-gzip-917"
-  run_id: 48327225481
+  ref_name: "refactor/table-icon-actions-921"
+  run_id: 48349374845
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): revalidate unversioned template editor assets"
+  message: "refactor(vega): standardize icon-only row actions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T14:43:08Z"
+  created_at: "2026-12-09T16:28:13Z"
