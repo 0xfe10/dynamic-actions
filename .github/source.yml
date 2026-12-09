@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "aed36938b3c788bb5f6ad5f28d7eb2150050b070"
+  sha: "4bc3a2254c49aaa48f55f95c44d5f0ec75caae8f"
   ref_type: "branch"
-  ref_name: "refactor/table-icon-actions-921"
-  run_id: 48349374845
+  ref_name: "fix/vega-wasm-gzip-917"
+  run_id: 48349739948
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(vega): standardize icon-only row actions"
+  message: "fix(vega): pin Orion editor icon and timeout fixes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T16:28:13Z"
+  created_at: "2026-12-09T16:30:03Z"
