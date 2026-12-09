@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2bfe0da91cc23cf07364638b6a4f08858eefee17"
+  sha: "c646ed1719323187f7d9dddfcc2b551c0240abde"
   ref_type: "branch"
   ref_name: "fix/web-editor-icons-988"
-  run_id: 48338342154
+  run_id: 48346804902
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-editor): isolate failed warmup asset in browser tests"
+  message: "fix(template-editor): initialize Skwasm readback before widget tests"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T15:36:16Z"
+  created_at: "2026-12-09T16:16:09Z"
