@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "90dd101b42c9329694b822f5213cf769342423b1"
+  sha: "8152e788cd8b20b454cba31e81041df420afa130"
   ref_type: "branch"
-  ref_name: "feat/help-center-optin-920"
-  run_id: 48350404795
+  ref_name: "feat/vega-region-ui-919"
+  run_id: 48350889719
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(help-center): require app adoption of public library items"
+  message: "feat(vega): unify creative locale and region controls"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T16:33:01Z"
+  created_at: "2026-12-09T16:35:42Z"
