@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "52bb3eff38a1d0e685a98125f547573b9c5f2610"
+  sha: "7d7a11cfb965cd23a9ac6999e2099c22bef8e21d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48361511918
+  ref_name: "feat/home-to-editor-preset-handoff"
+  run_id: 48365239091
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): fix filter panel selection highlight, category retry, and scope-keyed category cache (#990)"
+  message: "feat(lucid): scaffold Home-to-Editor launch preset handoff"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T17:26:58Z"
+  created_at: "2026-12-09T17:44:19Z"
