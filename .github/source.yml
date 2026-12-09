@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "075549a78ef16d8f5443240ce3e07d27d609aab0"
+  sha: "9a9a2689f5eea12b9db0467d04a531bf1664489a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48246922722
+  ref_name: "chore/runtime-fonts-all-982"
+  run_id: 48269161837
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Regenerate the runtime font catalog client (#981)\n\n* chore(runtime-api): regenerate font catalog client\n\n* fix(runtime-api): normalize runtime font ID filters"
+  message: "chore(runtime-api): expose unpaginated font listings"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T06:50:40Z"
+  created_at: "2026-12-09T09:17:28Z"
