@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a10431ec2439f9f41016d7e4e9e9e772db22a6f6"
+  sha: "8be0169466ef81095f0c84871774a70fbc0df4bc"
   ref_type: "branch"
-  ref_name: "feat/region-groups-optin-920"
-  run_id: 48518882467
+  ref_name: "main"
+  run_id: 48524545256
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep the social provider region picker consistent"
+  message: "Require explicit App adoption of region groups (#928)\n\n* feat(regions): require explicit App adoption of region groups\n\n* fix(regions): close adoption gaps during rollout and publication\n\n* fix(regions): enforce group usability on live resource writes\n\n* fix(regions): enforce recipient checks for legacy material routing\n\n* fix(regions): preserve audience targets across copy edits\n\n* fix(vega): keep the social provider region picker consistent"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T09:51:46Z"
+  created_at: "2026-12-10T10:24:01Z"
