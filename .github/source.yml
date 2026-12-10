@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "69005cf12e1351a7716603f11bf465660ac92c9d"
+  sha: "4511e0503983bad59025a237e800c18ef10e0221"
   ref_type: "branch"
   ref_name: "feat/creative-optin-920"
-  run_id: 48464369298
+  run_id: 48467493104
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative-catalog): preserve category removals during rollout"
+  message: "fix(creative-catalog): distinguish direct legacy adoption from inheritance"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T03:26:40Z"
+  created_at: "2026-12-10T03:51:24Z"
