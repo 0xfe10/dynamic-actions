@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "0e71477a3af5857c960d1b23337bde82de365675"
+  sha: "563193b6a97bf07dd1b16acd06ce75d3548decf3"
   ref_type: "branch"
   ref_name: "refactor/miniapp-allblue-133"
-  run_id: 48565030571
+  run_id: 48578554184
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(miniapp-ble): route PSDK BLE through single ALLBlue stack"
+  message: "fix(miniapp-ble): close round-3 ALLBlue BLE review gaps"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T14:12:48Z"
+  created_at: "2026-12-10T15:18:35Z"
