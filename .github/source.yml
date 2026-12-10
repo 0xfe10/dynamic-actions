@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ea737bc8a976061c1bcf7fda3f2b24f8899504b2"
+  sha: "961c1f6c6846d6a0ce390c50b8eeecbd21bb45f0"
   ref_type: "branch"
   ref_name: "feat/style-themes-optin-920"
-  run_id: 48542402639
+  run_id: 48546870554
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(appearance): lock native recipient eligibility"
+  message: "test(appearance): verify Lucid theme opt-in"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T12:08:15Z"
+  created_at: "2026-12-10T12:34:11Z"
