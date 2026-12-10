@@ -3,15 +3,15 @@ source:
   repository: "prtmax/moar"
   repository_id: 1477268867
   sha: "be26d89a286313d84b48083bef1ea3ad4a7396dc"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 48478144821
+  ref_type: "tag"
+  ref_name: "v0.9.1"
+  run_id: 48478343901
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(visitor): require only seven approval form bindings"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-10T05:15:35Z"
+  created_at: "2026-12-10T05:17:10Z"
