@@ -3,15 +3,15 @@ source:
   repository: "prtmax/moar"
   repository_id: 1477268867
   sha: "be2ae8970b8b287b2eab83cf69b124fbdc6fb999"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 48501365782
+  ref_type: "tag"
+  ref_name: "v0.12.0"
+  run_id: 48501603841
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "feat(visitor): restore host approval fields and allow all arrival times today"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-10T08:05:44Z"
+  created_at: "2026-12-10T08:07:15Z"
