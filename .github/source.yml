@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "d6719b4b182df15b21583ea19aeba2131adeb54e"
-  ref_type: "tag"
-  ref_name: "v0.7.0"
-  run_id: 48452563312
+  sha: "861efa49fd281aee391ace5d917f07a752526bb8"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 48465341386
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat: add AiYin OA workspace, visitor approvals and route permissions"
+  message: "feat(visitor): select templates and bind verified upstream fields"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-10T01:57:22Z"
+  created_at: "2026-12-10T03:34:11Z"
