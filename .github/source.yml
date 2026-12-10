@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "aa734d509922ac71dec5c168edffaa83226994a3"
+  sha: "ea737bc8a976061c1bcf7fda3f2b24f8899504b2"
   ref_type: "branch"
   ref_name: "feat/style-themes-optin-920"
-  run_id: 48538968837
+  run_id: 48542402639
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(appearance): serialize theme eligibility and batch replay"
+  message: "fix(appearance): lock native recipient eligibility"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T11:47:55Z"
+  created_at: "2026-12-10T12:08:15Z"
