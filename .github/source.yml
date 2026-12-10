@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "9ab569e47111c420d093c34b1d3ede322d15ef56"
+  sha: "0bd8d22e927cfb99c7516afa3b2f4e39ac5322b1"
   ref_type: "branch"
   ref_name: "fix/ble-scan-access-errors"
-  run_id: 48509563024
+  run_id: 48510648133
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): check discovery access and propagate scan startup errors"
+  message: "fix(ble): capture scan generation before stopping prior scan"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T08:57:27Z"
+  created_at: "2026-12-10T09:04:10Z"
