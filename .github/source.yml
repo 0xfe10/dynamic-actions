@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "be2ae8970b8b287b2eab83cf69b124fbdc6fb999"
-  ref_type: "tag"
-  ref_name: "v0.12.0"
-  run_id: 48501603841
+  sha: "efd5019dddddfab531e6e43c8f10852a1e7d56e4"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 48506962194
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(visitor): restore host approval fields and allow all arrival times today"
+  message: "fix(visitor): list missing required fields in submission dialog"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-10T08:07:15Z"
+  created_at: "2026-12-10T08:41:25Z"
