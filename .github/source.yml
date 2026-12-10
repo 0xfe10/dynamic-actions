@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3cadf20bf25aeeb9b0c1409faf7ddcf5145623cb"
+  sha: "4bf8e35c81db72bdbeb441b1fa47c4a59c52c1d6"
   ref_type: "branch"
-  ref_name: "feat/creative-optin-920"
-  run_id: 48471222930
+  ref_name: "main"
+  run_id: 48476992155
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative-catalog): preserve tenant votes during strict removal"
+  message: "Require explicit Creative Catalog adoption in App and Tenant workspaces (#926)\n\n* feat(creative-catalog): require explicit public library adoption\n\n* fix(creative-catalog): harden adoption rollout and delivery\n\n* fix(creative-catalog): preserve explicit adoptions and feed placement\n\n* fix(creative-catalog): preserve category removals during rollout\n\n* fix(creative-catalog): distinguish direct legacy adoption from inheritance\n\n* fix(creative-catalog): preserve tenant votes during strict removal"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T04:20:45Z"
+  created_at: "2026-12-10T05:06:59Z"
