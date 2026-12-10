@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "85c7681b974d0b68ab5768e08cfb3e5964f2ea47"
+  sha: "0d7f3ea4eae62ceaab8484da5570d56becb848a3"
   ref_type: "branch"
-  ref_name: "fix/lucid-home-template-direct-editor"
-  run_id: 48461151831
+  ref_name: "main"
+  run_id: 48461237250
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): hand off Home template cards directly to photo pick and editor"
+  message: "fix(lucid): hand off Home template cards directly to photo pick and editor (#994)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T03:01:49Z"
+  created_at: "2026-12-10T03:02:44Z"
