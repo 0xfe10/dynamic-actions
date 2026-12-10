@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8be0169466ef81095f0c84871774a70fbc0df4bc"
+  sha: "ee2497957b11a95b0d01ac41da6094ca83394b42"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48524545256
+  ref_name: "feat/style-themes-optin-920"
+  run_id: 48530690974
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Require explicit App adoption of region groups (#928)\n\n* feat(regions): require explicit App adoption of region groups\n\n* fix(regions): close adoption gaps during rollout and publication\n\n* fix(regions): enforce group usability on live resource writes\n\n* fix(regions): enforce recipient checks for legacy material routing\n\n* fix(regions): preserve audience targets across copy edits\n\n* fix(vega): keep the social provider region picker consistent"
+  message: "feat(appearance): require explicit App style theme adoption"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T10:24:01Z"
+  created_at: "2026-12-10T10:59:32Z"
