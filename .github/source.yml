@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "7c50f1c9577bb8c54c99d5155c95ea7709568978"
+  sha: "fff614ba9949769b02ec071364d248962a0c091c"
   ref_type: "branch"
-  ref_name: "feat/device-models-optin-920"
-  run_id: 48490253716
+  ref_name: "main"
+  run_id: 48494810920
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-catalog): guard template-granted creative assets"
+  message: "Require explicit App adoption of device models (#927)\n\n* feat(device-catalog): require App model selection\n\n* fix(openapi): tag App device model selection routes\n\n* fix(device-catalog): protect model removal and dependent reads\n\n* fix(device-catalog): bridge legacy direct model grants\n\n* fix(device-catalog): guard template-granted creative assets"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T06:48:27Z"
+  created_at: "2026-12-10T07:21:00Z"
