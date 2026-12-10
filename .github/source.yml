@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ee2497957b11a95b0d01ac41da6094ca83394b42"
+  sha: "adff5c94f735c946860ab8f57075a8e2e0b0db8e"
   ref_type: "branch"
   ref_name: "feat/style-themes-optin-920"
-  run_id: 48530690974
+  run_id: 48535487817
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(appearance): require explicit App style theme adoption"
+  message: "fix(appearance): protect live style theme dependencies"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T10:59:32Z"
+  created_at: "2026-12-10T11:27:14Z"
