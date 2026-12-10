@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3f0597b2bf1ff086969af3edbf64869179b32d9c"
+  sha: "3e314ee6fcbb8befda6d3ad2972bfea1fed5ead8"
   ref_type: "branch"
   ref_name: "feat/region-groups-optin-920"
-  run_id: 48508208973
+  run_id: 48511527717
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(regions): enforce recipient checks for legacy material routing"
+  message: "fix(regions): preserve audience targets across copy edits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T08:49:13Z"
+  created_at: "2026-12-10T09:09:06Z"
