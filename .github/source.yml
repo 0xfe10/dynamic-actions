@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a4b94c3a86aee1d66de563caf88842c8666ed823"
+  sha: "5a6c815737e0acd6e22b29f5d1cf2af4e4a3b851"
   ref_type: "branch"
-  ref_name: "feat/materials-lang-ui-920"
-  run_id: 48403240612
+  ref_name: "feat/creative-optin-920"
+  run_id: 48449725820
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): make app materials and languages opt-in"
+  message: "feat(creative-catalog): require explicit public library adoption"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T20:55:54Z"
+  created_at: "2026-12-10T01:36:20Z"
