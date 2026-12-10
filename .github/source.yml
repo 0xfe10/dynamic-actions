@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ff2f199ea7516092187196e1d43f42c8e6681e3e"
+  sha: "36e097d8f3df71ba3b0f0c8f6b9439239663ada2"
   ref_type: "branch"
   ref_name: "feat/materials-lang-ui-920"
-  run_id: 48450023352
+  run_id: 48454294481
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): clarify material choices and preserve picker focus"
+  message: "fix(vega): distinguish and preview library materials"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T01:38:25Z"
+  created_at: "2026-12-10T02:10:30Z"
