@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "4ae46727774646022979e316870990ac611e6090"
+  sha: "3a14ad6d371f24a701a7a91e90c920b04347582f"
   ref_type: "branch"
   ref_name: "feat/device-models-optin-920"
-  run_id: 48487428299
+  run_id: 48489075962
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-catalog): protect model removal and dependent reads"
+  message: "fix(device-catalog): bridge legacy direct model grants"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T06:27:12Z"
+  created_at: "2026-12-10T06:39:24Z"
