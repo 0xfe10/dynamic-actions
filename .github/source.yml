@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ed98051e2b56fdfb64171a503f9c685eac91f28d"
+  sha: "87df47709dc8dcdbeeef558793b6ae4671a20e05"
   ref_type: "branch"
   ref_name: "feat/region-groups-optin-920"
-  run_id: 48498116091
+  run_id: 48502347465
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(regions): require explicit App adoption of region groups"
+  message: "fix(regions): close adoption gaps during rollout and publication"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T07:44:11Z"
+  created_at: "2026-12-10T08:12:12Z"
