@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5badace6bb3f11518d3331c7b5a60f457409ed0d"
+  sha: "3f0597b2bf1ff086969af3edbf64869179b32d9c"
   ref_type: "branch"
   ref_name: "feat/region-groups-optin-920"
-  run_id: 48505403685
+  run_id: 48508208973
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(regions): enforce group usability on live resource writes"
+  message: "fix(regions): enforce recipient checks for legacy material routing"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T08:31:41Z"
+  created_at: "2026-12-10T08:49:13Z"
