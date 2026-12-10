@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f7b8d97ebca7a3b322507d93c941215f90164f20"
+  sha: "35c54d241ef9134a835b42410ade473bf786d312"
   ref_type: "branch"
-  ref_name: "feat/creative-optin-920"
-  run_id: 48456405259
+  ref_name: "main"
+  run_id: 48460828502
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative-catalog): harden adoption rollout and delivery"
+  message: "Align App materials and languages with explicit adoption (#925)\n\n* feat(vega): make app materials and languages opt-in\n\n* fix(vega): clarify material choices and preserve picker focus\n\n* fix(vega): distinguish and preview library materials"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T02:26:21Z"
+  created_at: "2026-12-10T02:59:36Z"
