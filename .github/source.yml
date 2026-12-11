@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
-  sha: "3e3cd6a2ea2f947df5ba5bb1e88b3659022bc451"
+  sha: "6692c8e72511a58c459be5803bb867df4bc3c998"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48723076125
+  run_id: 48731716303
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print): support device protocols with direct psdk-go dependency"
+  message: "feat(print): generate adaptive single-page device test prints"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-11T05:45:45Z"
+  created_at: "2026-12-11T06:52:40Z"
