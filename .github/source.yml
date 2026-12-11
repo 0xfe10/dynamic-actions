@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "aecc10543904f5b662bd90c5b9342461802bfb56"
+  sha: "adf22a4c0ca98bb4c5c65392ba07d13e13829bd8"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48549769687
+  run_id: 48687479382
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): upgrade ALLBlue to 0.2.11 and PSDK ref (#996)\n\nPin allblue_core, allblue_flutter, and allblue_net to ^0.2.11 and move\nthe shared prtmax/psdk override to c01a1a130cc80ba4b49331c15a13ce22f3bb01af."
-  authors: ["0xfe10"]
+  message: "\u8c03\u6574\u56fe\u7247\u7f16\u8f91\u5668\u5b57\u4f53\u9009\u62e9\u4e0e\u6a21\u677f\u5165\u53e3 (#995)\n\n* \u5b57\u4f53ui\u8c03\u6574\n\n* \u6a21\u677f\u68b3\u7406"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-10T12:50:45Z"
+  created_at: "2026-12-11T01:07:36Z"
