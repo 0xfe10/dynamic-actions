@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "3ee38ef5779510fad1bad191c47a76bbe73581ee"
+  sha: "57a9c5cdd8ab5f5f7da5129ec8043aed1c41c5d7"
   ref_type: "branch"
-  ref_name: "refactor/miniapp-allblue-133"
-  run_id: 48585601073
+  ref_name: "chore/allblue-v0.3.0"
+  run_id: 48693289831
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(miniapp-ble): address round-4 ALLBlue BLE review feedback"
+  message: "chore(deps): upgrade ALLBlue to 0.3.0"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T15:52:54Z"
+  created_at: "2026-12-11T01:49:56Z"
