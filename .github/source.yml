@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "75111de84c6d37026e9bd68a857db77973643859"
+  sha: "3308ff5143b5f24589f9471e91a808fed0d631be"
   ref_type: "branch"
-  ref_name: "refactor/miniapp-allblue-133"
-  run_id: 48779310467
+  ref_name: "main"
+  run_id: 48780268384
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(miniapp-ble): align ALLBlue 0.3.0, REGEX service filter, legacy notify read"
+  message: "refactor(miniapp-ble): ALLBlue 0.3.0 channel (#133)\n\n* refactor(js): route miniapp BLE through @allbluex/miniapp (#133)\n\n* fix(miniapp-ble): address PR #135 review for ALLBlue PSDK parity\n\n* refactor(miniapp-ble): route PSDK BLE through single ALLBlue stack\n\n* fix(miniapp-ble): close round-3 ALLBlue BLE review gaps\n\n* fix(miniapp-ble): address round-4 ALLBlue BLE review feedback\n\n* fix(miniapp-ble): align ALLBlue 0.3.0, REGEX service filter, legacy notify read"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-11T12:07:02Z"
+  created_at: "2026-12-11T12:13:14Z"
