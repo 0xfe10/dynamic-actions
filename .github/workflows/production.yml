@@ -40,6 +40,10 @@ jobs:
           image_name: byteone-${{ matrix.package.name }}
           acr_namespace: coohub
 
+      - name: Update psdk-go to latest main
+        if: matrix.package.name == 'core'
+        run: bash hack/update-psdk-go.sh
+
       - name: Check
         working-directory: pkgs/${{ matrix.package.name }}
         run: |
@@ -120,6 +124,10 @@ jobs:
           source_context: "true"
           image_name: byteone-${{ matrix.package.name }}-release
           acr_namespace: coohub
+
+      - name: Update psdk-go to latest main
+        if: matrix.package.name == 'core'
+        run: bash hack/update-psdk-go.sh
 
       - name: Check
         working-directory: pkgs/${{ matrix.package.name }}
