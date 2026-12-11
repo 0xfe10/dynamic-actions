@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "57a9c5cdd8ab5f5f7da5129ec8043aed1c41c5d7"
+  sha: "0948e8caecf1c9dd265be89a6fd189f33cdcb898"
   ref_type: "branch"
-  ref_name: "chore/allblue-v0.3.0"
-  run_id: 48693289831
+  ref_name: "main"
+  run_id: 48694094734
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): upgrade ALLBlue to 0.3.0"
+  message: "chore(deps): upgrade ALLBlue to 0.3.0 (#136)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-11T01:49:56Z"
+  created_at: "2026-12-11T01:56:04Z"
