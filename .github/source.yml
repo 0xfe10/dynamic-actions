@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8743c2eeb4578060d35d2ca32e9e2fca0103dc4d"
+  sha: "d7ab4cbd7aaf504216d4a2d4367520214c805791"
   ref_type: "branch"
-  ref_name: "feat/lucid-wifi-router-mode"
-  run_id: 48719451406
+  ref_name: "chenas"
+  run_id: 48758106213
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add Wi-Fi router provisioning mode and update discovery UI"
-  authors: ["0xfe10"]
+  message: "\u62fc\u56fe \uff0c\u6a61\u76ae\u64e6"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-11T05:17:01Z"
+  created_at: "2026-12-11T09:52:01Z"
