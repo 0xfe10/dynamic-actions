@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "2e4acf1d21ca138936726c58f93592ed38014734"
+  sha: "a9f0909d73bb2c08e6fce3f6a91739fd16d04b0a"
   ref_type: "branch"
   ref_name: "chore/allblue-041"
-  run_id: 48944346010
+  run_id: 48956881324
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(build): pin Go ALLBlue Windows archive fallback"
+  message: "chore(deps): pin Go submodule to merged psdk-go main\n\nAmp-Thread-ID: https://ampcode.com/threads/T-01a26982-06f4-77ef-9658-6c6a0dc3e8c8"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-12T06:58:00Z"
+  created_at: "2026-12-12T09:18:00Z"
