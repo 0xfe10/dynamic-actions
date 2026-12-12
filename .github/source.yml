@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8e07c6606de6a98b6c7fd3f760f4560b1e75aa41"
+  sha: "d6b31ee71885b79ea0c50776aece79cb8bc7fc41"
   ref_type: "branch"
   ref_name: "feat/runtime-font-labels-985"
-  run_id: 49000644734
+  run_id: 49003134937
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): return catalog display names for runtime font languages"
+  message: "chore(orion): pin the reviewed runtime language client from #1002"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-12T16:57:01Z"
+  created_at: "2026-12-12T17:20:45Z"
