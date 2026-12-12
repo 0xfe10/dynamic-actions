@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a27481b19c0c269b7f42bb580eff391f289c74e9"
+  sha: "e82d93b279db2f7a420610bc24036a0528e8b8e4"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48948034596
+  ref_name: "chenas"
+  run_id: 48948994678
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add Wi-Fi router provisioning mode and update discovery UI (#997)\n\n* feat(lucid): add Wi-Fi router provisioning mode and update discovery UI\n\n* fix(lucid): use semantic colors in printer setup\n\n* fix(editor): restore stable font scope and template apply\n\n* fix(foundation): allow time for iOS fixture subprocesses"
-  authors: ["0xfe10"]
+  message: "fix(foundation): use semantic editor colors"
+  authors: ["0xfe10","chenanshun"]
 dispatch:
-  created_at: "2026-12-12T07:39:17Z"
+  created_at: "2026-12-12T07:49:57Z"
