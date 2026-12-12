@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d5ed78fcc9e95daf4b70b65f9be8141919d13212"
+  sha: "2e4acf1d21ca138936726c58f93592ed38014734"
   ref_type: "branch"
   ref_name: "chore/allblue-041"
-  run_id: 48943637667
+  run_id: 48944346010
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(dart): keep Classic discovery web compatible"
+  message: "fix(build): pin Go ALLBlue Windows archive fallback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-12T06:49:56Z"
+  created_at: "2026-12-12T06:58:00Z"
