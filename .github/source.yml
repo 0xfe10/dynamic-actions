@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d7ab4cbd7aaf504216d4a2d4367520214c805791"
+  sha: "6cc7b3d7a9c97e7bb24db8f584d76aeed3fd9173"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 48758106213
+  ref_name: "feat/lucid-wifi-router-mode"
+  run_id: 48946052810
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u62fc\u56fe \uff0c\u6a61\u76ae\u64e6"
-  authors: ["chenanshun"]
+  message: "fix(lucid): use semantic colors in printer setup"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-11T09:52:01Z"
+  created_at: "2026-12-12T07:16:45Z"
