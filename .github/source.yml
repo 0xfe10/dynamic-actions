@@ -3,15 +3,15 @@ source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
   sha: "91ac3a4a0c6e69090767c9a2c91e90f49f64ee08"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 48968556798
+  ref_type: "tag"
+  ref_name: "v0.0.160"
+  run_id: 48968660663
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(rubus): validate recharge eligibility and report pending fulfillment"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-12T11:26:25Z"
+  created_at: "2026-12-12T11:27:22Z"
