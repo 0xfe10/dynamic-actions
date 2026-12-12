@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "540f8f2bf6ddd32658ef0dc29cea3d04c507d449"
+  sha: "d5ed78fcc9e95daf4b70b65f9be8141919d13212"
   ref_type: "branch"
   ref_name: "chore/allblue-041"
-  run_id: 48943550531
+  run_id: 48943637667
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): upgrade ALLBlue to 0.4.1"
+  message: "fix(dart): keep Classic discovery web compatible"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-12T06:48:56Z"
+  created_at: "2026-12-12T06:49:56Z"
