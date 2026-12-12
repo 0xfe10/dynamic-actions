@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "7d1d057b916f7b629b4ff326eed5fedfb2effd7b"
-  ref_type: "tag"
-  ref_name: "v0.0.159"
-  run_id: 48304541236
+  sha: "91ac3a4a0c6e69090767c9a2c91e90f49f64ee08"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 48968556798
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rubus): resume interrupted online index migrations safely"
+  message: "fix(rubus): validate recharge eligibility and report pending fulfillment"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-09T12:43:34Z"
+  created_at: "2026-12-12T11:26:25Z"
