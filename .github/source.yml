@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "a9f0909d73bb2c08e6fce3f6a91739fd16d04b0a"
+  sha: "f6fd3eeb9958b4f9c4558ba366c68a48afcbd685"
   ref_type: "branch"
-  ref_name: "chore/allblue-041"
-  run_id: 48956881324
+  ref_name: "main"
+  run_id: 48957505687
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): pin Go submodule to merged psdk-go main\n\nAmp-Thread-ID: https://ampcode.com/threads/T-01a26982-06f4-77ef-9658-6c6a0dc3e8c8"
+  message: "chore(deps): upgrade ALLBlue to 0.4.1 (#137)\n\n* chore(deps): upgrade ALLBlue to 0.4.1\n\n* fix(dart): keep Classic discovery web compatible\n\n* fix(build): pin Go ALLBlue Windows archive fallback\n\n* chore(deps): pin Go submodule to merged psdk-go main\n\nAmp-Thread-ID: https://ampcode.com/threads/T-01a26982-06f4-77ef-9658-6c6a0dc3e8c8"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-12T09:18:00Z"
+  created_at: "2026-12-12T09:24:56Z"
