@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/guestkey"
   repository_id: 951994158
-  sha: "8eb2e059feff72a3e1db20f9a3343d17d03abffb"
+  sha: "3c7df72242aa3ff8acd1545a46c509038d61d6ea"
   ref_type: "tag"
-  ref_name: "v0.0.85"
-  run_id: 46581734255
+  ref_name: "v0.0.86"
+  run_id: 48968669291
   run_attempt: 1
   workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(pdd): accept alphanumeric ICCIDs and explain unavailable packages"
+  message: "fix(pdd): resume checkout after authorization and distinguish recharge outcomes"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-01T05:16:37Z"
+  created_at: "2026-12-12T11:27:27Z"
