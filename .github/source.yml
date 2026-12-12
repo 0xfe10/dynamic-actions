@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "22de3c1e5da3bd20059250a0591a566772a84f91"
+  sha: "e2aa62362be122086b3189aee2943bb73ddbb2fc"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48956111387
+  ref_name: "fix/photo-uploads-998"
+  run_id: 49001046207
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(collage): integrate Lucid with the shared editor (#999)\n\nUse the shared collage editor for Lucid print preview and add the Metaprint eraser. Keep collage toolbar actions available and exercise the shared collage flow in widget tests."
-  authors: ["chenanshun"]
+  message: "fix(collage): fit album photos within the pixel budget and report selection errors"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-12T09:09:37Z"
+  created_at: "2026-12-12T17:01:06Z"
