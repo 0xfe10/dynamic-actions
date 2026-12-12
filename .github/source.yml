@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a3cbaa179ebee0d60707091de1da7cfe5ee1d363"
+  sha: "22de3c1e5da3bd20059250a0591a566772a84f91"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 48953066280
+  ref_name: "main"
+  run_id: 48956111387
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(foundation): remove redundant test import"
-  authors: ["0xfe10"]
+  message: "fix(collage): integrate Lucid with the shared editor (#999)\n\nUse the shared collage editor for Lucid print preview and add the Metaprint eraser. Keep collage toolbar actions available and exercise the shared collage flow in widget tests."
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-12T08:35:50Z"
+  created_at: "2026-12-12T09:09:37Z"
