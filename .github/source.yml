@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8204482ffc92e30abfb1c8ebecb336d4158f641d"
+  sha: "00fa01e2555033a6f04d181ce253001744161bc8"
   ref_type: "branch"
   ref_name: "ao/photo-templates/one-phase"
-  run_id: 49086689585
+  run_id: 49087258904
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin the merged photo editor and runtime client"
+  message: "fix(vega): align regional category fields after removing the kind selector"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T08:22:33Z"
+  created_at: "2026-12-13T08:29:01Z"
