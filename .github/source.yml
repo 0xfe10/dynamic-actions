@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "57489537762262c64dcc108bc46a0af8f1aeac30"
+  sha: "b6a71eaa8a47454cf762479774d175eb0548e359"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49118994800
+  ref_name: "ao/creative-types/restore-non-editor-creative-types"
+  run_id: 49119651279
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): align embedded collage layout bar and photo tools with app (#1006)\n\n* fix(editor): align embedded collage layout bar and photo tools with app\n\n* fix(editor): enforce app collage tool parity, tight viewport fit, and web locale matching"
+  message: "feat(templates): restore non-editor semantic creative types"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T14:03:31Z"
+  created_at: "2026-12-13T14:10:00Z"
