@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "461ed1326d15a1e2950c90ab2aae04d22583cf69"
+  sha: "5280b90933b60191519636eca14f52277a91d0c4"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49004062115
+  ref_name: "ao/template-editors/photo-canvas"
+  run_id: 49082808516
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(collage): fit album photos within the pixel budget and report selection errors (#1001)\n\nCloses #998"
+  message: "feat(templates): unify native photo canvas authoring and editing"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-12T17:29:48Z"
+  created_at: "2026-12-13T07:38:21Z"
