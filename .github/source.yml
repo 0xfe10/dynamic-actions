@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "2c3114c20cd3433d562f4fbfd842fc2ba0971703"
+  sha: "ea0bfd2323ddfc5125bd63f7e7bedfa574c08944"
   ref_type: "branch"
-  ref_name: "ao/template-loading/pin-orion-1008"
-  run_id: 49145005871
+  ref_name: "main"
+  run_id: 49148570088
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin merged template_editor_web fixes (#1008)"
+  message: "chore(orion): pin merged template_editor_web fixes (#1008) (#938)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T18:10:10Z"
+  created_at: "2026-12-13T18:43:23Z"
