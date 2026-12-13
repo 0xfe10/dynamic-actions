@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8fe5a42d4cb99ca0fa63b8ee4ee320a0a204d71c"
+  sha: "e51259be0a0da375bb62cc7016e666a8c47dd360"
   ref_type: "branch"
-  ref_name: "ao/categories-perf/categories-tab-perf"
-  run_id: 49115723761
+  ref_name: "ao/restore-creative-types/restore-non-editor-types"
+  run_id: 49117916025
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(creative): optimize categories tab loading across Vega and Mercury"
+  message: "feat(creative): restore non-editor semantic template kinds across Mercury and Vega"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T13:31:00Z"
+  created_at: "2026-12-13T13:52:54Z"
