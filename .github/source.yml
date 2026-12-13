@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a7fe59637cea2d66f236498970c9fc203cb1b819"
+  sha: "3963ef28d2bf45d53ca81e3f151cf6e653497cff"
   ref_type: "branch"
-  ref_name: "feat/style-family-brightness"
-  run_id: 49095249273
+  ref_name: "main"
+  run_id: 49096688388
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(appearance): resolve style family slots and inherit the active theme across routes"
+  message: "feat(appearance): follow style family brightness and preserve manual theme choices (#1005)\n\nResolve frozen light and dark slots with default fallback, preserve per-style overrides, and keep presentation routes and shared controls on the active theme."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T09:54:52Z"
+  created_at: "2026-12-13T10:10:23Z"
