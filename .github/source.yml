@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8620cadad18522882e790a1a93074c3244df433a"
+  sha: "b227e6065fede8ddb5976c4bdf7919c1171dc2e0"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49007374511
+  ref_name: "ao/photo-templates/one-phase"
+  run_id: 49083642771
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): return display names for runtime font languages (#931)\n\nResolve labels from the platform language catalog and pin the compatible Orion client from prtmax/orion#1002. Related to prtmax/orion#985."
+  message: "feat(creative): publish single-photo and collage designs atomically"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-12T18:02:06Z"
+  created_at: "2026-12-13T07:48:13Z"
