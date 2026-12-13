@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5a2758320f53e73f183975fb76ad22e1a62df17b"
+  sha: "92e33c62a3b8490c5a476d1cf4f9bdd23eed8b75"
   ref_type: "branch"
-  ref_name: "ao/restore-creative-types/restore-non-editor-types"
-  run_id: 49121872102
+  ref_name: "main"
+  run_id: 49125817777
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin merged Orion main with restored creative types and editor fixes"
+  message: "feat(creative): restore singleArtwork, pairedArtwork, threeSliceStrip, and fourSideFrame templates (#935)\n\n* feat(creative): restore non-editor semantic template kinds across Mercury and Vega\n\n* chore(orion): pin merged Orion main with restored creative types and editor fixes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T14:31:01Z"
+  created_at: "2026-12-13T15:09:12Z"
