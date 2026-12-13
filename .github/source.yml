@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5280b90933b60191519636eca14f52277a91d0c4"
+  sha: "d6556ae2a3193500970f5c0665f8c307db226889"
   ref_type: "branch"
   ref_name: "ao/template-editors/photo-canvas"
-  run_id: 49082808516
+  run_id: 49085178285
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(templates): unify native photo canvas authoring and editing"
+  message: "fix(templates): enforce editor layout and exact photo slot counts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T07:38:21Z"
+  created_at: "2026-12-13T08:05:29Z"
