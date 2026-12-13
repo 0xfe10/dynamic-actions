@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ea1e9b8a4e52a99f9e379a3d9642ee29cac428a9"
+  sha: "7933658e8d75f4b32a5fe9f9f98a8fd8363e948a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49121554437
+  ref_name: "ao/template-editor-bugs/fix-collage-photo-assets"
+  run_id: 49137424511
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(templates): restore non-editor semantic creative types (#1007)"
+  message: "fix(editor): preserve collage slots, normalize web photos, and follow 302 asset redirects"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T14:28:11Z"
+  created_at: "2026-12-13T16:58:49Z"
