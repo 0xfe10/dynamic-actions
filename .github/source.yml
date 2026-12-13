@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f907372083ca157db053ce0d059168ae17f71cad"
+  sha: "b59757f41867853e12bc59ffc18d94490ceb0a31"
   ref_type: "branch"
-  ref_name: "ao/template-loading/vega-template-ui-fixes"
-  run_id: 49141687999
+  ref_name: "main"
+  run_id: 49144883483
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): consolidate template creation menu and move fullscreen toggle out of editor corner"
+  message: "perf(creative): eliminate templates tab fan-out and batch creative asset/font signing (#936)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T17:38:30Z"
+  created_at: "2026-12-13T18:08:37Z"
