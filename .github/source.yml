@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "89bbf909ed648e052a5781d66f45ae831032b07b"
+  sha: "d9b37c64a93c268722a3350c269902fa8e31075b"
   ref_type: "branch"
   ref_name: "feat/theme-slots"
-  run_id: 49099786050
+  run_id: 49103565860
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(runtime): integrate current appearance and template changes"
+  message: "fix(runtime): enforce the generated light and dark tone enum"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T10:43:42Z"
+  created_at: "2026-12-13T11:24:40Z"
