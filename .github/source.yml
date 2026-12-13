@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "59038a22ea80aec6c2bbf93fbd0cea0ff225dc53"
+  sha: "5a2758320f53e73f183975fb76ad22e1a62df17b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49120596192
+  ref_name: "ao/restore-creative-types/restore-non-editor-types"
+  run_id: 49121872102
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(creative): optimize categories tab loading across Vega and Mercury (#934)"
+  message: "chore(orion): pin merged Orion main with restored creative types and editor fixes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T14:18:52Z"
+  created_at: "2026-12-13T14:31:01Z"
