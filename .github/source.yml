@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a6c52ffcd92a6a3cd69e17e5bf0ab220b52cf44a"
+  sha: "44b93a3b7c27f383cdfc6759a965dabc32c7e5df"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49109815800
+  ref_name: "ao/collage-toolbar/embedded-collage-layout"
+  run_id: 49114824680
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): expose theme tone and appearance slots (#1004)\n\nRegenerate the appearance slot references and light/dark tone enum. Verify legacy snapshots and invalid tone handling."
+  message: "fix(editor): align embedded collage layout bar and photo tools with app"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T12:31:28Z"
+  created_at: "2026-12-13T13:22:06Z"
