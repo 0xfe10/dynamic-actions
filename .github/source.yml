@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "453463aed90c31eb554552c804a76483e7cd35b9"
+  sha: "59038a22ea80aec6c2bbf93fbd0cea0ff225dc53"
   ref_type: "branch"
-  ref_name: "ao/restore-creative-types/restore-non-editor-types"
-  run_id: 49119766906
+  ref_name: "main"
+  run_id: 49120596192
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(vega): match default active region in template editor locale and cutout test"
+  message: "perf(creative): optimize categories tab loading across Vega and Mercury (#934)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T14:10:57Z"
+  created_at: "2026-12-13T14:18:52Z"
