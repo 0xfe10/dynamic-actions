@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "991e2c4a07461f7b2ca6b49b2df1e8415867e5cf"
+  sha: "743ace88c536f5ac6265dea9e94b90a16c1ff8da"
   ref_type: "branch"
-  ref_name: "ao/template-editor-bugs/fix-collage-photo-assets"
-  run_id: 49141908672
+  ref_name: "main"
+  run_id: 49142811785
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): pre-validate asset links via HEAD, enforce normalizer byte cap, and cover Add flow"
+  message: "fix(editor): preserve collage slots, normalize web photos, and follow 302 asset redirects (#1008)\n\n* fix(editor): preserve collage slots, normalize web photos, and follow 302 asset redirects\n\n* fix(editor): pre-validate asset links via HEAD, enforce normalizer byte cap, and cover Add flow"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T17:40:40Z"
+  created_at: "2026-12-13T17:49:08Z"
