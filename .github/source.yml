@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "59924fd75df6f87992c8f6e0a260f72e2ec7402b"
+  sha: "e7411bcc4f80f389f01a404e14f985cdbc9363c1"
   ref_type: "branch"
   ref_name: "feat/theme-slots"
-  run_id: 49099831239
+  run_id: 49103598744
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(cosmos): integrate photo templates and refresh API baselines"
+  message: "fix(mercury): release archived theme slots and preserve tone constraints"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T10:44:13Z"
+  created_at: "2026-12-13T11:25:04Z"
