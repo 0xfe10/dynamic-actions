@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "199409376eb784ffe7524804cde9f13f1975bbaf"
+  sha: "57489537762262c64dcc108bc46a0af8f1aeac30"
   ref_type: "branch"
-  ref_name: "ao/collage-toolbar/embedded-collage-layout"
-  run_id: 49118225360
+  ref_name: "main"
+  run_id: 49118994800
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): enforce app collage tool parity, tight viewport fit, and web locale matching"
+  message: "fix(editor): align embedded collage layout bar and photo tools with app (#1006)\n\n* fix(editor): align embedded collage layout bar and photo tools with app\n\n* fix(editor): enforce app collage tool parity, tight viewport fit, and web locale matching"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T13:55:57Z"
+  created_at: "2026-12-13T14:03:31Z"
