@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b23bf69079cf75f13ab96f5c1be967144bba45e6"
+  sha: "8fe5a42d4cb99ca0fa63b8ee4ee320a0a204d71c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49109887738
+  ref_name: "ao/categories-perf/categories-tab-perf"
+  run_id: 49115723761
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): add theme tones and style family theme slots (#933)\n\nAdd migration 00249, enforce default/light/dark bindings, and release them when a family is archived. Freeze visible slots and tone into appearance snapshots, regenerate the API contracts and clients, and manage bindings in Vega."
+  message: "perf(creative): optimize categories tab loading across Vega and Mercury"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T12:32:04Z"
+  created_at: "2026-12-13T13:31:00Z"
