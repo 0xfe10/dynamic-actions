@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f75c1fc306fbfbc2176ba3ea42f3b2ae8b13d06d"
+  sha: "9f4dbadd2148f3c2f72d79f4c56862b12444026e"
   ref_type: "branch"
-  ref_name: "ao/template-editors/photo-canvas"
-  run_id: 49085767953
+  ref_name: "main"
+  run_id: 49086445884
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(templates): limit Runtime paper data to physical dimensions"
+  message: "feat(templates): unify native photo canvas authoring and editing (#1003)\n\nUse photoCanvas and nativeDocument v1 across Vega and Rigel. Open saved compositions directly, enforce layout and photo counts, and refresh the generated Runtime client for prtmax/cosmos#930."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T08:12:15Z"
+  created_at: "2026-12-13T08:20:00Z"
