@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b6a71eaa8a47454cf762479774d175eb0548e359"
+  sha: "ea1e9b8a4e52a99f9e379a3d9642ee29cac428a9"
   ref_type: "branch"
-  ref_name: "ao/creative-types/restore-non-editor-creative-types"
-  run_id: 49119651279
+  ref_name: "main"
+  run_id: 49121554437
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(templates): restore non-editor semantic creative types"
+  message: "feat(templates): restore non-editor semantic creative types (#1007)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T14:10:00Z"
+  created_at: "2026-12-13T14:28:11Z"
