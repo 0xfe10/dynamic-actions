@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d5dd691092c1e5f3e0e7ebdcd8dfcd8b33de154c"
+  sha: "2c3114c20cd3433d562f4fbfd842fc2ba0971703"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49144937510
+  ref_name: "ao/template-loading/pin-orion-1008"
+  run_id: 49145005871
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): consolidate template creation menu and move fullscreen toggle out of editor corner (#937)"
+  message: "chore(orion): pin merged template_editor_web fixes (#1008)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T18:09:07Z"
+  created_at: "2026-12-13T18:10:10Z"
