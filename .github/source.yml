@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e51259be0a0da375bb62cc7016e666a8c47dd360"
+  sha: "453463aed90c31eb554552c804a76483e7cd35b9"
   ref_type: "branch"
   ref_name: "ao/restore-creative-types/restore-non-editor-types"
-  run_id: 49117916025
+  run_id: 49119766906
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(creative): restore non-editor semantic template kinds across Mercury and Vega"
+  message: "test(vega): match default active region in template editor locale and cutout test"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T13:52:54Z"
+  created_at: "2026-12-13T14:10:57Z"
