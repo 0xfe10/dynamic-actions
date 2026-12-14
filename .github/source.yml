@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fdeeef02a162e0043700f5b1dfdcbae5034f2432"
+  sha: "7382bac9629fca769b52b1f7376d42b49020b3b2"
   ref_type: "branch"
   ref_name: "fix/template-workbench-1513"
-  run_id: 49199315717
+  run_id: 49201352115
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): separate stage expiry title from internal error"
+  message: "fix(creative): show missing placements and edit template text in the inspector"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T02:34:35Z"
+  created_at: "2026-12-14T02:52:27Z"
