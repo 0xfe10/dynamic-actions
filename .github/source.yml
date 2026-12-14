@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2450854fc282a000a45e43edd78cdcb084a60539"
+  sha: "67a79ca150081d467a9fc3e014d832e09a21a3a7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49281865958
+  ref_name: "fix/profile-manifest-and-lucid-scan-access"
+  run_id: 49295423156
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): restore image cut grids and highlight selected presets (#1020)"
+  message: "fix(android,lucid): align profile manifest permissions and surface discovery blockers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T12:04:25Z"
+  created_at: "2026-12-14T13:18:39Z"
