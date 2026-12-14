@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "c471df298147b03222183ebf4e2f7c9af96e25bf"
+  sha: "2666bf4b2c9e8018f4c5d2dc3e229a25e46b15a7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49243726307
+  ref_name: "fix/miniapp-ble-bundle-size"
+  run_id: 49251126576
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(miniapp-ble): enable BLE MTU negotiation on all non-iOS platforms (#142)"
+  message: "fix(miniapp-ble): reduce bundle size and skip getLocation on non-Android"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T08:24:11Z"
+  created_at: "2026-12-14T09:09:12Z"
