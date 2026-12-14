@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "045a05b3e782b9f8e4ec68a57df3947382c200de"
+  sha: "47d7d22fc73e8edde584b7d2da5dd3e185889efa"
   ref_type: "branch"
-  ref_name: "fix/mercury-vega-printer-targeting"
-  run_id: 49351685996
+  ref_name: "fix/vega-cutout-1032"
+  run_id: 49351795581
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(templates): target printers and adopted paper across authoring and discovery"
+  message: "fix(vega): reuse the locked WebGPU adapter after idle release"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:45:49Z"
+  created_at: "2026-12-14T17:46:19Z"
