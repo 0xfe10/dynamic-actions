@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
-  sha: "fc48ca54973cb9825e41eb9b6eb25433c75a84f1"
+  sha: "8b97333a592414fefbff25c8f6a99f602ffdcfbe"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49227649779
+  run_id: 49239334879
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): center compact diagnostics and binding codes without excess feed"
+  message: "fix(print): use vendor receipt QR commands and English diagnostic layouts"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-14T06:31:36Z"
+  created_at: "2026-12-14T07:55:19Z"
