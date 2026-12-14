@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "14b75718a5261650a8ea48083c787984b7779982"
+  sha: "834d06ee2f3be95e1ab37f276d17a3257bdc99d6"
   ref_type: "branch"
-  ref_name: "fix/mercury-vega-printer-targeting"
-  run_id: 49353591121
+  ref_name: "fix/vega-template-adoption-948"
+  run_id: 49354469184
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): enforce collage dimensions and gate live paper changes"
+  message: "fix(vega): align singular resource labels across catalog locales"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:54:56Z"
+  created_at: "2026-12-14T17:59:17Z"
