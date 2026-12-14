@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4c7e5154e22cd1dfcc4f44269dc99ff0b8049934"
+  sha: "ec05e1ec3ac29875c6647770501bcfdef6628561"
   ref_type: "branch"
   ref_name: "ao/lucid-home-2/update-lucid-home-ui"
-  run_id: 49208521407
+  run_id: 49210106362
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): update home page UI and styles per latest Lanhu design"
+  message: "fix(lucid): avoid fabricating full battery fill when charging with unknown percent"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T03:54:38Z"
+  created_at: "2026-12-14T04:08:25Z"
