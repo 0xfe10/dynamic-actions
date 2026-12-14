@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0119fc8365cfd991f822020ceef726fae9b8245c"
+  sha: "84961d5ebea94774aebb98facad76cac1d814d9f"
   ref_type: "branch"
   ref_name: "fix/mercury-vega-printer-targeting"
-  run_id: 49364354811
+  run_id: 49365830794
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): tolerate rounding in scaled collage geometry"
+  message: "fix(mercury): scope platform baseline changes to template paper targets"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T18:47:09Z"
+  created_at: "2026-12-14T18:55:26Z"
