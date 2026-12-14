@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d7fc88b39e34520f0881f1345876b7e94f969697"
+  sha: "bfde2e54cad99b27a1202e91f203e7ea399d7478"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49207716860
+  ref_name: "ao/vega-editor-actions/toolbar"
+  run_id: 49218151341
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative): recover expired template uploads and improve the workbench (#939)\n\nReport unavailable resources and exact placement gaps. Keep the editor visible alongside multilingual text, category and tag controls. Refresh stale collage exports before saving."
+  message: "chore(orion): pin the merged template editor action bridge"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T03:47:45Z"
+  created_at: "2026-12-14T05:16:42Z"
