@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f7fcbd325511c85cf57b61bf3b31ab309e47553d"
+  sha: "c3b67ba8534df7ee230cc61e1e38349ce6672b6b"
   ref_type: "branch"
-  ref_name: "fix/vega-sticky-workbench"
-  run_id: 49232077311
+  ref_name: "main"
+  run_id: 49235701368
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep the template editor sticky while the page scrolls"
+  message: "fix(vega): keep the template editor sticky while the page scrolls (#941)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T07:04:08Z"
+  created_at: "2026-12-14T07:30:31Z"
