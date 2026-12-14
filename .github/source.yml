@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d1a0133f99f3f3958ebbf91c0ba47683fc667195"
+  sha: "1452f4039ba14a6c8d7273a0b2f5db43f82a8f05"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49251286758
+  ref_name: "fix/miniapp-ble-abort-controller"
+  run_id: 49255624489
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(miniapp-ble): reduce bundle size and skip getLocation on non-Android (#143)"
+  message: "fix(miniapp-ble): add on-demand AbortController compatibility polyfill"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T09:10:24Z"
+  created_at: "2026-12-14T09:34:52Z"
