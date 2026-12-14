@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "da258a19ab7af2aaefd1d27747e187e87c27dd50"
+  sha: "8b87b6b5ccbe8a0ee77d67c470135b51fc3c8c52"
   ref_type: "branch"
-  ref_name: "fix/lucid-device-row-alignment-and-icons"
-  run_id: 49306211500
+  ref_name: "main"
+  run_id: 49312387828
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): align device row actions, neutral discovery icon, and compact retry"
+  message: "fix(lucid): align device row actions, neutral discovery icon, and compact retry (#1022)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T14:14:13Z"
+  created_at: "2026-12-14T14:43:40Z"
