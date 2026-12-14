@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8a3be7ce9afad6f22e00d59528e6625e5a3976af"
+  sha: "d8c190abc56f01c41221a11d1cade4145f270503"
   ref_type: "branch"
   ref_name: "ao/photo-paper-spec/orion-1029"
-  run_id: 49346377449
+  run_id: 49348299270
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): retain picked photos until catalog and overrides resolve"
+  message: "test(lucid): verify edited photos survive paper changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:20:30Z"
+  created_at: "2026-12-14T17:29:36Z"
