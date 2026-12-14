@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a4659e374018735d7269bc14cf37862db047cea8"
+  sha: "74ee69841d63f9cb72c1ff40e17ff317d70807fa"
   ref_type: "branch"
-  ref_name: "feat/pin-home-template"
-  run_id: 49359760494
+  ref_name: "main"
+  run_id: 49364230252
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): clear template selection when replacing a photo in place"
+  message: "feat(editor): keep Home templates highlighted across pages for single photos and collages (#1040)\n\nCloses #1034"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T18:24:58Z"
+  created_at: "2026-12-14T18:46:38Z"
