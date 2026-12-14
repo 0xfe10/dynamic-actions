@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0f9c5034c7e0769234cec91fbdb61b208a15136d"
+  sha: "ef04ce4f0e3b188600ed12c1717051653c45e955"
   ref_type: "branch"
-  ref_name: "feat/orion-1023-priority1"
-  run_id: 49321449704
+  ref_name: "fix/z11-device-details-and-controls"
+  run_id: 49323303491
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): preserve signed-in fallback on older catalog servers"
+  message: "fix(sublimation,lucid): decode Z11 Wi-Fi details and wire ribbon, auto-off, and eject paper"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T15:26:23Z"
+  created_at: "2026-12-14T15:34:23Z"
