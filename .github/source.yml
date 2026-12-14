@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "618fe92f5afc8b6640c55d72773e9e617379ca11"
+  sha: "c471df298147b03222183ebf4e2f7c9af96e25bf"
   ref_type: "branch"
-  ref_name: "fix/miniapp-ble-mtu-non-ios"
-  run_id: 49243591461
+  ref_name: "main"
+  run_id: 49243726307
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(miniapp-ble): enable BLE MTU negotiation on all non-iOS platforms"
+  message: "fix(miniapp-ble): enable BLE MTU negotiation on all non-iOS platforms (#142)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T08:23:11Z"
+  created_at: "2026-12-14T08:24:11Z"
