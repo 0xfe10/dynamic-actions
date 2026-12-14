@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
-  sha: "6692c8e72511a58c459be5803bb867df4bc3c998"
-  ref_type: "tag"
-  ref_name: "v0.7.58"
-  run_id: 48733813279
+  sha: "24c0a8dd70d068d8b0ef504efed1a231e908338b"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 49192155292
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print): generate adaptive single-page device test prints"
+  message: "fix(print): scale diagnostic and binding layouts to label size"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-11T07:08:19Z"
+  created_at: "2026-12-14T01:30:48Z"
