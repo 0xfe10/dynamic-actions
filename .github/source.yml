@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c574269a3d508f56eeebcb99e7965db75a0ac633"
+  sha: "0d1dd9ff8d1000bb3bf8dc741008139400dfad81"
   ref_type: "branch"
   ref_name: "feat/orion-1023-priority2"
-  run_id: 49330043946
+  run_id: 49332153960
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(offline): revalidate language, regional shell and Home feed snapshots"
+  message: "chore(rigel): clear existing Bluetooth formatting and lint failures in Foundation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T16:06:01Z"
+  created_at: "2026-12-14T16:15:03Z"
