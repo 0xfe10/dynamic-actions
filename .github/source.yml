@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8a83dc88f4f05e2a665b6015b7e743b18179d1ee"
+  sha: "4c7e5154e22cd1dfcc4f44269dc99ff0b8049934"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49207108124
+  ref_name: "ao/lucid-home-2/update-lucid-home-ui"
+  run_id: 49208521407
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u8c03\u6574\u5171\u4eab\u56fe\u7247\u7f16\u8f91\u5668\u7684\u9875\u5934\u63a5\u5165 (#1010)"
-  authors: ["chenanshun"]
+  message: "feat(lucid): update home page UI and styles per latest Lanhu design"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T03:42:23Z"
+  created_at: "2026-12-14T03:54:38Z"
