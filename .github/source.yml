@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0c79162ac4750a22b41c29db702727add65f2dbe"
+  sha: "fff6b7265f786dbef8a2b53cd8cd80d025c38621"
   ref_type: "branch"
-  ref_name: "fix/cosmos-944"
-  run_id: 49339889394
+  ref_name: "fix/vega-cutout-1032"
+  run_id: 49345408159
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin regenerated runtime client for offline refresh"
+  message: "fix(vega): recover automatic cutout from incompatible WebGPU execution"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T16:50:17Z"
+  created_at: "2026-12-14T17:15:57Z"
