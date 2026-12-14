@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8ca48774ddcb85dbd2a2edbbdac40c67efca1724"
+  sha: "e2944249ed18cb93350fa2ddcebc0dad949df36e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49339145250
+  ref_name: "ao/photo-paper-spec/orion-1029"
+  run_id: 49340171653
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): use the Cosmos client export to preserve API grouping (#1030)"
+  message: "test(lucid): wait for the preview paper strip to receive taps"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T16:47:22Z"
+  created_at: "2026-12-14T16:51:36Z"
