@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a6b26bcc7c8e1e494d94b892855023467e8e0f9b"
+  sha: "2450854fc282a000a45e43edd78cdcb084a60539"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49281694721
+  run_id: 49281865958
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor_color_jigsaw): refine cutout outline style panel and share preview icons (#1017)\n\nUse shared outline previews for Mellow, Lucid and the web editor. Verify assembly, resource resolution and rendering."
-  authors: ["ShuangZiMoYin"]
+  message: "fix(lucid): restore image cut grids and highlight selected presets (#1020)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T12:03:05Z"
+  created_at: "2026-12-14T12:04:25Z"
