@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "862ad09cf86a0206fe5593edd5a9ee5c874dbfeb"
+  sha: "f9c3e3340ca9261e1532aa65ee2fef97f1fb1001"
   ref_type: "branch"
-  ref_name: "fix/alphix-cutout-config-and-ar-wiring"
-  run_id: 49202300912
+  ref_name: "main"
+  run_id: 49202716628
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(cutout): accept normalized config regions, wire AR adapters, and split runtime notices"
+  message: "fix(cutout): accept normalized config regions, wire AR adapters, and split runtime notices (#1009)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T03:00:49Z"
+  created_at: "2026-12-14T03:04:29Z"
