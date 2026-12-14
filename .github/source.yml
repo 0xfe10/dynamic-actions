@@ -2,10 +2,10 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6bdfa6d5561646094a2ca3cd885b5e1cf1883135"
+  sha: "149f826be8cdaa482ca16a7f9795a9c49da75cbf"
   ref_type: "branch"
-  ref_name: "feat/orion-1023-priority2"
-  run_id: 49335912277
+  ref_name: "fix/orion-1023-runtime-export"
+  run_id: 49336066132
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix(runtime): use the Cosmos client export to preserve API grouping"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T16:32:36Z"
+  created_at: "2026-12-14T16:32:46Z"
