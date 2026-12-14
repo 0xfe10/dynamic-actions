@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5e3822fe2b3d1c9980f82f684d3f0881d385ab00"
+  sha: "fcacac68fd6aff9c7a440282e7f922a1276507ed"
   ref_type: "branch"
-  ref_name: "fix/mercury-vega-printer-targeting"
-  run_id: 49352446895
+  ref_name: "fix/vega-cutout-1032"
+  run_id: 49352785291
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): validate paper acknowledgements and separate exported canvas size"
+  message: "fix(vega): use WASM for software WebGPU cutout adapters"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:50:10Z"
+  created_at: "2026-12-14T17:51:13Z"
