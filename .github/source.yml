@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fabda05b563c50370ddfb0fd0ec07fae364b2cf4"
+  sha: "045a05b3e782b9f8e4ec68a57df3947382c200de"
   ref_type: "branch"
-  ref_name: "fix/vega-template-adoption-948"
-  run_id: 49349761718
+  ref_name: "fix/mercury-vega-printer-targeting"
+  run_id: 49351685996
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): adopt tenant templates and entitled resources by region"
+  message: "fix(templates): target printers and adopted paper across authoring and discovery"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:36:53Z"
+  created_at: "2026-12-14T17:45:49Z"
