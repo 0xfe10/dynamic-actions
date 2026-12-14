@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "781a82a61c193041e5ac3ba971188df828472645"
+  sha: "c1129037e754ba7ed48f52de7d25434161ca166b"
   ref_type: "branch"
-  ref_name: "fix/editor-ci"
-  run_id: 49212368167
+  ref_name: "main"
+  run_id: 49213768714
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): align hosts with explicit headers and refresh cutout retry availability"
+  message: "fix(editor): align hosts with explicit headers and refresh cutout retry availability (#1012)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T04:27:59Z"
+  created_at: "2026-12-14T04:39:25Z"
