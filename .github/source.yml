@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c3b67ba8534df7ee230cc61e1e38349ce6672b6b"
+  sha: "fe3535bae880b7d09b73ead654b2d439fdf36167"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49235701368
+  ref_name: "chore/bump-orion-lucid-image-cut-print"
+  run_id: 49244660456
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep the template editor sticky while the page scrolls (#941)"
+  message: "chore(orion): pin Lucid IMAGE_CUT_PRINT and latest main (#1015-#1016)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T07:30:31Z"
+  created_at: "2026-12-14T08:30:06Z"
