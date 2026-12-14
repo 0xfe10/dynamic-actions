@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fff6b7265f786dbef8a2b53cd8cd80d025c38621"
+  sha: "9132100824833f4330d07abd5812c92f3c5795e3"
   ref_type: "branch"
-  ref_name: "fix/vega-cutout-1032"
-  run_id: 49345408159
+  ref_name: "main"
+  run_id: 49348228343
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): recover automatic cutout from incompatible WebGPU execution"
+  message: "fix(mercury): support guest printer catalog refresh and cache runtime ZIPs (#945)\n\n* fix(mercury): allow guest printer catalog refresh and cache runtime language packs\n\n* fix(mercury): vary cached printer catalogs by requested language\n\n* test(mercury): verify localized printer catalog cache revalidation\n\n* chore(orion): pin regenerated runtime client for offline refresh"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:15:57Z"
+  created_at: "2026-12-14T17:29:14Z"
