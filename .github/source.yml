@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3b3973dc10a58cbbc699e4cd1f185f74fe3c6840"
+  sha: "87673cfe96517b33312aafb9697571c67c9004df"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49215411139
+  ref_name: "feat/vega-editor-actions"
+  run_id: 49215686959
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): update home page UI and styles per latest Lanhu design (#1011)\n\n* feat(lucid): update home page UI and styles per latest Lanhu design\n\n* fix(lucid): avoid fabricating full battery fill when charging with unknown percent"
+  message: "feat(editor): expose host toolbar actions and availability to Vega"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T04:53:46Z"
+  created_at: "2026-12-14T04:55:55Z"
