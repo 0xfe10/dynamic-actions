@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "91ac3a4a0c6e69090767c9a2c91e90f49f64ee08"
-  ref_type: "tag"
-  ref_name: "v0.0.160"
-  run_id: 48968660663
+  sha: "a427e861259d13aa58a6e7b3d3463cf0ad909362"
+  ref_type: "branch"
+  ref_name: "codex/iot-card-excel-import"
+  run_id: 49189973814
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rubus): validate recharge eligibility and report pending fulfillment"
+  message: "feat(iot-card): add Excel bulk import and date controls"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-12T11:27:22Z"
+  created_at: "2026-12-14T01:11:13Z"
