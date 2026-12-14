@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "84961d5ebea94774aebb98facad76cac1d814d9f"
+  sha: "edaac52fcb2ac8dc085b46044764ec0994ace5c7"
   ref_type: "branch"
   ref_name: "fix/mercury-vega-printer-targeting"
-  run_id: 49365830794
+  run_id: 49367751240
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): scope platform baseline changes to template paper targets"
+  message: "chore(orion): pin merged printer targeting client and template editor"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T18:55:26Z"
+  created_at: "2026-12-14T19:03:43Z"
