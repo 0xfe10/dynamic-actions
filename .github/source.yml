@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4ef2a49efbeba506ef0dd58f16a4b5264b4f6377"
+  sha: "e4da9db6e44eacf0fa6261bdaccd405370619da7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49217046040
+  ref_name: "ao/h20-rgb/adapt-h20-lucid"
+  run_id: 49237835131
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): expose host toolbar actions and availability to Vega (#1013)"
+  message: "feat(printer): support H20 RGB Bluetooth printing in Lucid"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T05:07:53Z"
+  created_at: "2026-12-14T07:44:59Z"
