@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "a427e861259d13aa58a6e7b3d3463cf0ad909362"
+  sha: "e7ab4656264f5078dbbbba09f03c574063b68088"
   ref_type: "branch"
-  ref_name: "codex/iot-card-excel-import"
-  run_id: 49189973814
+  ref_name: "main"
+  run_id: 49190232385
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(iot-card): add Excel bulk import and date controls"
+  message: "feat(iot-card): add Excel bulk import and date controls (#214)\n\nCo-authored-by: Fangjc <admin@gcoll.top>"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-14T01:11:13Z"
+  created_at: "2026-12-14T01:13:29Z"
