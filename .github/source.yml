@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "571f55191526b79eea4bbe82bf8dde12c04b66d3"
+  sha: "0e8fc46d5a2d5359939a44b93e7a7bc171318638"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49324219582
+  run_id: 49324932388
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): refresh the printer catalog for guests and on discovery (#1025)\n\n* fix(devices): refresh the app printer catalog anonymously on discovery and resume\n\n* fix(devices): preserve signed-in fallback on older catalog servers"
+  message: "fix(sublimation,lucid): decode Z11 Wi-Fi details and wire ribbon, auto-off, and eject paper (#1026)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T15:38:42Z"
+  created_at: "2026-12-14T15:41:49Z"
