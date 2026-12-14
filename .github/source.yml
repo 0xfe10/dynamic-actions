@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "103f9c626d24242f6c932cfb82fc90ca1e485ac6"
+  sha: "74f6bbf5b4fb1b7d99365769f994d52e71f5f50f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49355730693
+  ref_name: "fix/photo-template-filter"
+  run_id: 49356761229
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): show up to 20 editor-compatible Home templates from the App library (#1039)\n\nCloses #1033"
+  message: "fix(catalog): preserve active stock and synchronize collage history"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T18:05:15Z"
+  created_at: "2026-12-14T18:10:16Z"
