@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5725d019fcdeeafc12ad208fcd91f812b227008b"
+  sha: "103f9c626d24242f6c932cfb82fc90ca1e485ac6"
   ref_type: "branch"
-  ref_name: "fix/photo-template-filter"
-  run_id: 49355014775
+  ref_name: "main"
+  run_id: 49355730693
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(home): verify selected stock across feed, prefetch and detail requests"
+  message: "feat(lucid): show up to 20 editor-compatible Home templates from the App library (#1039)\n\nCloses #1033"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T18:01:55Z"
+  created_at: "2026-12-14T18:05:15Z"
