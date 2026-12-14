@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c1129037e754ba7ed48f52de7d25434161ca166b"
+  sha: "fe639fa5a0ab7b912c4dd2bf22b71acce12395ff"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49213768714
+  ref_name: "ao/lucid-home-2/update-lucid-home-ui"
+  run_id: 49213896288
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): align hosts with explicit headers and refresh cutout retry availability (#1012)"
+  message: "fix(lucid): avoid fabricating full battery fill when charging with unknown percent"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T04:39:25Z"
+  created_at: "2026-12-14T04:40:32Z"
