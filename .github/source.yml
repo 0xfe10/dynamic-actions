@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "2666bf4b2c9e8018f4c5d2dc3e229a25e46b15a7"
+  sha: "d1a0133f99f3f3958ebbf91c0ba47683fc667195"
   ref_type: "branch"
-  ref_name: "fix/miniapp-ble-bundle-size"
-  run_id: 49251126576
+  ref_name: "main"
+  run_id: 49251286758
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(miniapp-ble): reduce bundle size and skip getLocation on non-Android"
+  message: "fix(miniapp-ble): reduce bundle size and skip getLocation on non-Android (#143)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T09:09:12Z"
+  created_at: "2026-12-14T09:10:24Z"
