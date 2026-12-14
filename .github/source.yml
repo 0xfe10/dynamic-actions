@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "746232d067281be377f3227cf8f01ec51b9839e7"
+  sha: "fabda05b563c50370ddfb0fd0ec07fae364b2cf4"
   ref_type: "branch"
-  ref_name: "feat/photo-consumable-default"
-  run_id: 49348867897
+  ref_name: "fix/vega-template-adoption-948"
+  run_id: 49349761718
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(mercury): verify consumable defaults through PostgreSQL runtime endpoints"
+  message: "fix(vega): adopt tenant templates and entitled resources by region"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:32:14Z"
+  created_at: "2026-12-14T17:36:53Z"
