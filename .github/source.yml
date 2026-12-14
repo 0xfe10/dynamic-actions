@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "aab5b40bec35d643fc71e04eefdd03508dda0a1e"
+  sha: "5c76dab806e99f113f53886eaf3e5ca37b0b36b6"
   ref_type: "branch"
-  ref_name: "fix/rgb-device-details-and-maintenance"
-  run_id: 49316229648
+  ref_name: "feat/orion-1023-priority1"
+  run_id: 49316764586
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rgb,lucid): decode binary RGB details and wire cleaning and auto-off"
+  message: "fix(devices): refresh the app printer catalog anonymously on discovery and resume"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T15:01:51Z"
+  created_at: "2026-12-14T15:04:22Z"
