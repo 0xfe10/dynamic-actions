@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d70406754407b8dbf9bb1c6a696fddc09d517a96"
+  sha: "8142bb827036252fad801c3463c70663a02dda62"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49255761897
+  ref_name: "refactor/replace-color-core-with-colorocket"
+  run_id: 49341907969
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(miniapp-ble): add on-demand AbortController compatibility polyfill (#144)"
+  message: "refactor(color): replace color_core with colorocket ^2.0.4"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T09:35:58Z"
+  created_at: "2026-12-14T17:00:12Z"
