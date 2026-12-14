@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "8142bb827036252fad801c3463c70663a02dda62"
+  sha: "223d5bd4648c21bded4cc62f3278cc6d62dc49f7"
   ref_type: "branch"
-  ref_name: "refactor/replace-color-core-with-colorocket"
-  run_id: 49341907969
+  ref_name: "main"
+  run_id: 49343257558
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(color): replace color_core with colorocket ^2.0.4"
+  message: "refactor(color): replace color_core with colorocket ^2.0.4 (#145)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:00:12Z"
+  created_at: "2026-12-14T17:06:46Z"
