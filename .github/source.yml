@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d237909ba633bbc9a999c3817c08b200be154bbb"
+  sha: "f7fcbd325511c85cf57b61bf3b31ab309e47553d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49225971445
+  ref_name: "fix/vega-sticky-workbench"
+  run_id: 49232077311
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): restore the embedded editor toolbar in the template workbench (#940)\n\nDrive canvas actions from Vega with the Orion action bridge. Pin Orion #1013 and guard against overlapping commands and exports."
+  message: "fix(vega): keep the template editor sticky while the page scrolls"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T06:19:00Z"
+  created_at: "2026-12-14T07:04:08Z"
