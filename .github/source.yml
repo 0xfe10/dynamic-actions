@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "04269e5e8cc1322f7f8353937aa17de3cc6eeb29"
+  sha: "0f5a31fefd6922e90060f9ba7b850465f5ff9b9a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49358832264
+  ref_name: "fix/photo-template-filter"
+  run_id: 49359641855
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): load more templates automatically on scroll (#1038)\n\nCloses #1035"
+  message: "fix(editor): cancel deferred snapshots after explicit document commits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T18:20:09Z"
+  created_at: "2026-12-14T18:24:06Z"
