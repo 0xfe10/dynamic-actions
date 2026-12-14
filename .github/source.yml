@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fcacac68fd6aff9c7a440282e7f922a1276507ed"
+  sha: "69d661e5a34892af0b630b80521592fdf47f3901"
   ref_type: "branch"
-  ref_name: "fix/vega-cutout-1032"
-  run_id: 49352785291
+  ref_name: "fix/vega-template-adoption-948"
+  run_id: 49353444389
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): use WASM for software WebGPU cutout adapters"
+  message: "fix(vega): reject stale dependency retries and preserve nested group matches"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:51:13Z"
+  created_at: "2026-12-14T17:54:36Z"
