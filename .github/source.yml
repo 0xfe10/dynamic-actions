@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ef4de851d6fa5336d2308ef6e3b0db59085e092c"
+  sha: "8a83dc88f4f05e2a665b6015b7e743b18179d1ee"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 49206770234
+  ref_name: "main"
+  run_id: 49207108124
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "EditorColorJigsawPage \u8c03\u6574"
+  message: "\u8c03\u6574\u5171\u4eab\u56fe\u7247\u7f16\u8f91\u5668\u7684\u9875\u5934\u63a5\u5165 (#1010)"
   authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-14T03:39:07Z"
+  created_at: "2026-12-14T03:42:23Z"
