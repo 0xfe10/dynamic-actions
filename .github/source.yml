@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ea0bfd2323ddfc5125bd63f7e7bedfa574c08944"
+  sha: "77b75343d93dc8f808326d34f7c15481cab8e78d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49148570088
+  ref_name: "fix/template-workbench-1513"
+  run_id: 49198348534
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin merged template_editor_web fixes (#1008) (#938)"
+  message: "fix(creative): recover expired template uploads and explain resource conflicts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-13T18:43:23Z"
+  created_at: "2026-12-14T02:26:07Z"
