@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4eb1472ea0eeb928de0244edf0a5f641057a2b84"
+  sha: "e8f744b23794eae1a0aac35cc78f320b0a4acbea"
   ref_type: "branch"
-  ref_name: "feat/template-scroll-1569"
-  run_id: 49352740038
+  ref_name: "fix/photo-template-filter"
+  run_id: 49354051314
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): validate search results against their selection scope"
+  message: "fix(preview): preserve explicit disconnected paper selections"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:51:07Z"
+  created_at: "2026-12-14T17:57:10Z"
