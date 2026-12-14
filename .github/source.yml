@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "bfde2e54cad99b27a1202e91f203e7ea399d7478"
+  sha: "698cdb845e4b8f283ac10c4530c9d80c85246676"
   ref_type: "branch"
   ref_name: "ao/vega-editor-actions/toolbar"
-  run_id: 49218151341
+  run_id: 49221675060
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin the merged template editor action bridge"
+  message: "fix(vega): lock editor actions until Orion replies"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T05:16:42Z"
+  created_at: "2026-12-14T05:44:33Z"
