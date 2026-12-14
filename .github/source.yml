@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "1452f4039ba14a6c8d7273a0b2f5db43f82a8f05"
+  sha: "d70406754407b8dbf9bb1c6a696fddc09d517a96"
   ref_type: "branch"
-  ref_name: "fix/miniapp-ble-abort-controller"
-  run_id: 49255624489
+  ref_name: "main"
+  run_id: 49255761897
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(miniapp-ble): add on-demand AbortController compatibility polyfill"
+  message: "fix(miniapp-ble): add on-demand AbortController compatibility polyfill (#144)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T09:34:52Z"
+  created_at: "2026-12-14T09:35:58Z"
