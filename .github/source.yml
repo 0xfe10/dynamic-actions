@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "19f85afad5908ecf78fed567c595f01bad1b876f"
+  sha: "4eb1472ea0eeb928de0244edf0a5f641057a2b84"
   ref_type: "branch"
   ref_name: "feat/template-scroll-1569"
-  run_id: 49351695593
+  run_id: 49352740038
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "docs(editor): describe pagination lifecycle in English"
+  message: "fix(editor): validate search results against their selection scope"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:45:51Z"
+  created_at: "2026-12-14T17:51:07Z"
