@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "69d661e5a34892af0b630b80521592fdf47f3901"
+  sha: "14b75718a5261650a8ea48083c787984b7779982"
   ref_type: "branch"
-  ref_name: "fix/vega-template-adoption-948"
-  run_id: 49353444389
+  ref_name: "fix/mercury-vega-printer-targeting"
+  run_id: 49353591121
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): reject stale dependency retries and preserve nested group matches"
+  message: "fix(vega): enforce collage dimensions and gate live paper changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:54:36Z"
+  created_at: "2026-12-14T17:54:56Z"
