@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "74ee69841d63f9cb72c1ff40e17ff317d70807fa"
+  sha: "4b4a049bcc6ba8b39229f0da70cdfa4af62120ba"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49364230252
+  ref_name: "fix/photo-template-filter"
+  run_id: 49364826234
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): keep Home templates highlighted across pages for single photos and collages (#1040)\n\nCloses #1034"
+  message: "test(editor): accept paper scope in the template selection fixture"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T18:46:38Z"
+  created_at: "2026-12-14T18:49:35Z"
