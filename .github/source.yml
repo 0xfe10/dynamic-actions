@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "77874c1f836d2966b7b7496c1176889ebd080987"
+  sha: "0f9c5034c7e0769234cec91fbdb61b208a15136d"
   ref_type: "branch"
   ref_name: "feat/orion-1023-priority1"
-  run_id: 49318901653
+  run_id: 49321449704
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(devices): merge main and retain both Lucid discovery test fixtures"
+  message: "fix(devices): preserve signed-in fallback on older catalog servers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T15:13:59Z"
+  created_at: "2026-12-14T15:26:23Z"
