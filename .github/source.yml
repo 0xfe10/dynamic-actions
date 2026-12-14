@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5c8c0fd921d3704fa333b1a6c1c99abeef4a5aa8"
+  sha: "2494dd1e3277aecc00f31a4539bad4afbfab2a72"
   ref_type: "branch"
-  ref_name: "lxw02"
-  run_id: 49252717428
+  ref_name: "codex/lucid-image-cut"
+  run_id: 49267339801
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u62a0\u56fe \u80cc\u666f 3"
-  authors: ["ShuangZiMoYin"]
+  message: "\u56fe\u7247\u5207\u5272\u6a21\u5f0f"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-14T09:18:40Z"
+  created_at: "2026-12-14T10:40:35Z"
