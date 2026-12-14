@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
-  sha: "8b97333a592414fefbff25c8f6a99f602ffdcfbe"
+  sha: "414a0fb3bfdcacdf773b5871ecbc016992528a06"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49239334879
+  run_id: 49243077576
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): use vendor receipt QR commands and English diagnostic layouts"
+  message: "feat(device): reset verification code cooldown and daily count per device"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-14T07:55:19Z"
+  created_at: "2026-12-14T08:20:02Z"
