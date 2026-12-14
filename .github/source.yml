@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "834d06ee2f3be95e1ab37f276d17a3257bdc99d6"
+  sha: "03aa645744eb708baf6b8ed0e83b0c262d578b66"
   ref_type: "branch"
   ref_name: "fix/vega-template-adoption-948"
-  run_id: 49354469184
+  run_id: 49354846695
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): align singular resource labels across catalog locales"
+  message: "fix(vega): use counted translation keys for adoption totals"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:59:17Z"
+  created_at: "2026-12-14T18:01:03Z"
