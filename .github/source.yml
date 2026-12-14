@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "2c73f66b291836763fced7663519b71b69bd5383"
+  sha: "796efb9cc7b58c63b97d84e9484c86ed798b6776"
   ref_type: "branch"
   ref_name: "feat/photo-consumable-default"
-  run_id: 49336891107
+  run_id: 49337833109
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): expose the preferred consumable per paper type"
+  message: "test(mercury): verify consumable defaults through PostgreSQL runtime endpoints"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T16:36:49Z"
+  created_at: "2026-12-14T16:40:47Z"
