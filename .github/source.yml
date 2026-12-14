@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "83d00b79dc1ca4739daec8a3df72466ec0ed9053"
+  sha: "746232d067281be377f3227cf8f01ec51b9839e7"
   ref_type: "branch"
-  ref_name: "feat/home-feed-limit-1565"
-  run_id: 49348540435
+  ref_name: "feat/photo-consumable-default"
+  run_id: 49348867897
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury,vega): support 20 home templates and app-scoped defaults"
+  message: "test(mercury): verify consumable defaults through PostgreSQL runtime endpoints"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:30:55Z"
+  created_at: "2026-12-14T17:32:14Z"
