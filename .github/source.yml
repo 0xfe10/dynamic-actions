@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "74f6bbf5b4fb1b7d99365769f994d52e71f5f50f"
+  sha: "04269e5e8cc1322f7f8353937aa17de3cc6eeb29"
   ref_type: "branch"
-  ref_name: "fix/photo-template-filter"
-  run_id: 49356761229
+  ref_name: "main"
+  run_id: 49358832264
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(catalog): preserve active stock and synchronize collage history"
+  message: "feat(editor): load more templates automatically on scroll (#1038)\n\nCloses #1035"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T18:10:16Z"
+  created_at: "2026-12-14T18:20:09Z"
