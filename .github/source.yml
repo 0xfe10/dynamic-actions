@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2a52962410379c80199431b745bd48926bcd8ceb"
+  sha: "cdf40a569ff73f91aa8a00ccf10b9bea014bc6a6"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49240530843
+  ref_name: "ao/lucid-profile-auth/adapt-lanhu"
+  run_id: 49240584420
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add LucidImageCutPrintPresentation for IMAGE_CUT_PRINT (#1015)"
+  message: "feat(lucid): align profile and auth with Lanhu and share calling codes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T08:03:37Z"
+  created_at: "2026-12-14T08:04:28Z"
