@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8d13b7f2e1be46dbeb3cc6a737aae9faa3c32f8d"
+  sha: "2a15b2670e95437c9c349970dd8cbcef6cd7e3fb"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49360112787
+  run_id: 49360863327
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): recover automatic cutout from incompatible WebGPU execution (#950)\n\nCloses prtmax/orion#1032"
+  message: "feat(mercury): expose the preferred consumable per paper type (#946)\n\nSelect defaults before filtering, preserve them across merging and material-code scans, and pin the corresponding Orion runtime client. Supports prtmax/orion#1029."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T18:26:23Z"
+  created_at: "2026-12-14T18:30:05Z"
