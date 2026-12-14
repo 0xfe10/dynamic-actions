@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8b87b6b5ccbe8a0ee77d67c470135b51fc3c8c52"
+  sha: "aab5b40bec35d643fc71e04eefdd03508dda0a1e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49312387828
+  ref_name: "fix/rgb-device-details-and-maintenance"
+  run_id: 49316229648
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): align device row actions, neutral discovery icon, and compact retry (#1022)"
+  message: "fix(rgb,lucid): decode binary RGB details and wire cleaning and auto-off"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T14:43:40Z"
+  created_at: "2026-12-14T15:01:51Z"
