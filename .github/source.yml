@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fa62b4f474a197bf77000b986b8f3c82503985ed"
+  sha: "b685853c73d87ba8f1307a4a7211aac50dcda4f5"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49244748689
+  ref_name: "fix/mercury-template-upgrade"
+  run_id: 49255607287
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin Lucid IMAGE_CUT_PRINT and latest main (#1015-#1016) (#942)"
+  message: "fix(mercury): preserve existing templates through the photo migration"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T08:30:30Z"
+  created_at: "2026-12-14T09:35:05Z"
