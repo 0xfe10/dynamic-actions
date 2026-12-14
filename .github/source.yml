@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "a792c9828b39ac7c2bb76691e1cc041d10f7a1e0"
+  sha: "06a0cbefdfcc8f5dcddcd2559d0bd2effd8c6caa"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49194298513
+  ref_name: "ao/coloton/psdk-fruit-coloton"
+  run_id: 49213407881
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(bluetooth-classic): disconnect previous device before opening new connection (#138)"
+  message: "feat(coloton): implement standalone photo-printer protocol package\n\nAdd standalone pure-Dart package dart/fruits/coloton (psdk_fruit_coloton)\nimplementing Photo-Printer Protocol v0.0.1 with strict 3-layer separation:\n- lib/src/protocol/: pure synchronous zero-I/O codec, parser, CRC32, TLV,\n  chunker, wire models, configurable clarification knobs, and state machine\n- lib/src/pipeline/: ColorCoreEngine-backed Y/M/C/O/S plane encoder and\n  pluggable compression offloaded off the UI thread (encode before feed)\n- lib/src/session/ & lib/src/driver/: async session over psdk_device_adapter,\n  multi-layer job executor, OTA executor, ColotonPrinter facade, and\n  ColotonPrinterDriver registered under CloudPrinterFamily.coloton\n\nInclude language-agnostic golden test vectors under test_vectors/coloton/\nand unit tests covering protocol, pipeline, session, active reports,\nblocking fault abort, OTA, and driver flows.\n\nRefs #140"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T01:50:16Z"
+  created_at: "2026-12-14T04:36:08Z"
