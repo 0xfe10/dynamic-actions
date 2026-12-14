@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c814933a29b084689c8fd0ce11e77255e3040ae5"
+  sha: "618594da14353cb2fab7c1f3305cb17a1e3015d0"
   ref_type: "branch"
-  ref_name: "feat/pin-home-template"
-  run_id: 49349469177
+  ref_name: "main"
+  run_id: 49351561635
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): keep the applied Home template selected across catalog pages"
+  message: "feat(lucid): resolve photo paper from printer capabilities and adopted consumables (#1031)\n\n* feat(lucid): resolve photo paper from adopted printer capabilities and media\n\n* feat(lucid): honor Mercury stock defaults and share catalog verification\n\n* test(lucid): wait for the preview paper strip to receive taps\n\n* fix(lucid): follow live paper changes and validate sheets without IDs\n\n* fix(lucid): retain picked photos until catalog and overrides resolve\n\n* test(lucid): verify edited photos survive paper changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:35:08Z"
+  created_at: "2026-12-14T17:45:36Z"
