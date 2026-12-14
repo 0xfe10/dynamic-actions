@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "77b75343d93dc8f808326d34f7c15481cab8e78d"
+  sha: "fdeeef02a162e0043700f5b1dfdcbae5034f2432"
   ref_type: "branch"
   ref_name: "fix/template-workbench-1513"
-  run_id: 49198348534
+  run_id: 49199315717
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative): recover expired template uploads and explain resource conflicts"
+  message: "fix(mercury): separate stage expiry title from internal error"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T02:26:07Z"
+  created_at: "2026-12-14T02:34:35Z"
