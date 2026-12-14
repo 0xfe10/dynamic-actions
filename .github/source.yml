@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d75b687ee3fab118124e121c6516a50d3411e141"
+  sha: "a792c9828b39ac7c2bb76691e1cc041d10f7a1e0"
   ref_type: "branch"
-  ref_name: "fix/classic-connect-cleanup"
-  run_id: 49193568096
+  ref_name: "main"
+  run_id: 49194298513
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(bluetooth-classic): disconnect previous device before opening new connection"
+  message: "fix(bluetooth-classic): disconnect previous device before opening new connection (#138)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T01:43:33Z"
+  created_at: "2026-12-14T01:50:16Z"
