@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cdf40a569ff73f91aa8a00ccf10b9bea014bc6a6"
+  sha: "ba85b15bda66692216a67c4caa983b3236756467"
   ref_type: "branch"
-  ref_name: "ao/lucid-profile-auth/adapt-lanhu"
-  run_id: 49240584420
+  ref_name: "main"
+  run_id: 49242020826
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): align profile and auth with Lanhu and share calling codes"
+  message: "feat(printer): support H20 RGB Bluetooth printing in Lucid (#1014)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T08:04:28Z"
+  created_at: "2026-12-14T08:13:22Z"
