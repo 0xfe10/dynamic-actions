@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6839680f45d6b4de696d0fc0a3b1b7a995eb709f"
+  sha: "2a52962410379c80199431b745bd48926bcd8ceb"
   ref_type: "branch"
-  ref_name: "feat/lucid-image-cut-print"
-  run_id: 49240471413
+  ref_name: "main"
+  run_id: 49240530843
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add LucidImageCutPrintPresentation for IMAGE_CUT_PRINT"
+  message: "feat(lucid): add LucidImageCutPrintPresentation for IMAGE_CUT_PRINT (#1015)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T08:03:17Z"
+  created_at: "2026-12-14T08:03:37Z"
