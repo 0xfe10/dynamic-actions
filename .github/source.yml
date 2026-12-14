@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "cd7f6d6bb815f91f49f67ca086cbab0c5aaf34d7"
+  sha: "86915a1ff5d64b8bd774a47bae53719ebc1868d7"
   ref_type: "branch"
   ref_name: "fix/cosmos-944"
-  run_id: 49320762185
+  run_id: 49323158804
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): vary cached printer catalogs by requested language"
+  message: "test(mercury): verify localized printer catalog cache revalidation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T15:23:20Z"
+  created_at: "2026-12-14T15:33:36Z"
