@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "484a289de2f79b2f1e0b69a93e86057565eada67"
+  sha: "878efee0ca8e781461b374ecdad87d5d48b6f1b2"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49261532479
+  ref_name: "fix/cosmos-944"
+  run_id: 49316456116
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): preserve existing templates through the photo migration (#943)"
+  message: "fix(mercury): allow guest printer catalog refresh and cache runtime language packs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T10:07:52Z"
+  created_at: "2026-12-14T15:03:23Z"
