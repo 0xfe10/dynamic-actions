@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ae99be64853b6eb31396cbfea5b06b2be942d71e"
+  sha: "5e3822fe2b3d1c9980f82f684d3f0881d385ab00"
   ref_type: "branch"
-  ref_name: "feat/photo-consumable-default"
-  run_id: 49352034554
+  ref_name: "fix/mercury-vega-printer-targeting"
+  run_id: 49352446895
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin the merged photo paper runtime client"
+  message: "fix(vega): validate paper acknowledgements and separate exported canvas size"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:48:00Z"
+  created_at: "2026-12-14T17:50:10Z"
