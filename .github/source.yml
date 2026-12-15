@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9e9f14a6160e807b8b3d3c213d94861dbf99e4e3"
+  sha: "797316782fca8b43f09976e0e84b0694740f419b"
   ref_type: "branch"
-  ref_name: "fix/ios-allblue-interactive-net"
-  run_id: 49585963792
+  ref_name: "fix/template-launch-perf-and-paper-fallback"
+  run_id: 49587058585
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): bump psdk to 2490e208 and allblue to 0.4.2"
+  message: "fix(templates): exempt templates from empty paper gate and speed up launch\n\n- Exempt template launches in LucidImagePrintPage from paperEmptyCompatible when no compatible paper is resolved, deriving initial canvas size from template paper/schema dimensions.\n- Cache TemplatePlazaCubit.loadItemDetail by scope, item, version, capabilities, and surface, updating cached favorites and clearing on scope changes.\n- Pass RemoteMediaCache through EditorCreativeCatalog to NativeTemplateCatalog for in-editor template switches and photo picker downloads.\n- Carry widthMm/heightMm on NativeTemplateEntry from background isolate decoding to avoid redundant UI-thread jsonDecode on photoCanvas opens.\n- Parallelize InteractiveImageNode/TextNode init in EditorColorJigsawLogic.onReady and seed initial history directly from importJson.\n- Show a non-blocking loading indicator on LucidHomePage while opening a template."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T16:12:02Z"
+  created_at: "2026-12-15T16:17:20Z"
