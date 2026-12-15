@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5d73fff2ad9f8b684e17f3871332abf5291f7a34"
+  sha: "a295739327dd103fbcc6677286485dc844449a21"
   ref_type: "branch"
-  ref_name: "fix/stable-device-discovery-order"
-  run_id: 49538449021
+  ref_name: "main"
+  run_id: 49539661013
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device_management): preserve first-seen order during device discovery"
+  message: "fix(device_management): preserve first-seen order during device discovery (#1069)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T12:20:00Z"
+  created_at: "2026-12-15T12:26:45Z"
