@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e848a478b8809a0f24d4b245e94be1a456ce088b"
+  sha: "89284e94675df05f5f409fdf63e7eceae2102843"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49370198645
+  run_id: 49435544714
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): adopt tenant templates and entitled resources by region (#953)\n\nCloses #948"
+  message: "feat(mercury,vega): support 20 home templates and app-scoped defaults (#952)\n\nCloses #947"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T19:15:43Z"
+  created_at: "2026-12-15T01:08:54Z"
