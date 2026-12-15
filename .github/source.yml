@@ -3,15 +3,15 @@ source:
   repository: "prtmax/moar"
   repository_id: 1477268867
   sha: "12088f03408276376005cff8e66840c38c2b969c"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49437562782
+  ref_type: "tag"
+  ref_name: "v0.13.4"
+  run_id: 49437762081
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(visitor): request WGS84 locations in WeChat and fall back on address search failures"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T01:22:03Z"
+  created_at: "2026-12-15T01:23:23Z"
