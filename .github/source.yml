@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "462d56cad6c58b9c39c7b891610e1bc6a45110f2"
-  ref_type: "tag"
-  ref_name: "v0.13.1"
-  run_id: 49245831748
+  sha: "8b1b06b0829fd8095e00ad8c423b0bcbdbabb69e"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 49427351594
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): set minimum account password length to 8 characters"
+  message: "feat(visitor): add site picker and test printing, improve WeChat notification diagnostics"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-14T08:37:16Z"
+  created_at: "2026-12-15T00:15:39Z"
