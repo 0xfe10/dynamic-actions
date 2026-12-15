@@ -3,15 +3,15 @@ source:
   repository: "prtmax/moar"
   repository_id: 1477268867
   sha: "99d1d6c143f1f21b5503b2dddb8186b8ef1e0031"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49430600146
+  ref_type: "tag"
+  ref_name: "v0.13.3"
+  run_id: 49430773645
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(visitor): normalize WeChat template text and identify rejected fields safely"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T00:36:38Z"
+  created_at: "2026-12-15T00:37:46Z"
