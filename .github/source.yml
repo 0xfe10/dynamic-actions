@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ac0510144646d069f7bfe3762d0dee8ee18a7156"
+  sha: "47e4e8f68e6165aa9cac2030db236059e9431bbd"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49492409310
+  run_id: 49494148066
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): add Coloton emptyChunk overcoat, 512B RFCOMM backpressure, and RGB ejectPaper (#1058)"
+  message: "fix(ios): declare HotspotConfiguration and wifi-info entitlements (#1059)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T07:55:56Z"
+  created_at: "2026-12-15T08:07:14Z"
