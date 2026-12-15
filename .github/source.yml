@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d69e138e5fe0732f455bcbdcb8f742634558f62b"
+  sha: "9f2d4cb6c353512c84791003a34fe9add1fa8403"
   ref_type: "branch"
-  ref_name: "lxw03"
-  run_id: 49510852725
+  ref_name: "main"
+  run_id: 49511543601
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u62a0\u56fe 6"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(wifi): infer SoftAP gateway IP from local IPv4 subnet on iOS (#1066)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T09:44:33Z"
+  created_at: "2026-12-15T09:48:54Z"
