@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "372a42152ed6e48bdc94d600000f4f463711570b"
+  sha: "f722542a2ebf2039fc59eb1932f1083e51b57232"
   ref_type: "branch"
-  ref_name: "feat/coloton-1617"
-  run_id: 49460811288
+  ref_name: "main"
+  run_id: 49460943537
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(devices): group final layer response handling"
+  message: "fix(jigsaw): open Templates from both collage toolbars (#1049)\n\nCloses #1048\nRefs #1036"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T04:10:08Z"
+  created_at: "2026-12-15T04:11:03Z"
