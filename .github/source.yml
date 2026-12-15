@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "74f32644387a1ec403c9921093dc9bcc9e81fa40"
+  sha: "c69941f9a3aa27e9463d168c61fd81b43276f27f"
   ref_type: "branch"
   ref_name: "fix/ios-allblue-interactive-net"
-  run_id: 49602572902
+  run_id: 49605448852
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ios): use system Bonjour destination and iOS colorocket framework path"
+  message: "fix(runtime_api): persist verified ICC profiles for offline SoftAP fallback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T17:27:47Z"
+  created_at: "2026-12-15T17:41:18Z"
