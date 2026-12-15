@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "e2a743a707881f8bc15125573f0363c326b9c9cc"
-  ref_type: "tag"
-  ref_name: "v0.13.10"
-  run_id: 49490220135
+  sha: "d068f79ba3314034ccfb95da9b39c3d49bf0dcf4"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 49495216619
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(visitor): recognize Bluetooth and USB departure scans without a terminator"
+  message: "feat(visitor): configure QR validity and limit single passes to a fixed one-minute rescan window"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T07:41:32Z"
+  created_at: "2026-12-15T08:13:29Z"
