@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "8ef465798c290825676096b0d96866b97c78bc71"
-  ref_type: "tag"
-  ref_name: "v0.13.7"
-  run_id: 49468051913
+  sha: "beb0d376b16515900ec31f9f01af3050877d24cd"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 49474266569
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(visitor): support 180-degree label rotation and keep settings save action visible"
+  message: "feat(visitor): configure TSPL gap, black mark and continuous label stock"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T05:04:47Z"
+  created_at: "2026-12-15T05:50:50Z"
