@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ae7a1bced4540b4eccc8590cde691c348e4b513d"
+  sha: "3206462379ac0d0228c52afaf9524180b07c12ca"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49579470529
+  ref_name: "chore/update-cosmos-961"
+  run_id: 49580087062
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): accept verified legacy ICC storage content types (#1074)\n\n* fix(runtime): accept verified legacy ICC storage content types\n\n* fix(runtime): require a storage signature for generic ICC responses"
+  message: "chore(runtime): regenerate the client for Cosmos signed asset redirects"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T15:47:55Z"
+  created_at: "2026-12-15T15:48:01Z"
