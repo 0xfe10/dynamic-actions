@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "28b9d65527f57bf0aeada9574949c6424d60c9d2"
-  ref_type: "tag"
-  ref_name: "v0.13.6"
-  run_id: 49453132598
+  sha: "8ef465798c290825676096b0d96866b97c78bc71"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 49467879048
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(visitor): enhance label editing and printing, streamline pages and use browser geolocation only"
+  message: "feat(visitor): support 180-degree label rotation and keep settings save action visible"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T03:12:50Z"
+  created_at: "2026-12-15T05:03:36Z"
