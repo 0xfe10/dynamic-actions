@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4842bab9d0df06cd2b9a268d1c7e6d572e218fb6"
+  sha: "1440dab3310c013f25bfca22ea65fd13fb06a62c"
   ref_type: "branch"
-  ref_name: "feat/orion-auth-1623"
-  run_id: 49474991798
+  ref_name: "fix/cp2200-ieee-crc"
+  run_id: 49475707208
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): align sign-in methods and carrier login with the account designs"
+  message: "fix(devices): use IEEE CRC32 seed and zero speed/density for CP2200 Coloton"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T05:56:21Z"
+  created_at: "2026-12-15T06:01:24Z"
