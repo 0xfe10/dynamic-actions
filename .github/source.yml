@@ -3,15 +3,15 @@ source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
   sha: "9b18e51120efc0d56434a6618c3ba0cbb0a7ba20"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49443729921
+  ref_type: "tag"
+  ref_name: "v0.7.65"
+  run_id: 49443812815
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(print): restore centered raster test pages and binding codes with readable sizes"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T02:05:12Z"
+  created_at: "2026-12-15T02:05:43Z"
