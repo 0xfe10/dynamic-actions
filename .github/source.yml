@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0d2b8871f296b64bef416fad732fac74d12733c3"
+  sha: "4842bab9d0df06cd2b9a268d1c7e6d572e218fb6"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49467849870
+  ref_name: "feat/orion-auth-1623"
+  run_id: 49474991798
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): restart template pagination on Retry after a catalog change (#1053)\n\nCloses #1051. Refs #1036."
+  message: "fix(lucid): align sign-in methods and carrier login with the account designs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T05:03:27Z"
+  created_at: "2026-12-15T05:56:21Z"
