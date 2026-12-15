@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "6e98d80188c21193d6acd623baa73a4a6f23db09"
+  sha: "627583216d07c535120c1d93203f16403b16883b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49519955488
+  ref_name: "chore/allblue-042"
+  run_id: 49544169884
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(network): request interactive access for LAN operations (#151)"
+  message: "chore(deps): upgrade transport bindings to 0.4.2"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T10:34:40Z"
+  created_at: "2026-12-15T12:51:50Z"
