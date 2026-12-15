@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ef1efa17737f55ea3e7b7dfbd0d7f8feb3cb29d4"
+  sha: "a2b770b3ed590e260720b4e05e69d85394b65df1"
   ref_type: "branch"
-  ref_name: "feat/home-to-editor-preset-wiring"
-  run_id: 49606905977
+  ref_name: "fix/template-launch-perf-and-paper-fallback"
+  run_id: 49606946152
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(rigel): mock secure storage in document navigation harness"
+  message: "fix(editor): restore post-import baseline snapshot and align cached detail assertions\n\n- Export the post-import, post-init snapshot in EditorColorJigsawLogic.onReady instead of reusing raw importJson, so unmodified reopened drafts match isOld() and exit cleanly on back without triggering the unsaved-changes dialog.\n- Add a regression test covering back navigation on an unmodified imported single-image draft.\n- Update photo_canvas_handoff_test detail request counts to reflect TemplatePlazaCubit.loadItemDetail caching across repeated opens of the same template version."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T17:48:26Z"
+  created_at: "2026-12-15T17:48:27Z"
