@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "64bfee9cd4e50db82519feb400f23f8645260fff"
+  sha: "abd18fd659fa04113fa2b89118354e86f1fbec22"
   ref_type: "branch"
-  ref_name: "feat/home-to-editor-preset-wiring"
-  run_id: 49592802231
+  ref_name: "main"
+  run_id: 49594445676
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): wire Home-to-Editor launch presets and auto-open tool panels"
+  message: "docs(runtime): regenerate conditional SMS captcha descriptions (#1082)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T16:43:13Z"
+  created_at: "2026-12-15T16:50:30Z"
