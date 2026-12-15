@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f9326f2df336a70e716cf97c4e2f015d110ba5c4"
+  sha: "9ef2deb0b01baa23f2e4c5490ee54e74df277094"
   ref_type: "branch"
-  ref_name: "fix/device-icons-and-manual"
-  run_id: 49590513412
+  ref_name: "ao/sms-captcha-3/otp-client"
+  run_id: 49592396205
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device): render backend printer icons and resolve LAN model for support manuals"
+  message: "docs(runtime): regenerate conditional SMS captcha descriptions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T16:32:54Z"
+  created_at: "2026-12-15T16:41:11Z"
