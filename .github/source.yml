@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d3c0f37bec22addedbeb128590753f8be5886922"
+  sha: "336fec39750b9710c63c711640785e342b4f68bb"
   ref_type: "branch"
-  ref_name: "fix/coloton-stale-ack-spin-and-cmy-icc"
-  run_id: 49497073387
+  ref_name: "main"
+  run_id: 49498205317
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(coloton): ignore stale image data ACKs and support CMY destination ICC profiles"
+  message: "fix(coloton): ignore stale image data ACKs and support CMY destination ICC profiles (#149)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T08:24:57Z"
+  created_at: "2026-12-15T08:31:46Z"
