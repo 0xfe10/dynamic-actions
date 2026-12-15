@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a163debd81c780dd6d5d21972120607275ad9039"
+  sha: "c89a49bbe8728e89f56069649004abec8ff35570"
   ref_type: "branch"
-  ref_name: "ao/signed-redirects/fix-stored-downloads"
-  run_id: 49571193768
+  ref_name: "main"
+  run_id: 49572913938
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): mark portrait redirects private as well as non-cacheable"
+  message: "fix(mercury): redirect runtime ICC downloads to signed object storage (#960)\n\nResolve current selectors and access before conditional reads or short-lived signed redirects. Preserve ICC media types on new uploads and test revoked download URLs."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T15:05:41Z"
+  created_at: "2026-12-15T15:13:26Z"
