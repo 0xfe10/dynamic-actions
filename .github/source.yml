@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9c1175f00e6167c09e339f8ec3ffb4c2b699473b"
+  sha: "4a6bd0a11e7e9b524f2e386ce83a56104c22c4bc"
   ref_type: "branch"
-  ref_name: "ao/signed-redirects/fix-stored-downloads"
-  run_id: 49574528877
+  ref_name: "main"
+  run_id: 49578509185
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(mercury): merge main and retain both redirect helpers"
+  message: "fix(mercury): redirect private portraits and release attachments to signed storage URLs (#961)\n\nRequire exact ownership for short-lived portrait redirects. Sign verified release attachments within token and platform expiry limits, including legacy download URLs."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T15:20:41Z"
+  created_at: "2026-12-15T15:39:31Z"
