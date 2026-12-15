@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "59427d50745c17177b3519c894040212aeb5b491"
+  sha: "73ebb5abb1a9a7739c1e79e4c6c0072c4d75dc84"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49545277983
+  ref_name: "fix/sublimation-ble-mtu-chunking"
+  run_id: 49579684024
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): upgrade transport bindings to 0.4.2 (#152)"
+  message: "fix(sublimation): chunk BLE provisioning writes to negotiated ATT MTU"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T12:57:49Z"
+  created_at: "2026-12-15T15:48:05Z"
