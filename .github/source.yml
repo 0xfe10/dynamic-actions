@@ -4,8 +4,8 @@ source:
   repository_id: 1036077198
   sha: "4d5dc1e9c2dbfe4260f3cbfdfbe6d68c30a3ba45"
   ref_type: "tag"
-  ref_name: "v0.7.63"
-  run_id: 49251160925
+  ref_name: "v0.7.64"
+  run_id: 49433563654
   run_attempt: 1
   workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix(print): enlarge diagnostic and binding text on wide label printers"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-14T09:09:39Z"
+  created_at: "2026-12-15T00:55:52Z"
