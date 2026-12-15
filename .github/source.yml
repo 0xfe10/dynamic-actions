@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d9b93ba54960873cb7ee01e5040a6b2b78c1ab37"
+  sha: "a96d69c34bb6b54df6e940b14e74eab8ac9127ee"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49458841602
+  run_id: 49458917082
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(devicecatalog): support the COLOTON command protocol (#957)\n\nPart of https://github.com/prtmax/orion/issues/1044"
+  message: "fix(vega): enable tenant template authoring and app distribution (#956)\n\nCloses #955"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T03:55:20Z"
+  created_at: "2026-12-15T03:56:01Z"
