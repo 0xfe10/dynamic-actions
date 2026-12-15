@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "27e308f0f8b4b5db7f2c6b18beaa6d2606cea7ee"
+  sha: "606e5aa1e22299a6976a0febbadcd3b68d08865d"
   ref_type: "branch"
   ref_name: "feat/coloton-print-reports"
-  run_id: 49449974152
+  run_id: 49451070624
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(coloton): request final print reports and enforce negotiated frame limits"
+  message: "fix(coloton): negotiate direct transfers and cap all job frames"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T02:49:47Z"
+  created_at: "2026-12-15T02:58:09Z"
