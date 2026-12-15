@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "cf68a98ad5f7d79e8e7a84c82575d10d1f9af6e4"
+  sha: "ae4fe654fd1005444206bf014272a3260653918a"
   ref_type: "branch"
-  ref_name: "fix/mercury-vega-printer-targeting"
-  run_id: 49436257662
+  ref_name: "main"
+  run_id: 49441439914
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(mercury): forward paper targets through the shared category fixture"
+  message: "fix(templates): target printers and adopted paper across Vega and Mercury (#954)\n\nCloses #951. Coordinate printer and paper eligibility with the template editor and runtime client."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T01:13:39Z"
+  created_at: "2026-12-15T01:49:28Z"
