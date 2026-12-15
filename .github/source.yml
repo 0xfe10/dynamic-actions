@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cf7cff22203764cf3e7976ed69fee98fcad1ba86"
+  sha: "b47c62895a70703700ff5475573bc6a2c943976e"
   ref_type: "branch"
-  ref_name: "ao/prtmax-1607-fix-jigsaw-json"
-  run_id: 49449679358
+  ref_name: "main"
+  run_id: 49450179642
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): decode integer transform values in photo canvas JSON"
+  message: "fix(lucid,ar_photo): redirect Cloud Space directly to login without sign-in gate (#1045)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T02:47:37Z"
+  created_at: "2026-12-15T02:51:30Z"
