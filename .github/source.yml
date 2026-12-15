@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a96d69c34bb6b54df6e940b14e74eab8ac9127ee"
+  sha: "a5121e1005f1128778cddbd9e144c45e6d66ed15"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49458917082
+  ref_name: "feat/mercury-cmy-icc"
+  run_id: 49496901826
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): enable tenant template authoring and app distribution (#956)\n\nCloses #955"
+  message: "feat(mercury): support CMY ICC color profiles"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T03:56:01Z"
+  created_at: "2026-12-15T08:23:53Z"
