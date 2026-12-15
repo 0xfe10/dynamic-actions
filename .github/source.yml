@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ef4e5ec24518580157dd3687a4a500caaec16aa7"
+  sha: "6bfff2bdd4ed7357a37aebe17774c767d21d15d7"
   ref_type: "branch"
-  ref_name: "feat/orion-auth-1623"
-  run_id: 49476165202
+  ref_name: "main"
+  run_id: 49477204777
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): wait for provider disposal before carrier authorization"
+  message: "fix(lucid): align sign-in and registration with the account designs (#1055)\n\n* fix(lucid): align sign-in methods and carrier login with the account designs\n\n* fix(lucid): wait for provider disposal before carrier authorization"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T06:04:46Z"
+  created_at: "2026-12-15T06:12:11Z"
