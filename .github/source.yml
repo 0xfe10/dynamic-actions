@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c6b56fb60fe22f4c721b5146d4fba68231aca50d"
+  sha: "a35885fcb6014544c6839925c5f9854c0a9bdefd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49500629379
+  ref_name: "fix/ios-z11-softap-post-join-hang"
+  run_id: 49501469891
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(coloton): support CMY ICC profiles and bump psdk to 336fec39 (#1060)"
+  message: "fix(ios): prevent SoftAP post-join hang on iOS printers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T08:46:33Z"
+  created_at: "2026-12-15T08:51:12Z"
