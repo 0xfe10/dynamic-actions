@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6fff19c9fd77929dc8b7a95ec168699762d763e3"
+  sha: "19729ba48b559a77d5b2915bc1ace5640286bbab"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49507611555
+  ref_name: "fix/ios-softap-gateway-ip-inference"
+  run_id: 49509803609
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ios): request when-in-use location permission before SoftAP join (#1065)\n\nEnable PERMISSION_LOCATION_WHENINUSE=1 in permission_handler_apple and request Permission.locationWhenInUse on iOS before WifiHotspot.connect and Local Network discovery so NEHotspotNetwork.fetchCurrent returns the joined SSID."
+  message: "fix(wifi): infer SoftAP gateway IP from local IPv4 subnet on iOS"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T09:26:14Z"
+  created_at: "2026-12-15T09:38:32Z"
