@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "95c248eedd9b735dcb3069f856dde0174c6d324b"
+  sha: "3becfeff83045a9e94c1346cc85691e6fedd5705"
   ref_type: "branch"
-  ref_name: "fix/miniapp-ble-rescan-reset"
-  run_id: 49433886283
+  ref_name: "main"
+  run_id: 49434142879
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(miniapp-ble): reset adapter and release prior scan on repeated discovery"
+  message: "fix(miniapp-ble): reset adapter and release prior scan on repeated discovery (#146)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T00:58:50Z"
+  created_at: "2026-12-15T00:59:51Z"
