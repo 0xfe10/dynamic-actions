@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "5c3a6ef8bf8733b5fc3c0f999585c83ad06e12f7"
-  ref_type: "tag"
-  ref_name: "v0.13.9"
-  run_id: 49483150724
+  sha: "e2a743a707881f8bc15125573f0363c326b9c9cc"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 49487879801
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(visitor): calibrate vertical label offset and post-print paper feed"
+  message: "fix(visitor): recognize Bluetooth and USB departure scans without a terminator"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T06:53:59Z"
+  created_at: "2026-12-15T07:25:49Z"
