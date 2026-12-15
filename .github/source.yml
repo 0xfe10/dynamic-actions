@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a295739327dd103fbcc6677286485dc844449a21"
+  sha: "fbf7158e71ba7e52fbdad2bdf68abf6246bbb458"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49539661013
+  ref_name: "fix/sanitize-softap-ssid-control-chars"
+  run_id: 49557257499
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device_management): preserve first-seen order during device discovery (#1069)"
+  message: "fix(wifi): strip ASCII control characters from SoftAP SSID and password"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T12:26:45Z"
+  created_at: "2026-12-15T13:59:44Z"
