@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "54ca0d7c1b1bb5e00df3960088065bb7402fb6c7"
+  sha: "6fff19c9fd77929dc8b7a95ec168699762d763e3"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49506793456
+  run_id: 49507611555
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(coloton): raise session timeout for dye-sub flow control (#1064)"
+  message: "fix(ios): request when-in-use location permission before SoftAP join (#1065)\n\nEnable PERMISSION_LOCATION_WHENINUSE=1 in permission_handler_apple and request Permission.locationWhenInUse on iOS before WifiHotspot.connect and Local Network discovery so NEHotspotNetwork.fetchCurrent returns the joined SSID."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T09:21:47Z"
+  created_at: "2026-12-15T09:26:14Z"
