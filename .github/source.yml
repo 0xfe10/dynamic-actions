@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3206462379ac0d0228c52afaf9524180b07c12ca"
+  sha: "d4c976fd45ab1e374c332474e8ddb0d0a387259e"
   ref_type: "branch"
-  ref_name: "chore/update-cosmos-961"
-  run_id: 49580087062
+  ref_name: "chenas"
+  run_id: 49584116442
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(runtime): regenerate the client for Cosmos signed asset redirects"
+  message: "fix(test): provide photo categories for editor catalog and pinned selection tests"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T15:48:01Z"
+  created_at: "2026-12-15T16:03:54Z"
