@@ -3,15 +3,15 @@ source:
   repository: "prtmax/moar"
   repository_id: 1477268867
   sha: "e2a743a707881f8bc15125573f0363c326b9c9cc"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49487879801
+  ref_type: "tag"
+  ref_name: "v0.13.10"
+  run_id: 49490220135
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(visitor): recognize Bluetooth and USB departure scans without a terminator"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T07:25:49Z"
+  created_at: "2026-12-15T07:41:32Z"
