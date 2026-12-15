@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "eccb38fe79f966f98edecfa9fad7d8ddddd380c9"
+  sha: "2ffcc0b6e23343191671a30f81fa9a39c9187977"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49477571584
+  ref_name: "fix/cp2200-print-completion-and-direct-print"
+  run_id: 49481571352
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): use IEEE CRC32 seed and zero speed/density for CP2200 Coloton (#1056)"
+  message: "fix(devices,lucid): chunk Coloton RFCOMM writes, complete on normal task end, and start print directly"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T06:14:41Z"
+  created_at: "2026-12-15T06:43:07Z"
