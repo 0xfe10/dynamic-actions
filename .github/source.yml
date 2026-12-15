@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "606e5aa1e22299a6976a0febbadcd3b68d08865d"
+  sha: "65bb5778da1c18e362b89ced9cfcb38ef405d360"
   ref_type: "branch"
-  ref_name: "feat/coloton-print-reports"
-  run_id: 49451070624
+  ref_name: "main"
+  run_id: 49453093053
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(coloton): negotiate direct transfers and cap all job frames"
+  message: "feat(coloton): request final print reports and enforce negotiated frame limits (#147)\n\nImplement Phase 1 of https://github.com/prtmax/orion/issues/1044"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T02:58:09Z"
+  created_at: "2026-12-15T03:12:34Z"
