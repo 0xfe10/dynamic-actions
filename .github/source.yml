@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1e0598a9378882f8564ce466b2231e24f1f8ed5d"
+  sha: "72e711c9c5d80193572cb8ca04f43cc918e8172c"
   ref_type: "branch"
   ref_name: "ao/asset-redirects-2/icc-storage-mime"
-  run_id: 49576155525
+  run_id: 49578613502
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): accept verified legacy ICC storage content types"
+  message: "fix(runtime): require a storage signature for generic ICC responses"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T15:28:05Z"
+  created_at: "2026-12-15T15:39:17Z"
