@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "da32b3d25a07b80d7c4acc1081541540a1b44eb9"
+  sha: "ac0510144646d069f7bfe3762d0dee8ee18a7156"
   ref_type: "branch"
-  ref_name: "fix/ios-hotspot-entitlements"
-  run_id: 49491859249
+  ref_name: "main"
+  run_id: 49492409310
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ios): declare HotspotConfiguration and wifi-info entitlements"
+  message: "fix(devices): add Coloton emptyChunk overcoat, 512B RFCOMM backpressure, and RGB ejectPaper (#1058)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T07:52:18Z"
+  created_at: "2026-12-15T07:55:56Z"
