@@ -3,15 +3,15 @@ source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
   sha: "173f1654a6df332697541f82122de2817c0d7ebc"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49450659565
+  ref_type: "tag"
+  ref_name: "v0.7.66"
+  run_id: 49450734114
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(print): remove paper dimensions from the diagnostic page footer"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T02:54:54Z"
+  created_at: "2026-12-15T02:55:17Z"
