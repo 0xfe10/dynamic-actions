@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f95754dcff90e7b4cd35a5ff02410d5e6d5d2441"
+  sha: "adc4950ac251134722d2c4c9adbddeef0b7eb33b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49447916023
+  ref_name: "fix/lucid-ar-cloud-direct-login"
+  run_id: 49449174759
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid,ar_photo): align AR home, direct login redirect, live in-app camera capture, visibility modal, and batch select to Lanhu UI (#1043)\n\n* fix(lucid,ar_photo): align AR home, login redirect, live capture, visibility modal, and batch select\n\nAlign five Lucid AR Photo screens and interactions with the Lanhu UI specifications:\n- Redirect unauthenticated AR scan actions directly to auth without an intermediate sign-in gate page or redirect loop.\n- Replace the dark capture placeholder with a live in-app camera viewfinder supporting flash toggle, lens flip, 15s countdown/progress ring, and direct recorded-video draft import.\n- Keep the top-right Cloud Space outlined pill visible on AR Home when empty and align the bottom bar order (Scan left, Create right).\n- Replace the print visibility bottom sheet with a centered modal dialog with localized en, zh-Hans, and zh-Hant copy.\n- Update the Cloud Manager batch-select top bar to show a leading close button, selected count title, and Select all / Deselect all toggle.\n\nCloses #1042\n\n* fix(lucid,ar_photo): use semantic theme colors instead of hardcoded literals"
+  message: "fix(lucid,ar_photo): redirect Cloud Space directly to login without sign-in gate"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T02:35:00Z"
+  created_at: "2026-12-15T02:44:18Z"
