@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c69941f9a3aa27e9463d168c61fd81b43276f27f"
+  sha: "32f3d11ada603819360ae913ddf70bedefd05d89"
   ref_type: "branch"
-  ref_name: "fix/ios-allblue-interactive-net"
-  run_id: 49605448852
+  ref_name: "fix/device-icons-and-manual"
+  run_id: 49606879804
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime_api): persist verified ICC profiles for offline SoftAP fallback"
+  message: "fix(device): keep explicit unknown Wi-Fi modelId unmapped and fix format/test"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T17:41:18Z"
+  created_at: "2026-12-15T17:48:16Z"
