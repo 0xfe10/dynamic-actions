@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "223d5bd4648c21bded4cc62f3278cc6d62dc49f7"
+  sha: "95c248eedd9b735dcb3069f856dde0174c6d324b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49343257558
+  ref_name: "fix/miniapp-ble-rescan-reset"
+  run_id: 49433886283
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(color): replace color_core with colorocket ^2.0.4 (#145)"
+  message: "fix(miniapp-ble): reset adapter and release prior scan on repeated discovery"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-14T17:06:46Z"
+  created_at: "2026-12-15T00:58:50Z"
