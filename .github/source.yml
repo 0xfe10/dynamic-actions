@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "797316782fca8b43f09976e0e84b0694740f419b"
+  sha: "5a5cd77b6236a44a32280f48cbb1ea88b6b76a20"
   ref_type: "branch"
-  ref_name: "fix/template-launch-perf-and-paper-fallback"
-  run_id: 49587058585
+  ref_name: "main"
+  run_id: 49587882689
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(templates): exempt templates from empty paper gate and speed up launch\n\n- Exempt template launches in LucidImagePrintPage from paperEmptyCompatible when no compatible paper is resolved, deriving initial canvas size from template paper/schema dimensions.\n- Cache TemplatePlazaCubit.loadItemDetail by scope, item, version, capabilities, and surface, updating cached favorites and clearing on scope changes.\n- Pass RemoteMediaCache through EditorCreativeCatalog to NativeTemplateCatalog for in-editor template switches and photo picker downloads.\n- Carry widthMm/heightMm on NativeTemplateEntry from background isolate decoding to avoid redundant UI-thread jsonDecode on photoCanvas opens.\n- Parallelize InteractiveImageNode/TextNode init in EditorColorJigsawLogic.onReady and seed initial history directly from importJson.\n- Show a non-blocking loading indicator on LucidHomePage while opening a template."
-  authors: ["0xfe10"]
+  message: "fix(editor): improve template selection, favorites and loading feedback, and handle weak ETags (#1067)\n\nPreserve numeric template compatibility and update photo catalog fixtures for category-based browsing."
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-15T16:17:20Z"
+  created_at: "2026-12-15T16:20:36Z"
