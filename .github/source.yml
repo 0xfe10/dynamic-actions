@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7301e648b8886e3dfd4f0f2ebe3438faf1676f3f"
+  sha: "c6b56fb60fe22f4c721b5146d4fba68231aca50d"
   ref_type: "branch"
-  ref_name: "fix/coloton-cmy-icc-and-psdk-149"
-  run_id: 49499543866
+  ref_name: "main"
+  run_id: 49500629379
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(coloton): support CMY ICC profiles and bump psdk to 336fec39"
+  message: "fix(coloton): support CMY ICC profiles and bump psdk to 336fec39 (#1060)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T08:39:49Z"
+  created_at: "2026-12-15T08:46:33Z"
