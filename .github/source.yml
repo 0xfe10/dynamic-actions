@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "042b0f10c33f322ea9c2f7b9d5ce29b667f491cf"
+  sha: "7a3538a6461b50076f6c6e474aa098960ed559e7"
   ref_type: "branch"
-  ref_name: "fix/collage-templates"
-  run_id: 49453105217
+  ref_name: "fix/lucid-auth-lanhu-ui"
+  run_id: 49454006936
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): open templates from both collage toolbars"
+  message: "fix(lucid): align auth screens, dialogs, sheets, and social icons to Lanhu UI"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T03:12:41Z"
+  created_at: "2026-12-15T03:19:22Z"
