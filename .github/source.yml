@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9a26da6b2bbc42c861bbe50440a2073110cb715b"
+  sha: "2a9552a16768821edff427d968a71d08b803aa5e"
   ref_type: "branch"
   ref_name: "ao/sms-captcha-3/sms-captcha"
-  run_id: 49592872688
+  run_id: 49594838144
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin regenerated SMS captcha documentation"
+  message: "chore(orion): pin merged runtime client with editor updates"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T16:44:31Z"
+  created_at: "2026-12-15T16:52:38Z"
