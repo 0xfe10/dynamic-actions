@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a35885fcb6014544c6839925c5f9854c0a9bdefd"
+  sha: "5385eadf8cae5adb76d1935ed08276ba7b54052c"
   ref_type: "branch"
-  ref_name: "fix/ios-z11-softap-post-join-hang"
-  run_id: 49501469891
+  ref_name: "lxw03"
+  run_id: 49501716777
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ios): prevent SoftAP post-join hang on iOS printers"
-  authors: ["0xfe10"]
+  message: "\u62a0\u56fe 5"
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-15T08:51:12Z"
+  created_at: "2026-12-15T08:52:54Z"
