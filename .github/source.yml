@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "21e6a783a54ecfec5c4a72d1aa80635f6d78a84d"
+  sha: "9e9f14a6160e807b8b3d3c213d94861dbf99e4e3"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49583354049
+  ref_name: "fix/ios-allblue-interactive-net"
+  run_id: 49585963792
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(runtime): regenerate the client for Cosmos signed asset redirects (#1076)\n\nRegenerate the runtime client from Cosmos 4a6bd0a11e7e9b524f2e386ce83a56104c22c4bc and document the source revision."
+  message: "chore(deps): bump psdk to 2490e208 and allblue to 0.4.2"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T16:07:11Z"
+  created_at: "2026-12-15T16:12:02Z"
