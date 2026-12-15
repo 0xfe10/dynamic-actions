@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ae4fe654fd1005444206bf014272a3260653918a"
+  sha: "3456cb9595296e2663b39cffe3690ac6cdfd5450"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49441439914
+  ref_name: "fix/tenant-creative-955"
+  run_id: 49449383190
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(templates): target printers and adopted paper across Vega and Mercury (#954)\n\nCloses #951. Coordinate printer and paper eligibility with the template editor and runtime client."
+  message: "fix(vega): enable tenant template authoring and app distribution"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T01:49:28Z"
+  created_at: "2026-12-15T02:45:38Z"
