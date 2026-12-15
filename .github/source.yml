@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "32f3d11ada603819360ae913ddf70bedefd05d89"
+  sha: "ef1efa17737f55ea3e7b7dfbd0d7f8feb3cb29d4"
   ref_type: "branch"
-  ref_name: "fix/device-icons-and-manual"
-  run_id: 49606879804
+  ref_name: "feat/home-to-editor-preset-wiring"
+  run_id: 49606905977
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device): keep explicit unknown Wi-Fi modelId unmapped and fix format/test"
+  message: "test(rigel): mock secure storage in document navigation harness"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T17:48:16Z"
+  created_at: "2026-12-15T17:48:26Z"
