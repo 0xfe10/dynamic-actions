@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "db6cf57f7ef9147ad0f119c75f9d6c3a0b741d92"
+  sha: "78d8406dc2bb040140911541a6e241f7ecaf37e1"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49486421654
+  ref_name: "fix/coloton-readloop-anr-and-overcoat-chunk"
+  run_id: 49486567837
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Delete .gitlab-ci.yml"
+  message: "fix(coloton): stop read loop on transport failure and add emptyChunk overcoat mode"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T07:16:31Z"
+  created_at: "2026-12-15T07:17:27Z"
