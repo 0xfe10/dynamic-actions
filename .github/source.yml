@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "298c03c722efe211fd1c72b22515da6540d9cbfe"
+  sha: "042b0f10c33f322ea9c2f7b9d5ce29b667f491cf"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49450771188
+  ref_name: "fix/collage-templates"
+  run_id: 49453105217
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): decode integer transform values in photo canvas JSON (#1046)"
+  message: "fix(jigsaw): open templates from both collage toolbars"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T02:55:36Z"
+  created_at: "2026-12-15T03:12:41Z"
