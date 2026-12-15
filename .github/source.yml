@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "18a7a87ec8e8e9b024c9742b5d6924090c1efb64"
+  sha: "372a42152ed6e48bdc94d600000f4f463711570b"
   ref_type: "branch"
   ref_name: "feat/coloton-1617"
-  run_id: 49459897062
+  run_id: 49460811288
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(devices): support CP2200 Bluetooth color printing"
+  message: "test(devices): group final layer response handling"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T04:03:28Z"
+  created_at: "2026-12-15T04:10:08Z"
