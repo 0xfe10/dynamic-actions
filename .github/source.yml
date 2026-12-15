@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a5121e1005f1128778cddbd9e144c45e6d66ed15"
+  sha: "25d6a84e782f71cceba19dd9ca6f340ef12e9240"
   ref_type: "branch"
-  ref_name: "feat/mercury-cmy-icc"
-  run_id: 49496901826
+  ref_name: "main"
+  run_id: 49503680585
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): support CMY ICC color profiles"
+  message: "feat(mercury): support CMY ICC color profiles (#959)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T08:23:53Z"
+  created_at: "2026-12-15T09:04:17Z"
