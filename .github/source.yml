@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e491cf6ed06d23386bbf87b55327fdd066bcde1b"
+  sha: "13e3d48f16ac5c73fbb89fe55ad81ee2f5d8edb3"
   ref_type: "branch"
-  ref_name: "ao/asset-redirects-2/mercury-downloads"
-  run_id: 49571883481
+  ref_name: "main"
+  run_id: 49573719586
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(runtime): verify timeout disconnects and profile retries"
+  message: "feat(runtime): support signed storage redirects for profiles and portraits (#1072)\n\n* feat(runtime): support signed storage redirects for profiles and portraits\n\n* fix(runtime): enforce a deadline across direct and redirected downloads\n\n* test(runtime): verify timeout disconnects and profile retries"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T15:08:43Z"
+  created_at: "2026-12-15T15:17:12Z"
