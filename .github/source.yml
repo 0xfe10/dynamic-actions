@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "1a0a60d3bab053e2363a3fc6feb94f434076bc0c"
+  sha: "d3c0f37bec22addedbeb128590753f8be5886922"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49487697414
+  ref_name: "fix/coloton-stale-ack-spin-and-cmy-icc"
+  run_id: 49497073387
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(coloton): stop read loop on transport failure and add emptyChunk overcoat mode (#148)"
+  message: "fix(coloton): ignore stale image data ACKs and support CMY destination ICC profiles"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T07:25:01Z"
+  created_at: "2026-12-15T08:24:57Z"
