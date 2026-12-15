@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5a5cd77b6236a44a32280f48cbb1ea88b6b76a20"
+  sha: "f9326f2df336a70e716cf97c4e2f015d110ba5c4"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49587882689
+  ref_name: "fix/device-icons-and-manual"
+  run_id: 49590513412
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): improve template selection, favorites and loading feedback, and handle weak ETags (#1067)\n\nPreserve numeric template compatibility and update photo catalog fixtures for category-based browsing."
-  authors: ["chenanshun"]
+  message: "fix(device): render backend printer icons and resolve LAN model for support manuals"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T16:20:36Z"
+  created_at: "2026-12-15T16:32:54Z"
