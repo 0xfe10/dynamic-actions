@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "057e1708ad228e962942fff677152e16d88e5edd"
+  sha: "e491cf6ed06d23386bbf87b55327fdd066bcde1b"
   ref_type: "branch"
   ref_name: "ao/asset-redirects-2/mercury-downloads"
-  run_id: 49570775486
+  run_id: 49571883481
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime): enforce a deadline across direct and redirected downloads"
+  message: "test(runtime): verify timeout disconnects and profile retries"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-15T15:03:48Z"
+  created_at: "2026-12-15T15:08:43Z"
