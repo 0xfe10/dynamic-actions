@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "05d00fa44ca541aa8bcd9c229d017a977d586204"
+  sha: "82d900a6612001c671b112e051e51708d5c53815"
   ref_type: "branch"
-  ref_name: "fix/filter-switch-cache"
-  run_id: 49702890683
+  ref_name: "fix/lucid-import-1671"
+  run_id: 49704820012
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(rigel_platform): use canonical public Mercury asset URL in detail snapshot test"
+  message: "fix(lucid): remove unused resources import from device list"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T02:36:05Z"
+  created_at: "2026-12-16T02:49:48Z"
