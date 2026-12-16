@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "45d34ad88415f71dbef8b911a3d375482c48939d"
+  sha: "4cc1dca93806a3688eef4b3aacec115508f1fdb4"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49725280599
+  ref_name: "ao/vega-templates/fix-photo-publish"
+  run_id: 49738734770
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(consumables): preview exterior paper margins and tear-off edges (#965)\n\nAdd forward-only migration 00257 and separate preview-only exterior margins from inward layout margins. Expose the fields through the admin and runtime contracts, update generated clients, and support editing and preview in Vega."
+  message: "fix(creative): publish app photo templates with eligible resources and load editor fonts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T05:18:20Z"
+  created_at: "2026-12-16T06:53:16Z"
