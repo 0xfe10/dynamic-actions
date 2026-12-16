@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "79f8174f554763db3d3cd69ff9aa9f663b435e54"
+  sha: "e9cb6e69d985330a5eb3df7f995b88ffd282ad46"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49854991864
+  ref_name: "fix/reset-print-sheet-reveal"
+  run_id: 49855124887
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add VPN/proxy hint on router LAN discovery and connect failures (#1113)"
+  message: "fix(lucid): reset dye layer reveals when the print sheet changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T17:08:02Z"
+  created_at: "2026-12-16T17:08:35Z"
