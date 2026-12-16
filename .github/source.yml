@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "710e92fd098e809f666d61cb27285d7c35fb1ccf"
+  sha: "1afcd4aa470d7419879ae7064ff499fdf5a3a740"
   ref_type: "branch"
-  ref_name: "ao/vega-templates/fix-web-fonts"
-  run_id: 49750593938
+  ref_name: "main"
+  run_id: 49750824869
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): pin editor with web font registration fix"
+  message: "fix(vega): pin editor with web font registration fix (#967)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T08:11:11Z"
+  created_at: "2026-12-16T08:12:08Z"
