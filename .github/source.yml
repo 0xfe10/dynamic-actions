@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2dc4e71c875a3d03a60012ae015ed0969b021131"
+  sha: "3e7ded8600979e6181874d75a2be4378866d1b47"
   ref_type: "branch"
-  ref_name: "fix/reset-print-sheet-reveal"
-  run_id: 49863248190
+  ref_name: "feat/queued-preview-1696"
+  run_id: 49864203464
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(lucid): merge main after the print progress and preview updates"
+  message: "feat(lucid): preview queued sheets while printing"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T17:46:11Z"
+  created_at: "2026-12-16T17:50:48Z"
