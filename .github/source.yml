@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c4f07ed5045ac4c72339ca03f16418ecbde871ce"
+  sha: "643a309dbbf374b4149c045ca73b6159f441a412"
   ref_type: "branch"
-  ref_name: "chore/runtime-payload-1668"
-  run_id: 49701973336
+  ref_name: "feat/ios-swipe-back"
+  run_id: 49702715816
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(runtime-api): sync creative item payload support"
+  message: "fix(lucid): remove unused resources import in device list page"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T02:29:44Z"
+  created_at: "2026-12-16T02:34:49Z"
