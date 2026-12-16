@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ce01c990b455a21f3f80612f61419d69ba81f8ca"
+  sha: "bcee597c576d07f4253d8c0962185123caf0c4b7"
   ref_type: "branch"
-  ref_name: "feat/multipage-print-preview-deck"
-  run_id: 49851166256
+  ref_name: "feat/h20-paper-feed-animation"
+  run_id: 49854623430
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(image-cut): unify LucidImageCutPreviewPage with LucidPrintPreviewPage"
+  message: "fix(lucid): verify H20 paper feed instead of removed percentage"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T16:50:16Z"
+  created_at: "2026-12-16T17:06:26Z"
