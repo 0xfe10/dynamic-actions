@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d5bf68d2955e7f7108e6f39e39b8fcc7d422d1d8"
+  sha: "14c8fb5bb3c0e0f6890e02b18e6ed7372db66750"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49686625690
+  run_id: 49686682480
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): polish auth consent spacing, register copy, and carrier one-tap entry (#1075)"
+  message: "fix(ios): open ALLBlue local network sockets and discovery interactively (#1073)\n\n* fix(ios): open ALLBlue local network sockets and discovery interactively\n\n* chore(deps): bump psdk to 2490e208 and allblue to 0.4.2\n\n* fix(ios): use system Bonjour destination and iOS colorocket framework path\n\n* fix(runtime_api): persist verified ICC profiles for offline SoftAP fallback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T00:47:05Z"
+  created_at: "2026-12-16T00:47:27Z"
