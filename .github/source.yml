@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "90694bc3a0acd5980b4c6ab932ea79a4c9b44099"
+  sha: "cef6a76ecb949ca82c9b2d45746e8f1dde4fabfe"
   ref_type: "branch"
-  ref_name: "feat/ios-swipe-back"
-  run_id: 49700323044
+  ref_name: "fix/filter-switch-cache"
+  run_id: 49700991822
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(navigation): enable native iOS/macOS interactive swipe-back transitions"
+  message: "feat(editor): unify creative detail caching, disk persistence, includePayload, and non-blocking panels"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T02:18:56Z"
+  created_at: "2026-12-16T02:23:07Z"
