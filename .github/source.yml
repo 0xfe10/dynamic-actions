@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4fd075fd648d504fdf0990babbb5e59d42f73f7d"
+  sha: "02d2b5760d413e66e2406ec8b003f1a493c75ce5"
   ref_type: "branch"
-  ref_name: "fix/hide-home-left-rail"
-  run_id: 49722184231
+  ref_name: "main"
+  run_id: 49726334120
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid-home): disable left scroll spy indicator by default"
+  message: "fix(lucid-home): disable left scroll spy indicator by default (#1093)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T04:56:25Z"
+  created_at: "2026-12-16T05:25:55Z"
