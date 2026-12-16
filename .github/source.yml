@@ -3,15 +3,15 @@ source:
   repository: "prtmax/openapps"
   repository_id: 1026076912
   sha: "6d686854df133069bf8de2f1daf0d0e5778a85e7"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49762369460
+  ref_type: "tag"
+  ref_name: "v0.7.76"
+  run_id: 49762540869
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "docs(ota): specify HPatchLite upgrades and delta type selection"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-16T09:18:50Z"
+  created_at: "2026-12-16T09:19:38Z"
