@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d868ca5b965b688faf0086030c80e41c98f69950"
+  sha: "2c41d50b99b1d0310741719342486713e09d71b8"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49714499162
+  run_id: 49714547534
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(navigation): enable native iOS/macOS interactive swipe-back transitions (#1086)\n\n* feat(navigation): enable native iOS/macOS interactive swipe-back transitions\n\n* fix(lucid): remove unused resources import in device list page"
+  message: "fix(rigel): use the launcher icon until splash assets are generated (#1092)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T03:59:35Z"
+  created_at: "2026-12-16T04:00:04Z"
