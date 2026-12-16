@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a742ec26e3972acbd184dc2a1fdb8d9e41b32d1e"
+  sha: "b63ebbed649f78a70bee2ebb15c2ded33d1968fb"
   ref_type: "branch"
-  ref_name: "fix/template-launch-perf-and-paper-fallback"
-  run_id: 49686934923
+  ref_name: "main"
+  run_id: 49689113689
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(editor): align onReady baseline snapshot assertion in native_template_entry_test"
+  message: "fix(templates): exempt templates from empty paper gate and speed up launch (#1078)\n\n* fix(templates): exempt templates from empty paper gate and speed up launch\n\n- Exempt template launches in LucidImagePrintPage from paperEmptyCompatible when no compatible paper is resolved, deriving initial canvas size from template paper/schema dimensions.\n- Cache TemplatePlazaCubit.loadItemDetail by scope, item, version, capabilities, and surface, updating cached favorites and clearing on scope changes.\n- Pass RemoteMediaCache through EditorCreativeCatalog to NativeTemplateCatalog for in-editor template switches and photo picker downloads.\n- Carry widthMm/heightMm on NativeTemplateEntry from background isolate decoding to avoid redundant UI-thread jsonDecode on photoCanvas opens.\n- Parallelize InteractiveImageNode/TextNode init in EditorColorJigsawLogic.onReady and seed initial history directly from importJson.\n- Show a non-blocking loading indicator on LucidHomePage while opening a template.\n\n* fix(editor): restore post-import baseline snapshot and align cached detail assertions\n\n- Export the post-import, post-init snapshot in EditorColorJigsawLogic.onReady instead of reusing raw importJson, so unmodified reopened drafts match isOld() and exit cleanly on back without triggering the unsaved-changes dialog.\n- Add a regression test covering back navigation on an unmodified imported single-image draft.\n- Update photo_canvas_handoff_test detail request counts to reflect TemplatePlazaCubit.loadItemDetail caching across repeated opens of the same template version.\n\n* test(editor): align onReady baseline snapshot assertion in native_template_entry_test"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T00:49:45Z"
+  created_at: "2026-12-16T01:03:03Z"
