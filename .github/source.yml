@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "82d900a6612001c671b112e051e51708d5c53815"
+  sha: "dbe76bf09b9c7bcfe1f049fc29fce0e2076018ee"
   ref_type: "branch"
-  ref_name: "fix/lucid-import-1671"
-  run_id: 49704820012
+  ref_name: "main"
+  run_id: 49707203262
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): remove unused resources import from device list"
+  message: "fix(lucid): remove unused resources import from device list (#1088)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T02:49:48Z"
+  created_at: "2026-12-16T03:06:58Z"
