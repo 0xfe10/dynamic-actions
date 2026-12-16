@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "4915221cec7996bd514387ebbe1efde839bca6f3"
+  sha: "56fcfe73cb951ed037347251c10e8b996239d719"
   ref_type: "branch"
   ref_name: "ao/paper-margins/exterior-margins"
-  run_id: 49715084271
+  run_id: 49719867731
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin generated consumable client and Android resource fix"
+  message: "fix(openapi): isolate exterior margin baselines from unrelated changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T04:03:45Z"
+  created_at: "2026-12-16T04:38:41Z"
