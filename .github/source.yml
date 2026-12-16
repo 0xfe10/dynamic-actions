@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/openapps"
   repository_id: 1026076912
-  sha: "8bb64543e67c77ccc0025a3e2e835d51afd15dc8"
-  ref_type: "tag"
-  ref_name: "v0.7.75"
-  run_id: 49207493945
+  sha: "6d686854df133069bf8de2f1daf0d0e5778a85e7"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 49762369460
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Redirect Q3MAX operation video to English tutorial"
-  authors: ["fang-weiqiang"]
+  message: "docs(ota): specify HPatchLite upgrades and delta type selection"
+  authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-14T03:45:29Z"
+  created_at: "2026-12-16T09:18:50Z"
