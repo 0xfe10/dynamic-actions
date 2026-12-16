@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e6fe3298683f75a313aeef0267ca986d47dcd584"
+  sha: "ecce1c65e36faca552c996fb89595dca883b2b5b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49868477346
+  run_id: 49870610136
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): preview queued sheets while printing (#1119)"
+  message: "fix(lucid): reset dye layer reveals when the print sheet changes (#1118)\n\nClear both layer identities on a sheet change so a skipped preparation frame cannot carry the previous reveal into the next page. Cover four consecutive sheets in a widget test."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T18:11:32Z"
+  created_at: "2026-12-16T18:21:23Z"
