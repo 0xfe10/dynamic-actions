@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d31579401b6878e3852ddc0c9bbed7c7f179d430"
+  sha: "2e55091bf6a91b288aad072e17b1536c5adf9aa0"
   ref_type: "branch"
-  ref_name: "codex/editor-import-and-tool-selection"
-  run_id: 49792300362
+  ref_name: "main"
+  run_id: 49793775466
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): apply single-photo templates to the current image"
+  message: "fix(editor): apply single-photo templates to the current image (#1105)"
   authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-16T12:04:54Z"
+  created_at: "2026-12-16T12:13:01Z"
