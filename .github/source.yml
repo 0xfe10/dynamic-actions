@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "49730d94e954d8f296f2f6d1db6a097ccff2cbed"
+  sha: "20ee6683703b925d7268ee4c73e6e6eb9d51c697"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49785881090
+  ref_name: "fix/ios-ble-coloton"
+  run_id: 49786277881
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel_platform): wire CP2200 hardware layer progress and Z11 monotonic progress (#1099)\n\n* fix(rigel_platform): disable CP2200 flow control and make Z11 progress monotonic\n\n* fix(rigel_platform): wire CP2200 hardware layer progress via psdk ce6972ee\n\n* fix(rigel_platform): lower Coloton command timeout to 8s and maxRetries to 2"
+  message: "fix(ble): disable BLE state polling storm and fix iOS Coloton BLE printing\n\n- Use BLEBluetooth.scoped(..., enableStatePolling: false) for the native BLE\n  provider so PSDK does not poll ALLBlueBle.adapterState() every 100 ms, which\n  triggered ~10-12x/sec CBCentralManager check-in/check-out XPC storms with\n  bluetoothd and tccd on iOS. Adapter state and link-loss events are already\n  observed via AllBlueBleGattAdapter streams.\n- Pass iOS Colorocket framework path (colorocket.framework/colorocket) in\n  PsdkColotonAdapter.bind() so ColotonImagePipeline can load Colorocket on iOS\n  instead of failing before sending any GATT frames.\n- Use transport-aware Coloton write chunk sizing: keep 4 KB for Classic BT\n  RFCOMM and use 512 bytes for BLE GATT so single writes stay well within the\n  4 s BLE write-stall timeout."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T11:27:55Z"
+  created_at: "2026-12-16T11:30:15Z"
