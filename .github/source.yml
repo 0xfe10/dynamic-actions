@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b34f8f82e8e94f8f0e4fc03f134e676b69c9a9cc"
+  sha: "bc2ec895747151d7d212e5d38584ae300df4f3b5"
   ref_type: "branch"
-  ref_name: "feat/lucid-motion-assets"
-  run_id: 49759726677
+  ref_name: "main"
+  run_id: 49760570706
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): integrate bundled Lottie UI motion assets"
+  message: "perf(coloton): increase Classic BT RFCOMM write chunk size to 4 KB (#1102)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T09:05:11Z"
+  created_at: "2026-12-16T09:09:09Z"
