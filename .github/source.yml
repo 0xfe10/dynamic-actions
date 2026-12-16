@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "018b654e1a10d489557055131af2965f4b6fd47c"
+  sha: "a9b334c1b7af5b721b75d5b7ec6ffca2b36fb253"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49841060136
+  ref_name: "fix/discovery-connecting-button"
+  run_id: 49843362330
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print-progress): add 3-tier timing and dye-sublimation animation polish (#1110)\n\n* feat(print-progress): add 3-tier timing and dye-sublimation animation polish\n\n* fix(lucid): use theme paperSurface for dye-sub reveal shader mask"
+  message: "fix(lucid): fix disabled tonal button foreground and add inline connecting spinner"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T16:04:38Z"
+  created_at: "2026-12-16T16:14:50Z"
