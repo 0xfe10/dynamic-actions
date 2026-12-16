@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d8364c844eda793f583cda7641f9b859cfa46bbd"
+  sha: "05d00fa44ca541aa8bcd9c229d017a977d586204"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49702822423
+  ref_name: "fix/filter-switch-cache"
+  run_id: 49702890683
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(runtime-api): sync creative item payload support (#1087)"
+  message: "test(rigel_platform): use canonical public Mercury asset URL in detail snapshot test"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T02:35:27Z"
+  created_at: "2026-12-16T02:36:05Z"
