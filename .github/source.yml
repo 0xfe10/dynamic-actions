@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7443c8a187435d6e1d56e0a3956d75c043e2e2e4"
+  sha: "1141ee80e85043ea0e341175ee4704ff730bc288"
   ref_type: "branch"
-  ref_name: "lxw03"
-  run_id: 49691462948
+  ref_name: "main"
+  run_id: 49692391338
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): align browser tests with cutout region editing and format settings row"
-  authors: ["0xfe10"]
+  message: "feat(editor): update image cutout editing, Lucid rows, and Rigel launcher assets (#1083)\n\n## Summary\n\n- Separate cutout preview, region editing, and background and outline adjustments. Move undo and redo controls into region editing and let users confirm or discard region changes before saving.\n- Use a shared chevron widget in Lucid personal center, account, settings, feedback, and device screens.\n- Add localized cutout actions and completion labels in English, Simplified Chinese, and Traditional Chinese.\n- Refresh the Rigel launcher icons and point the launch screen to the generated splash image.\n\n## Tests\n\nUpdate editor, navigation, localization, and browser tests to cover the revised cutout controls and confirmation flow."
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-16T01:18:12Z"
+  created_at: "2026-12-16T01:24:17Z"
