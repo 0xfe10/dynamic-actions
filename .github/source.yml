@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3e7ded8600979e6181874d75a2be4378866d1b47"
+  sha: "e6fe3298683f75a313aeef0267ca986d47dcd584"
   ref_type: "branch"
-  ref_name: "feat/queued-preview-1696"
-  run_id: 49864203464
+  ref_name: "main"
+  run_id: 49868477346
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): preview queued sheets while printing"
+  message: "feat(lucid): preview queued sheets while printing (#1119)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T17:50:48Z"
+  created_at: "2026-12-16T18:11:32Z"
