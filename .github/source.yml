@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "d00083fcb0624354ee12fd02b516dd85fe24adfb"
-  ref_type: "tag"
-  ref_name: "v0.13.14"
-  run_id: 49706841802
+  sha: "16dc8d6019ac1f4e78d7fec1a55a8b8063733169"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 49708121395
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(visitor): show QR clearance conflicts and move text outside the reserved area"
+  message: "fix(web): prevent missing static assets from becoming immutable CDN errors"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-16T03:04:30Z"
+  created_at: "2026-12-16T03:13:22Z"
