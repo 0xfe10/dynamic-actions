@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0cd207e89df8beb562b736506c78118d6f3028fb"
+  sha: "49730d94e954d8f296f2f6d1db6a097ccff2cbed"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49785145787
+  run_id: 49785881090
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime-api): fall back to device-model ICC on consumable 400/404 and log ICC failures (#1101)\n\n* fix(runtime-api): fall back to device-model ICC on consumable 400/404 and log ICC failures\n\n* fix(ios): pass iOS colorocket framework path to Coloton and Inkjet drivers"
+  message: "fix(rigel_platform): wire CP2200 hardware layer progress and Z11 monotonic progress (#1099)\n\n* fix(rigel_platform): disable CP2200 flow control and make Z11 progress monotonic\n\n* fix(rigel_platform): wire CP2200 hardware layer progress via psdk ce6972ee\n\n* fix(rigel_platform): lower Coloton command timeout to 8s and maxRetries to 2"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T11:23:46Z"
+  created_at: "2026-12-16T11:27:55Z"
