@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "137b1468db15e131a817ac74ecb76b95dab5b7be"
+  sha: "425996b4e5c98ca814023139196ee417cd71fd61"
   ref_type: "branch"
-  ref_name: "feat/print-progress-timing"
-  run_id: 49833933167
+  ref_name: "main"
+  run_id: 49835313399
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print-progress): add 3-tier timing and dye-sublimation animation polish"
+  message: "fix(rigel_platform): support offline SoftAP material lookup and map sublimation printer errors (#1106)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T15:32:33Z"
+  created_at: "2026-12-16T15:38:52Z"
