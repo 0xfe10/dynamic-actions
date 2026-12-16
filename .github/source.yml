@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e466777482bb786bb1867b72b187b2ce6ede909a"
+  sha: "75289801fe4566c2551054e55279a6609b183d24"
   ref_type: "branch"
   ref_name: "ao/vega-templates/fix-photo-publish"
-  run_id: 49742173340
+  run_id: 49743995949
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative): validate region coverage and restrict inherited placement paths"
+  message: "fix(vega): retain overlapping published categories during region changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T07:16:20Z"
+  created_at: "2026-12-16T07:28:17Z"
