@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5aceb208333aec55cba1bb20b55cca49b31bafbf"
+  sha: "458aeaa474525d7d9ee633a8cf3df847e52ecafe"
   ref_type: "branch"
   ref_name: "fix/adjust-filter-1688"
-  run_id: 49804016990
+  run_id: 49809314743
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): keep photo adjustments independent of canvas filters"
+  message: "fix(jigsaw): rebuild legacy adjustments from unfiltered draft pixels"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T13:08:41Z"
+  created_at: "2026-12-16T13:36:01Z"
