@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bcee597c576d07f4253d8c0962185123caf0c4b7"
+  sha: "79f8174f554763db3d3cd69ff9aa9f663b435e54"
   ref_type: "branch"
-  ref_name: "feat/h20-paper-feed-animation"
-  run_id: 49854623430
+  ref_name: "main"
+  run_id: 49854991864
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): verify H20 paper feed instead of removed percentage"
+  message: "feat(lucid): add VPN/proxy hint on router LAN discovery and connect failures (#1113)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T17:06:26Z"
+  created_at: "2026-12-16T17:08:02Z"
