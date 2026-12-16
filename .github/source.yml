@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c3bcc82fb3b002dc477381060c623d99f921182e"
+  sha: "f4bef10f8fb65392068f0a8843a5da5316df6e8a"
   ref_type: "branch"
-  ref_name: "fix/banner-font-loading"
-  run_id: 49749638298
+  ref_name: "main"
+  run_id: 49750283617
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): register immutable catalog fonts with a web buffer"
+  message: "fix(editor): register immutable catalog fonts with a web buffer (#1100)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T08:04:59Z"
+  created_at: "2026-12-16T08:08:41Z"
