@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f03e98edfefe4e6ac4db3bec4d937d085e159aec"
+  sha: "d868ca5b965b688faf0086030c80e41c98f69950"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49714444759
+  run_id: 49714499162
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): cache and prefetch creative details for instant filter switching (#1085)\n\n* fix(editor): cache and prefetch creative details for instant filter switching\n\n* feat(editor): unify creative detail caching, disk persistence, includePayload, and non-blocking panels\n\n* test(rigel_platform): use canonical public Mercury asset URL in detail snapshot test"
+  message: "feat(navigation): enable native iOS/macOS interactive swipe-back transitions (#1086)\n\n* feat(navigation): enable native iOS/macOS interactive swipe-back transitions\n\n* fix(lucid): remove unused resources import in device list page"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T03:59:12Z"
+  created_at: "2026-12-16T03:59:35Z"
