@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "92763af4a1a1d95aad1058bc49c4dbea3dda51fc"
+  sha: "57f0020277cb4ca911fad7074934f50c83952bae"
   ref_type: "branch"
-  ref_name: "feat/print-progress-timing"
-  run_id: 49836076600
+  ref_name: "main"
+  run_id: 49839718141
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): use theme paperSurface for dye-sub reveal shader mask"
+  message: "feat(lucid): polish device search UI and open Bluetooth/location settings (#1111)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T15:42:04Z"
+  created_at: "2026-12-16T15:59:03Z"
