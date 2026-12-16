@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "14efc32f5fd85538a04400f90d021d8ab0b27c9e"
+  sha: "5aceb208333aec55cba1bb20b55cca49b31bafbf"
   ref_type: "branch"
-  ref_name: "fix/ios-z11-ap-print"
-  run_id: 49802907177
+  ref_name: "fix/adjust-filter-1688"
+  run_id: 49804016990
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel_platform): support offline SoftAP material lookup and map sublimation printer errors"
+  message: "fix(jigsaw): keep photo adjustments independent of canvas filters"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T13:03:26Z"
+  created_at: "2026-12-16T13:08:41Z"
