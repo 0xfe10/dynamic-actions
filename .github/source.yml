@@ -3,15 +3,15 @@ source:
   repository: "prtmax/moar"
   repository_id: 1477268867
   sha: "4dcb64fef337bce97007bffc12c687c9819bc1b1"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49703354755
+  ref_type: "tag"
+  ref_name: "v0.13.13"
+  run_id: 49703552272
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(visitor): fit QR selection bounds to the visible symbol"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-16T02:39:10Z"
+  created_at: "2026-12-16T02:40:35Z"
