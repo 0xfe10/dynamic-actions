@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0210aa4bacaa5163c2e39be2031b842266bb599e"
+  sha: "a6f887e57538ca9f44a26965203b8dc7f4722d5b"
   ref_type: "branch"
-  ref_name: "fix/photo-paper-selection"
-  run_id: 49721043340
+  ref_name: "main"
+  run_id: 49722160650
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(runtime-api): normalize legacy consumable payloads for physical margin decoding"
+  message: "fix(runtime-api): normalize legacy consumable payloads for physical margin decoding (#1094)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T04:47:30Z"
+  created_at: "2026-12-16T04:56:04Z"
