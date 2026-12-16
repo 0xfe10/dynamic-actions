@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d75e09d98a3a35ccbb2f49e94ce3066dcac99667"
+  sha: "710e92fd098e809f666d61cb27285d7c35fb1ccf"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49744217798
+  ref_name: "ao/vega-templates/fix-web-fonts"
+  run_id: 49750593938
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative): publish app photo templates with eligible resources and load editor fonts (#966)\n\nResolve app resource grants by placement, preserve valid regional memberships, recover new photo submissions, route font reads and update the editor. Addresses prtmax/orion#1096."
+  message: "fix(vega): pin editor with web font registration fix"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T07:29:53Z"
+  created_at: "2026-12-16T08:11:11Z"
