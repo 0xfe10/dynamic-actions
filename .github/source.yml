@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "9688d301aeca9bc4c5cb41c6d8b43102f9f85cb4"
+  sha: "5484c63e67811f766b4a39888122571d168d870d"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49707063357
+  run_id: 49735320802
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): expose sublimation hardware stage telemetry and RGB packet progress (#154)"
-  authors: ["0xfe10"]
+  message: "fix(network): limit iOS UDP 22368 discovery to the current subnet"
+  authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-16T03:05:56Z"
+  created_at: "2026-12-16T06:29:55Z"
