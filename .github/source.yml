@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b7449e2b1d71c00aeee81c14bffc456192d0a8e4"
+  sha: "5b96cca05cabc5065a75e1d8b612096ddffc379c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49714644221
+  ref_name: "fix/hide-home-left-rail"
+  run_id: 49715639431
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print-preview): add physical unprintable margins, tear-off lines, decoupled white border, and updated Lucid preview bar (#1091)\n\n* feat(print-preview): add physical unprintable margins, tear-off lines, decoupled white border, and updated Lucid preview bar\n\n* fix(lucid): render outline 90-degree rotate icon in print preview bar"
+  message: "fix(lucid-home): disable left scroll spy indicator by default"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T04:01:07Z"
+  created_at: "2026-12-16T04:07:47Z"
