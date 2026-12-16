@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "865b27084687747f24c98ebb1726adddc5b0e0bb"
+  sha: "7e3eca17d9b8c1553073c0050e6f6f34483de2fc"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49810597279
+  ref_name: "fix/silent-editor-catalog-sync"
+  run_id: 49818260180
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): keep photo adjustments independent of canvas filters (#1107)\n\nSave adjustments from unfiltered image data and paint the active filter once during preview and capture. Restore older drafts from stored sliders and the clean source. Cover filter changes, draft migration and export with pixel tests."
+  message: "fix(template_plaza): silence background editor catalog syncs and log SoftAP session teardown"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T13:42:39Z"
+  created_at: "2026-12-16T14:20:41Z"
