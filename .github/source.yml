@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f4bef10f8fb65392068f0a8843a5da5316df6e8a"
+  sha: "4d3ce3699085c4c4e7c487879fede29392be9dd8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49750283617
+  ref_name: "fix/silent-background-sync"
+  run_id: 49750622309
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): register immutable catalog fonts with a web buffer (#1100)"
+  message: "fix(support): use optional silent-request capability interfaces for support repositories\n\nKeep DeviceSupportRepository and HelpCenterRepository method signatures backwards-compatible for existing test fakes and external implementers by introducing DeviceSupportSilentRequestRepository and HelpCenterSilentRequestRepository (matching TemplateSilentRequestRepository)."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T08:08:41Z"
+  created_at: "2026-12-16T08:10:47Z"
