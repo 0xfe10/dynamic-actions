@@ -3,15 +3,15 @@ source:
   repository: "prtmax/labeldesktop"
   repository_id: 925943040
   sha: "65c13d8acea20db24c235a16e6a0686135ad7bca"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49809585422
+  ref_type: "tag"
+  ref_name: "v1.7.4"
+  run_id: 49812734171
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "Merge pull request #17 from prtmax/feat/psdk-allblue-dyn-ci\n\nfeat: adapt psdk allblue 0.4.3, fix crop-split rotation, and modernize dyn-ci"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T13:37:31Z"
+  created_at: "2026-12-16T13:53:32Z"
