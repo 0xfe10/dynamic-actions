@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "982a795db4c31a32fea2e86cf89072440bcaeb51"
+  sha: "c6479923e1f450291cc8f2799bef1ca3bbf53e0b"
   ref_type: "branch"
   ref_name: "feat/h20-paper-feed-animation"
-  run_id: 49846041338
+  run_id: 49847990327
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print-progress): add bottom-to-top paper-feed animation for H20 inkjet"
+  message: "fix(rigel_platform): wait full estimated print duration for silent H20 RGB printers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T16:26:59Z"
+  created_at: "2026-12-16T16:35:44Z"
