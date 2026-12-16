@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9b599fe72a50e0d2ee4fee853bfa1b72ff6292dd"
+  sha: "5d92d5aff166492f90931cadfc93e49fe445e130"
   ref_type: "branch"
-  ref_name: "feat/h20-paper-feed-animation"
-  run_id: 49856710758
+  ref_name: "main"
+  run_id: 49862292484
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): honor H20 faults through paper eject"
+  message: "feat(print-preview): add dark pill pager, clean bottom bar, and multi-page queued deck (#1116)\n\n* feat(print-preview): add dark pill pager, clean bottom bar, and multi-page queued deck\n\n* feat(image-cut): unify LucidImageCutPreviewPage with LucidPrintPreviewPage\n\n* fix(lucid): label preview pager controls for screen readers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T17:15:58Z"
+  created_at: "2026-12-16T17:41:41Z"
