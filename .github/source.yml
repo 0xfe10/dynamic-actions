@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "d068f79ba3314034ccfb95da9b39c3d49bf0dcf4"
-  ref_type: "tag"
-  ref_name: "v0.13.11"
-  run_id: 49495403906
+  sha: "25c5be57f24baf14b2dca670b97a08dd00feec72"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 49700956606
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(visitor): configure QR validity and limit single passes to a fixed one-minute rescan window"
+  message: "fix(visitor): preserve consecutive spaces in label editor preview"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-15T08:14:35Z"
+  created_at: "2026-12-16T02:22:44Z"
