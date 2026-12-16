@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1141ee80e85043ea0e341175ee4704ff730bc288"
+  sha: "e0afb51f6af189901ecf155cb9c1ab7296d7f749"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49692391338
+  ref_name: "fix/filter-switch-cache"
+  run_id: 49694633442
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): update image cutout editing, Lucid rows, and Rigel launcher assets (#1083)\n\n## Summary\n\n- Separate cutout preview, region editing, and background and outline adjustments. Move undo and redo controls into region editing and let users confirm or discard region changes before saving.\n- Use a shared chevron widget in Lucid personal center, account, settings, feedback, and device screens.\n- Add localized cutout actions and completion labels in English, Simplified Chinese, and Traditional Chinese.\n- Refresh the Rigel launcher icons and point the launch screen to the generated splash image.\n\n## Tests\n\nUpdate editor, navigation, localization, and browser tests to cover the revised cutout controls and confirmation flow."
-  authors: ["ShuangZiMoYin"]
+  message: "fix(editor): cache and prefetch creative details for instant filter switching"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T01:24:17Z"
+  created_at: "2026-12-16T01:39:32Z"
