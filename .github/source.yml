@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "49df44f30414ab18fec93de759ff75606a98bd88"
+  sha: "1bfe0e774c5354f745ab37a91a270a7e419ea444"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49686744961
+  run_id: 49686797969
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device): render backend printer icons and resolve LAN model for support manuals (#1081)\n\n* fix(device): render backend printer icons and resolve LAN model for support manuals\n\n* fix(lucid): prevent RenderFlex overflow on 2-line CJK video tutorial titles\n\n* fix(device): keep explicit unknown Wi-Fi modelId unmapped and fix format/test"
+  message: "feat(editor): wire Home-to-Editor launch presets and auto-open tool panels (#1071)\n\n* feat(editor): wire Home-to-Editor launch presets and auto-open tool panels\n\n* test(rigel): mock secure storage in document navigation harness"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T00:47:54Z"
+  created_at: "2026-12-16T00:48:19Z"
