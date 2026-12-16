@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d293102640c97053c4b117a0d0b80d9fda7ae897"
+  sha: "9cbeedf13773a3e59a0cc7608a911ce7e776a86e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49831373774
+  ref_name: "fix/ble-ivt-credit-fallback"
+  run_id: 49838027453
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): write through default channel on auto profile (#159)"
+  message: "fix(ble): enable bounded IVT credit fallback on auto profile"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T15:21:11Z"
+  created_at: "2026-12-16T15:50:55Z"
