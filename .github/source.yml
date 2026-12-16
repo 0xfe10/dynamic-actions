@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cef6a76ecb949ca82c9b2d45746e8f1dde4fabfe"
+  sha: "c4f07ed5045ac4c72339ca03f16418ecbde871ce"
   ref_type: "branch"
-  ref_name: "fix/filter-switch-cache"
-  run_id: 49700991822
+  ref_name: "chore/runtime-payload-1668"
+  run_id: 49701973336
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): unify creative detail caching, disk persistence, includePayload, and non-blocking panels"
+  message: "chore(runtime-api): sync creative item payload support"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T02:23:07Z"
+  created_at: "2026-12-16T02:29:44Z"
