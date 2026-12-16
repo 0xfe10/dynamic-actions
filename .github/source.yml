@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cc46a2d5981cdbe1fddd50e901e613c451e1337c"
+  sha: "c3bcc82fb3b002dc477381060c623d99f921182e"
   ref_type: "branch"
-  ref_name: "fix/cp2200-flow-and-z11-progress"
-  run_id: 49744334893
+  ref_name: "fix/banner-font-loading"
+  run_id: 49749638298
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel_platform): wire CP2200 hardware layer progress via psdk ce6972ee"
+  message: "fix(editor): register immutable catalog fonts with a web buffer"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T07:30:47Z"
+  created_at: "2026-12-16T08:04:59Z"
