@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b63ebbed649f78a70bee2ebb15c2ded33d1968fb"
+  sha: "7443c8a187435d6e1d56e0a3956d75c043e2e2e4"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49689113689
+  ref_name: "lxw03"
+  run_id: 49691462948
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(templates): exempt templates from empty paper gate and speed up launch (#1078)\n\n* fix(templates): exempt templates from empty paper gate and speed up launch\n\n- Exempt template launches in LucidImagePrintPage from paperEmptyCompatible when no compatible paper is resolved, deriving initial canvas size from template paper/schema dimensions.\n- Cache TemplatePlazaCubit.loadItemDetail by scope, item, version, capabilities, and surface, updating cached favorites and clearing on scope changes.\n- Pass RemoteMediaCache through EditorCreativeCatalog to NativeTemplateCatalog for in-editor template switches and photo picker downloads.\n- Carry widthMm/heightMm on NativeTemplateEntry from background isolate decoding to avoid redundant UI-thread jsonDecode on photoCanvas opens.\n- Parallelize InteractiveImageNode/TextNode init in EditorColorJigsawLogic.onReady and seed initial history directly from importJson.\n- Show a non-blocking loading indicator on LucidHomePage while opening a template.\n\n* fix(editor): restore post-import baseline snapshot and align cached detail assertions\n\n- Export the post-import, post-init snapshot in EditorColorJigsawLogic.onReady instead of reusing raw importJson, so unmodified reopened drafts match isOld() and exit cleanly on back without triggering the unsaved-changes dialog.\n- Add a regression test covering back navigation on an unmodified imported single-image draft.\n- Update photo_canvas_handoff_test detail request counts to reflect TemplatePlazaCubit.loadItemDetail caching across repeated opens of the same template version.\n\n* test(editor): align onReady baseline snapshot assertion in native_template_entry_test"
+  message: "fix(ci): align browser tests with cutout region editing and format settings row"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T01:03:03Z"
+  created_at: "2026-12-16T01:18:12Z"
