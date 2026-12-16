@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1958df99eb753f2087fdf09abac72243e0337133"
+  sha: "a6ab898b953ae837757dfe17440d1c270308cd39"
   ref_type: "branch"
-  ref_name: "fix/photo-template-resources"
-  run_id: 49737623433
+  ref_name: "main"
+  run_id: 49738254464
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): locate missing photo resources and retry fallback fonts"
+  message: "fix(editor): locate missing photo resources and retry fallback fonts (#1097)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T06:45:33Z"
+  created_at: "2026-12-16T06:49:55Z"
