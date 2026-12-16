@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "20ee6683703b925d7268ee4c73e6e6eb9d51c697"
+  sha: "f9a80749dd6ab03737d71d66c1ea6f19d52ccd24"
   ref_type: "branch"
-  ref_name: "fix/ios-ble-coloton"
-  run_id: 49786277881
+  ref_name: "main"
+  run_id: 49786699876
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): disable BLE state polling storm and fix iOS Coloton BLE printing\n\n- Use BLEBluetooth.scoped(..., enableStatePolling: false) for the native BLE\n  provider so PSDK does not poll ALLBlueBle.adapterState() every 100 ms, which\n  triggered ~10-12x/sec CBCentralManager check-in/check-out XPC storms with\n  bluetoothd and tccd on iOS. Adapter state and link-loss events are already\n  observed via AllBlueBleGattAdapter streams.\n- Pass iOS Colorocket framework path (colorocket.framework/colorocket) in\n  PsdkColotonAdapter.bind() so ColotonImagePipeline can load Colorocket on iOS\n  instead of failing before sending any GATT frames.\n- Use transport-aware Coloton write chunk sizing: keep 4 KB for Classic BT\n  RFCOMM and use 512 bytes for BLE GATT so single writes stay well within the\n  4 s BLE write-stall timeout."
+  message: "fix(runtime_api): silence background reactive cloud syncs during transient offline windows (#1095)\n\n* fix(runtime_api): silence background reactive cloud syncs during transient offline windows\n\nSuppress global transport failure reports (network error toasts) for background reactive cloud refreshes triggered during SoftAP printer handoff or transient offline windows while keeping explicit user-initiated cloud actions non-silent:\n\n- RigelPhotoPaperScope: pass silent: true to MercuryConsumableRepository.watchCatalog (and SWR background revalidation) via RuntimeConsumableClient.listPayload(silent: true).\n- TemplatePlazaScopeSync / TemplatePlazaCubit: add optional TemplateSilentRequestRepository capability and pass silent: true on reactive device/region/session context updates while keeping explicit retry, detail, search, pagination, and favorite actions non-silent.\n- DeviceSupportCubit & HelpCenterCubit: pass silent: true on reactive printer/region context refreshes while keeping explicit user loads non-silent.\n- OfflineHomeFeed._withAppTemplates: use api.silentCreativeItems (consistent with api.shell.loadHomeFeed).\n- SessionConnectedDeviceSync: pass silent: true to userProfile.upsertDevice.\n\n* fix(support): use optional silent-request capability interfaces for support repositories\n\nKeep DeviceSupportRepository and HelpCenterRepository method signatures backwards-compatible for existing test fakes and external implementers by introducing DeviceSupportSilentRequestRepository and HelpCenterSilentRequestRepository (matching TemplateSilentRequestRepository)."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T11:30:15Z"
+  created_at: "2026-12-16T11:32:34Z"
