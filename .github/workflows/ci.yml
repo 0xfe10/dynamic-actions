@@ -174,11 +174,11 @@ jobs:
             OBJROOT="$(pwd)/build/macos/Build/Intermediates.noindex" \
             SYMROOT="$(pwd)/build/macos/Build/Products" \
             TREE_SHAKE_ICONS=false \
-            CODE_SIGN_IDENTITY="-" \
-            CODE_SIGN_STYLE=Manual \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
             PROVISIONING_PROFILE_SPECIFIER="" \
-            CODE_SIGNING_REQUIRED=NO \
             build
 
       - name: Package and verify macOS DMG
