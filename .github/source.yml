@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e26d796ee5d36278978e60f00b981b1280225371"
+  sha: "728ccdec9d81b5ddaacdd471b4e16f132587789e"
   ref_type: "branch"
-  ref_name: "feat/creative-list-payload"
-  run_id: 49708033276
+  ref_name: "ao/paper-margins/exterior-margins"
+  run_id: 49709240527
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin device list analysis fix"
+  message: "feat(consumables): preview exterior paper margins and tear-off edges"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T03:12:48Z"
+  created_at: "2026-12-16T03:21:14Z"
