@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "cdfa7296f307ffc15bfefb3eeced038019ee0f37"
+  sha: "9688d301aeca9bc4c5cb41c6d8b43102f9f85cb4"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49706507917
+  run_id: 49707063357
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(network): serialize UDP discovery cleanup and invalidate superseded scans"
-  authors: ["jiangchengze"]
+  message: "feat(dart): expose sublimation hardware stage telemetry and RGB packet progress (#154)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T03:02:14Z"
+  created_at: "2026-12-16T03:05:56Z"
