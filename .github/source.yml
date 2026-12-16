@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0a39aab8a8a0a1cf234214688f035b7e66ef4c58"
+  sha: "0584114d224754e6af6c574ee58a7596ef0ad566"
   ref_type: "branch"
-  ref_name: "feat/consumable-margins-and-preview-ui"
-  run_id: 49713031834
+  ref_name: "fix/rigel-launch-1678"
+  run_id: 49713268405
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): render outline 90-degree rotate icon in print preview bar"
+  message: "fix(rigel): use the launcher icon until splash assets are generated"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T03:48:36Z"
+  created_at: "2026-12-16T03:50:20Z"
