@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0584114d224754e6af6c574ee58a7596ef0ad566"
+  sha: "f03e98edfefe4e6ac4db3bec4d937d085e159aec"
   ref_type: "branch"
-  ref_name: "fix/rigel-launch-1678"
-  run_id: 49713268405
+  ref_name: "main"
+  run_id: 49714444759
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): use the launcher icon until splash assets are generated"
+  message: "fix(editor): cache and prefetch creative details for instant filter switching (#1085)\n\n* fix(editor): cache and prefetch creative details for instant filter switching\n\n* feat(editor): unify creative detail caching, disk persistence, includePayload, and non-blocking panels\n\n* test(rigel_platform): use canonical public Mercury asset URL in detail snapshot test"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T03:50:20Z"
+  created_at: "2026-12-16T03:59:12Z"
