@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2c41d50b99b1d0310741719342486713e09d71b8"
+  sha: "324c09083a31bb996ef3498c2bb2af874562b989"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49714547534
+  run_id: 49714561095
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): use the launcher icon until splash assets are generated (#1092)"
+  message: "feat(print-preview): add live print progress telemetry and independent progress pages (#1089)\n\n* feat(print-preview): add live print progress telemetry and independent progress pages\n\n* fix(lucid): use semantic theme colors in print progress pages and remove unused import"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T04:00:04Z"
+  created_at: "2026-12-16T04:00:39Z"
