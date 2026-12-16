@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bd8de2029e43e9db348c184cdff1d169a76e3ce4"
+  sha: "4ee1757e108151c0b4705b22155e6dd2cc1ce58a"
   ref_type: "branch"
-  ref_name: "feat/multipage-print-preview-deck"
-  run_id: 49848671068
+  ref_name: "main"
+  run_id: 49848792283
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print-preview): add dark pill pager, clean bottom bar, and multi-page queued deck"
+  message: "fix(lucid): align cartridge levels and missing ink warning on device details (#1114)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T16:38:56Z"
+  created_at: "2026-12-16T16:39:26Z"
