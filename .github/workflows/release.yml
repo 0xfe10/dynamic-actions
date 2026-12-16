@@ -52,10 +52,11 @@ jobs:
           token: "${{ secrets.GH_TOKEN_0XFE10 }}"
 
       - name: Setup Flutter SDK
-        uses: flutter-actions/setup-flutter@v3
+        uses: subosito/flutter-action@v2
         with:
           channel: stable
-          version: ${{ env.FLUTTER_VERSION }}
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
 
       - name: Setup Rust
         uses: dtolnay/rust-toolchain@stable
@@ -108,7 +109,7 @@ jobs:
   build-macos:
     name: Release Build (macOS)
     needs: [prepare]
-    runs-on: macos-15
+    runs-on: macos-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v6
@@ -119,10 +120,11 @@ jobs:
           token: "${{ secrets.GH_TOKEN_0XFE10 }}"
 
       - name: Setup Flutter SDK
-        uses: flutter-actions/setup-flutter@v3
+        uses: subosito/flutter-action@v2
         with:
           channel: stable
-          version: ${{ env.FLUTTER_VERSION }}
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
 
       - name: Setup Rust
         uses: dtolnay/rust-toolchain@stable
@@ -208,10 +210,11 @@ jobs:
             libkeybinder-3.0-dev
 
       - name: Setup Flutter SDK
-        uses: flutter-actions/setup-flutter@v3
+        uses: subosito/flutter-action@v2
         with:
           channel: stable
-          version: ${{ env.FLUTTER_VERSION }}
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          cache: true
 
       - name: Setup Rust
         uses: dtolnay/rust-toolchain@stable
