@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "728ccdec9d81b5ddaacdd471b4e16f132587789e"
+  sha: "58b2fed8fe9e922e7c9f5c59e925bc1ad7f5be52"
   ref_type: "branch"
-  ref_name: "ao/paper-margins/exterior-margins"
-  run_id: 49709240527
+  ref_name: "main"
+  run_id: 49713073212
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(consumables): preview exterior paper margins and tear-off edges"
+  message: "feat(mercury): inline lightweight creative payloads on request (#964)\n\n* feat(mercury): inline lightweight creative payloads on request\n\n* chore(orion): pin the regenerated creative runtime client\n\n* chore(orion): pin device list analysis fix"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T03:21:14Z"
+  created_at: "2026-12-16T03:48:55Z"
