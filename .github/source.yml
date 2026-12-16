@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2d1692443125066758d4844d8b590dc56c35b6a5"
+  sha: "5741d26d69f9947229b01063bdf0531b5d551ff3"
   ref_type: "branch"
-  ref_name: "feat/router-lan-vpn-hint"
-  run_id: 49843692312
+  ref_name: "fix/cartridge-1691"
+  run_id: 49845005174
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add VPN/proxy hint on router LAN discovery and connect failures"
+  message: "fix(lucid): align cartridge levels and missing ink warning on device details"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T16:16:38Z"
+  created_at: "2026-12-16T16:22:16Z"
