@@ -47,6 +47,7 @@ jobs:
           set -euo pipefail
           flutter --version
           flutter pub get
+          dart run fxusql:setup
           dart pub global activate get_cli
           dart pub global run get_cli:get generate locales assets/locales
 
@@ -92,6 +93,7 @@ jobs:
           rustc --version
           cargo --version
           flutter pub get
+          dart run fxusql:setup
           dart pub global activate get_cli
           dart pub global run get_cli:get generate locales assets/locales
 
@@ -155,6 +157,7 @@ jobs:
           rustc --version
           cargo --version
           flutter pub get
+          dart run fxusql:setup
           dart pub global activate get_cli
           dart pub global run get_cli:get generate locales assets/locales
 
@@ -236,6 +239,7 @@ jobs:
           rustc --version
           cargo --version
           flutter pub get
+          dart run fxusql:setup
           dart pub global activate get_cli
           dart pub global run get_cli:get generate locales assets/locales
 
