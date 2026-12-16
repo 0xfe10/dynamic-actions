@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "a1ce42f6f44fdbfb600dfd4b247058344c86be43"
+  sha: "e6f8a1af43e33f306c1a3bc7f50d1243c9b3cd9f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49758877952
+  ref_name: "chore/allblue-043"
+  run_id: 49771660792
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(network): deduplicate UDP probe targets and log structured discovery errors (#157)"
+  message: "chore(deps): upgrade ALLBlue to 0.4.3"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T08:59:45Z"
+  created_at: "2026-12-16T10:09:26Z"
