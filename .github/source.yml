@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "56fcfe73cb951ed037347251c10e8b996239d719"
+  sha: "45d34ad88415f71dbef8b911a3d375482c48939d"
   ref_type: "branch"
-  ref_name: "ao/paper-margins/exterior-margins"
-  run_id: 49719867731
+  ref_name: "main"
+  run_id: 49725280599
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(openapi): isolate exterior margin baselines from unrelated changes"
+  message: "feat(consumables): preview exterior paper margins and tear-off edges (#965)\n\nAdd forward-only migration 00257 and separate preview-only exterior margins from inward layout margins. Expose the fields through the admin and runtime contracts, update generated clients, and support editing and preview in Vega."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T04:38:41Z"
+  created_at: "2026-12-16T05:18:20Z"
