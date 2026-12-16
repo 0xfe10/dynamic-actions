@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "abeae49587cc298fbdb7a9832a67e37ec97c2ebe"
+  sha: "cc46a2d5981cdbe1fddd50e901e613c451e1337c"
   ref_type: "branch"
   ref_name: "fix/cp2200-flow-and-z11-progress"
-  run_id: 49740346372
+  run_id: 49744334893
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel_platform): disable CP2200 flow control and make Z11 progress monotonic"
+  message: "fix(rigel_platform): wire CP2200 hardware layer progress via psdk ce6972ee"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T07:04:22Z"
+  created_at: "2026-12-16T07:30:47Z"
