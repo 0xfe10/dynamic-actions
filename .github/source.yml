@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f011bb1a091d82de3259f318622ca07fceae3840"
+  sha: "403db11812446d55e89e62e8d57f9a6985eb83d1"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50018273724
+  ref_name: "chenas"
+  run_id: 50023774517
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(developer): add unified print transfer chunk settings and floating display clear (#1135)\n\n* feat(developer): add unified print transfer chunk settings and floating display clear\n\n* fix(developer): keep floating bar speed and duration visible with long printer names\n\n* test(rigel_platform): reassemble chunked ESC frames in Bluetooth gateway fake"
-  authors: ["0xfe10"]
+  message: "1 \u4fee\u590d\u6d4b\u8bd5bug"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-17T09:14:56Z"
+  created_at: "2026-12-17T09:45:23Z"
