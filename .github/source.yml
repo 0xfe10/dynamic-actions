@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "384459510c4cb91955ca5e9b17c558d58cd09c9f"
+  sha: "eca9a2129a3c04f8d596910260f18c1247ee6b0e"
   ref_type: "branch"
-  ref_name: "fix/loading-1129"
-  run_id: 50008578553
+  ref_name: "main"
+  run_id: 50009381498
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(widgets): show shared loading motion and honor dialog transitions"
+  message: "feat(developer): redesign floating tools menu as compact bottom bar with expandable drawer (#1128)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:17:50Z"
+  created_at: "2026-12-17T08:22:42Z"
