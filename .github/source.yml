@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "129455c8e5fdaeab01effd3af5d3f173d21b3502"
+  sha: "4b3df9d872d9c002e38a7737462fbd1ea2948372"
   ref_type: "branch"
-  ref_name: "feat/non-ios-ble-discovery"
-  run_id: 50006617750
+  ref_name: "main"
+  run_id: 50007548138
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(device): gate non-iOS BLE discovery by model and exclude Classic on iOS"
+  message: "fix(lucid): preserve modal close icon in settings scaffold and align about test (#1131)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:05:48Z"
+  created_at: "2026-12-17T08:11:31Z"
