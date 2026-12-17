@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "eb694d886bed2a5b0f681c5e0840fa26fccf8ea0"
+  sha: "479fe68533a5d42bb56d71e87f7602deb3fa2869"
   ref_type: "branch"
-  ref_name: "feat/lucid-preview-crop"
-  run_id: 50105614299
+  ref_name: "fix/localization-1063"
+  run_id: 50107357908
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(lucid): reconcile preview tests with the updated paper controls"
-  authors: ["0xfe10"]
+  message: "fix(localization): translate mounted form feedback during rebuilds"
+  authors: ["0xfe10","chenanshun"]
 dispatch:
-  created_at: "2026-12-17T16:48:45Z"
+  created_at: "2026-12-17T16:57:03Z"
