@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "31a0a5d40a5eb37184ef2571e9984fe65585d549"
+  sha: "cee6c2323ce0be78af2fce1ec2f204bb656a22f8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50103665758
+  ref_name: "lxw06"
+  run_id: 50104462386
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(editor): preserve photo resolution in print and image cutting (#1150)\n\nCloses #1144"
+  message: "chore(orion): keep the shared preview header without a paper switcher"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:39:36Z"
+  created_at: "2026-12-17T16:43:18Z"
