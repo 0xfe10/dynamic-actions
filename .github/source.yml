@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d7c5810f846e604c05ee24f3856bff1bf51384ed"
+  sha: "3e3afebe41ead9170e11edf604d223ccbb33d2a5"
   ref_type: "branch"
-  ref_name: "feat/lucid-paper-labels"
-  run_id: 50098345891
+  ref_name: "feat/lucid-preview-crop"
+  run_id: 50099389041
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(lucid): expect configured paper names in host preview flow"
+  message: "feat(lucid): add non-destructive crop to print preview"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:15:18Z"
+  created_at: "2026-12-17T16:20:10Z"
