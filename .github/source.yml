@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "01cbe58af66ecc4abd6a402de6d973145d262040"
+  sha: "611214b359c022a842a28bbb923ecbeafadc68da"
   ref_type: "branch"
-  ref_name: "lxw05"
-  run_id: 49985939425
+  ref_name: "main"
+  run_id: 49986514262
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): retain certificate outcomes alongside completion toasts and My Works reprints"
+  message: "fix(app-shell,lucid): enable developer access in profile builds and use back icon on About page (#1124)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T05:43:28Z"
+  created_at: "2026-12-17T05:47:51Z"
