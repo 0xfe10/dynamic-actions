@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b5f114fc6ae8b3470113c33a6eda32740ed36d19"
+  sha: "6f18db3b46374686de6006d316ee39c6217a607d"
   ref_type: "branch"
   ref_name: "fix/region-1068"
-  run_id: 50153776310
+  run_id: 50156744754
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(account): select profile regions from scoped runtime areas"
+  message: "fix(account): resolve saved region names when the language changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T20:46:29Z"
+  created_at: "2026-12-17T21:01:57Z"
