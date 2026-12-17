@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c63e8435f2d365457a703005fb607df0f40c8c70"
+  sha: "22c29de47bb11aefa5a35e7a1b6c370ed389ad41"
   ref_type: "branch"
-  ref_name: "feat/developer-print-observability"
-  run_id: 49993616608
+  ref_name: "main"
+  run_id: 49994261827
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(app-shell): derive packet direction badge text from enum name"
+  message: "chore(ios): declare Wi-Fi entitlements for DEVICE_MANAGEMENT in capabilities.yaml (#1126)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T06:38:09Z"
+  created_at: "2026-12-17T06:42:43Z"
