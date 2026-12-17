@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "479fe68533a5d42bb56d71e87f7602deb3fa2869"
+  sha: "72fbcea8b063af98370b365a25407e5db1d45557"
   ref_type: "branch"
-  ref_name: "fix/localization-1063"
-  run_id: 50107357908
+  ref_name: "feat/lucid-paper-labels"
+  run_id: 50109021807
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(localization): translate mounted form feedback during rebuilds"
+  message: "chore(lucid): merge main and preserve the removed preview paper row"
   authors: ["0xfe10","chenanshun"]
 dispatch:
-  created_at: "2026-12-17T16:57:03Z"
+  created_at: "2026-12-17T17:04:50Z"
