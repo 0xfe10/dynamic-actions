@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "640b3b8b1bc21836939a29ad28737d81a19dd9ec"
+  sha: "27079a9c2e951bf9770e88c58a8ce62f24a3691c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50095043269
+  ref_name: "codex/fix-graffiti-preview"
+  run_id: 50095396284
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): reset template state and preserve graffiti in previews and drafts (#1139)\n\nKeep template selection in sync with image resets, exclude selection handles from graffiti captures, recognize vector drafts and preserve legacy image effects during migration."
-  authors: ["chenanshun"]
+  message: "chore(editor): integrate template and draft fixes from main"
+  authors: ["0xfe10","chenanshun"]
 dispatch:
-  created_at: "2026-12-17T15:58:16Z"
+  created_at: "2026-12-17T16:00:36Z"
