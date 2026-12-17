@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "0732c97c3d5862259c2a8b2bd249800c6ff80f7e"
+  sha: "d942339049e99a45a4abdd360bd12bc3e63574cf"
   ref_type: "branch"
-  ref_name: "fix/rgb-session-completion"
-  run_id: 50080480223
+  ref_name: "main"
+  run_id: 50080702790
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rgb): refresh progress watchdog and guard sheet ejection"
+  message: "fix(rgb): refresh progress watchdog and guard sheet ejection (#165)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T14:50:27Z"
+  created_at: "2026-12-17T14:51:20Z"
