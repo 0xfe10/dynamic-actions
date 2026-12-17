@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "22c29de47bb11aefa5a35e7a1b6c370ed389ad41"
+  sha: "01c6bff43e2b7ba1aa2b8b7d764d76292f446431"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49994261827
+  run_id: 49994726293
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ios): declare Wi-Fi entitlements for DEVICE_MANAGEMENT in capabilities.yaml (#1126)"
+  message: "feat(developer): add unified BT/Wi-Fi print telemetry, floating monitor, and JSON tree viewer (#1127)\n\n* feat(developer): add unified BT/Wi-Fi print telemetry, floating monitor, and JSON tree viewer\n\n* fix(app-shell): derive packet direction badge text from enum name"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T06:42:43Z"
+  created_at: "2026-12-17T06:45:46Z"
