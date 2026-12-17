@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a23032049232f7eba03bb72345e8a0925be960ef"
+  sha: "681209b38aa541ce48223a0d7049c70ac63d8770"
   ref_type: "branch"
-  ref_name: "feat/first-launch-consent"
-  run_id: 50099561231
+  ref_name: "main"
+  run_id: 50100328700
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(launch): require profile consent before opening Home"
+  message: "fix(rigel_build): detect active sessions before resource verification (#1159)\n\nProbe the checkout lock before validating local resources and report how to exit an active session and retry. Cover competing commands, restored assets, and missing directory declarations.\n\nCloses #1136"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:20:48Z"
+  created_at: "2026-12-17T16:24:23Z"
