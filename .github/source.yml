@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5f289264e2795622e4721f797b2abb6d941167ab"
+  sha: "b5f114fc6ae8b3470113c33a6eda32740ed36d19"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50135871213
+  ref_name: "fix/region-1068"
+  run_id: 50153776310
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): generate administrative area client (#1163)\n\nGenerate the localized administrative area operation and response models for #1068."
+  message: "fix(account): select profile regions from scoped runtime areas"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T19:16:19Z"
+  created_at: "2026-12-17T20:46:29Z"
