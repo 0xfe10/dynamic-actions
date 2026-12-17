@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9ac4ddd9e66d2c9263b689a9a28ba2b13ec951cf"
+  sha: "b730a7d496283ba4159231df821ecfc5d1eb2163"
   ref_type: "branch"
-  ref_name: "fix/telemetry-avg-send-speed"
-  run_id: 50091551485
+  ref_name: "fix/print-image-pick-policy"
+  run_id: 50091860597
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(telemetry): track active TX duration for average send speed"
+  message: "fix(images): copy original gallery representations before budgeting on iOS"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T15:41:49Z"
+  created_at: "2026-12-17T15:43:13Z"
