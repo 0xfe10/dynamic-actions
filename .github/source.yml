@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "5a097a2d795bf6bef623f72a2b95bf96ea8c963c"
+  sha: "26601320f7f453aba8d1822fede706edd25738ee"
   ref_type: "branch"
-  ref_name: "chore/upgrade-allblue-0.4.4"
-  run_id: 49945510916
+  ref_name: "main"
+  run_id: 49946312041
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): upgrade Dart ALLBlue dependencies to 0.4.4"
+  message: "chore(deps): upgrade Dart ALLBlue dependencies to 0.4.4 (#161)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T00:53:12Z"
+  created_at: "2026-12-17T00:58:28Z"
