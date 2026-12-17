@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "501f0172bf5152a4e4ec9879cc327dfd7f5c6b37"
+  sha: "ec03461fa4358e0c2628325cb1faef8934ebce46"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50113588463
+  run_id: 50115765562
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(resources): support remote presentation video slots (#968)\n\nManage app-scoped H.264 MP4 slots and deliver signed, digest-bound video descriptors through runtime configuration. Keep videos out of native packages."
+  message: "fix(mercury): keep editor dependencies visible in plaza templates (#969)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:26:00Z"
+  created_at: "2026-12-17T17:36:26Z"
