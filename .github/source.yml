@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "17e874dfc047fce54e6a9aaf9509c203cf7a29dc"
+  sha: "41a98e373cbf9aa6a70c396813ff4f0b8415c33f"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50112682185
+  run_id: 50113731074
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(launch): require profile consent before opening Home (#1164)\n\nCloses #1054"
+  message: "fix(images): preserve original print photos within picker budgets (#1149)\n\nCloses #1147"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:22:04Z"
+  created_at: "2026-12-17T17:26:50Z"
