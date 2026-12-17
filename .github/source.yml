@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bcf312768bdcdfb2848f5ac20ffe2619f0cdd523"
+  sha: "dcbb3e0dfe69d946b7b4948e9e866c23d3c2dd4c"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50132078133
+  run_id: 50133818476
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(photo): fill certificate sheets, reuse print preview, and smooth cutout outlines (#1140)\n\n## Summary\n- Use the selected paper size to fit as many full-size certificate photos as possible, with a 1 mm top and left inset and 2 mm gaps. Preserve editor rotation and ignore saved photo borders until the user explicitly adds one.\n- Open the composed sheet directly in the shared photo print preview. Keep paper selection outside preview. Border and rotation changes apply to the whole sheet.\n- Smooth solid and dashed cutout outlines, round their joins and caps, and preserve gaps and holes. Shift the filled shadow left by one stroke width instead of expanding it.\n\n## Coverage\n- Exercise sheet capacity, rotation, export dimensions and guide visibility.\n- Cover the editor-to-preview flow, localized paper dimensions and cutout rendering."
-  authors: ["ShuangZiMoYin"]
+  message: "feat(print-preview,lucid): require a connected printer for paper-sized flows (#1171)\n\nCloses #1153"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T18:57:00Z"
+  created_at: "2026-12-17T19:05:52Z"
