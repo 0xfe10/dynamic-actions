@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9cb91620ddd0f360648d3bb9c2269e219e2c6318"
+  sha: "e5bfd2178b7e4f3ecd802133d883faafb5bb304e"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 50086945690
+  ref_name: "feat/normalized-crop-1145"
+  run_id: 50087714064
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): restore the image outline raster and contour helpers"
+  message: "feat(print-preview): apply normalized crops in a bounded single raster pass"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T15:20:34Z"
+  created_at: "2026-12-17T15:24:06Z"
