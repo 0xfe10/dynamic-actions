@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3c62b7cea6ef9d1684fbbe5343481eefe71957d8"
+  sha: "55288f3b20627cc291b5af784614cc73f3a14853"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50109775977
+  ref_name: "fix/creative-cache-1747"
+  run_id: 50109953630
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-editor-web): support mouse scrolling in horizontal lists (#1160)\n\nCloses #1130"
+  message: "fix(editor): share asset requests and recover stale sticker revisions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:08:26Z"
+  created_at: "2026-12-17T17:09:06Z"
