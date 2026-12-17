@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ec03461fa4358e0c2628325cb1faef8934ebce46"
+  sha: "99aac7b8ae6041685ace814c12ccdb84e84c03b9"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50115765562
+  run_id: 50122162337
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): keep editor dependencies visible in plaza templates (#969)"
+  message: "fix(mercury): describe runtime legal document kinds as named strings (#970)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:36:26Z"
+  created_at: "2026-12-17T18:08:12Z"
