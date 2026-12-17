@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b345c92bcc90407be35fb4cc6bc2607241bfdc8b"
+  sha: "0c75fd7953c636246d7425db65a0e782850dfef8"
   ref_type: "branch"
-  ref_name: "chore/ios-entitlements-capabilities"
-  run_id: 49984216361
+  ref_name: "lxw05"
+  run_id: 49984426710
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ios): declare Wi-Fi entitlements for DEVICE_MANAGEMENT in capabilities.yaml"
-  authors: ["0xfe10"]
+  message: "fix(print-preview): integrate certificate printing with unified preview and resolve Foundation failures"
+  authors: ["0xfe10","chenanshun","jiangchengze"]
 dispatch:
-  created_at: "2026-12-17T05:30:56Z"
+  created_at: "2026-12-17T05:32:36Z"
