@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1ec3a9c088435978997b42ac6950f0c68383f878"
+  sha: "bf75c8a2aeef181071404118804f45b55534b442"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 50090409593
+  ref_name: "fix/target-canvas-export"
+  run_id: 50091339057
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): migrate legacy draft effects when operations are missing"
+  message: "fix(editor): preserve tile source detail and invalidate stale print batches"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T15:37:07Z"
+  created_at: "2026-12-17T15:40:44Z"
