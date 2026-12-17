@@ -1,0 +1,17 @@
+schema_version: 2
+source:
+  repository: "prtmax/opsforge"
+  repository_id: 1043611710
+  sha: "a636d0485c8023d48e7ed6456379423bc95e7bbe"
+  ref_type: "branch"
+  ref_name: "ops/migrate-dyn-ci"
+  run_id: 49944988122
+  run_attempt: 1
+  workflow: ".github/workflows/trigger-branch.yml"
+execution_repository: "0xfe10/dynamic-actions"
+policy: null
+commit:
+  message: "ci(dyn-ci): migrate workflows to dynamic actions"
+  authors: ["0xfe10"]
+dispatch:
+  created_at: "2026-12-17T00:50:01Z"

@@ -1,0 +1,97 @@
+name: "[opsforge] Release helm chart"
+
+on:
+  push:
+    branches:
+      - "**"
+
+jobs:
+  gate:
+    name: Check Source Branch
+    runs-on: ubuntu-slim
+    outputs:
+      should_run: ${{ steps.source.outputs.matches }}
+    steps:
+      - name: Check out workflow metadata
+        uses: actions/checkout@v6
+
+      - name: Resolve source branch
+        id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        with:
+          repository: prtmax/opsforge
+          branches: main
+
+  release-helm-chart:
+    name: Release helm chart
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      packages: write
+      contents: read
+    strategy:
+      matrix:
+        include:
+          - package: 494-simulator-helm
+            path: helm-charts/494-simulator
+            registries: "ghcr"
+          - package: asr-helm
+            path: helm-charts/asr
+            registries: "ghcr,volces"
+          - package: aiprint-helm
+            path: helm-charts/aiprint
+            registries: "ghcr"
+          - package: babosa-helm
+            path: helm-charts/babosa
+            registries: "ghcr"
+          - package: byteone-helm
+            path: helm-charts/byteone
+            registries: "ghcr,volces"
+          - package: labelix-helm
+            path: helm-charts/labelix
+            registries: "ghcr"
+          - package: onestore-helm
+            path: helm-charts/onestore
+            registries: "ghcr"
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Check out opsforge
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/opsforge
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source_context: "true"
+
+      - name: Get Chart Version
+        id: chart_version
+        run: |
+          version=$(yq eval '.version' ${{ matrix.path }}/Chart.yaml)
+          echo "version=$version" >> $GITHUB_OUTPUT
+
+      - name: Chart | Push ghcr
+        if: contains(matrix.registries, 'ghcr')
+        uses: appany/helm-oci-chart-releaser@v0.5.0
+        with:
+          name: ${{ matrix.package }}
+          repository: prtmax/opsforge
+          tag: ${{ steps.chart_version.outputs.version }}
+          path: ${{ matrix.path }}
+          registry: ghcr.io
+          registry_username: "0xfe10"
+          registry_password: ${{ secrets.GH_TOKEN_0XFE10 }}
+          update_dependencies: "true" # Defaults to false
+
+      - name: Chart | Push volces
+        if: contains(matrix.registries, 'volces')
+        uses: appany/helm-oci-chart-releaser@v0.5.0
+        with:
+          name: ${{ matrix.package }}
+          repository: coogz
+          tag: ${{ steps.chart_version.outputs.version }}
+          path: ${{ matrix.path }}
+          registry: money-cn-guangzhou.cr.volces.com
+          registry_username: ${{ secrets.CR_VOLCES_USERNAME_AYN }}
+          registry_password: ${{ secrets.CR_VOLCES_PASSWORD_AYN }}
+          update_dependencies: "true"

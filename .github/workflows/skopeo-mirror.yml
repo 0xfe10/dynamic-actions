@@ -1,0 +1,245 @@
+name: "[opsforge] Mirror Images"
+
+on:
+  push:
+    branches:
+      - "**"
+
+# Credential codes mapping
+# Define your credentials here, referenced by code in the config file
+env:
+  # Source credentials (format: username:password or empty for anonymous)
+  CREDS_ANONYMOUS: ""
+  CREDS_GHCR_ACTOR: "${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}"
+  CREDS_GHCR_0XFE10: "0xfe10:${{ secrets.GT_0XFE10 }}"
+  CREDS_DOCKERHUB: "" # Public images don't need creds
+
+  # Destination credentials
+  CREDS_ACR_SZ: "${{ secrets.CR_ALI_USERNAME_JOECHOW }}:${{ secrets.CR_ALI_PASSWORD_JOECHOW }}"
+  CREDS_ACR_HK: "${{ secrets.CR_ALI_USERNAME_PUNCHX }}:${{ secrets.CR_ALI_PASSWORD_PUNCHX }}"
+
+jobs:
+  parse-config:
+    name: Parse Config
+    runs-on: ubuntu-slim
+    outputs:
+      matrix: ${{ steps.parse.outputs.matrix }}
+      has_images: ${{ steps.parse.outputs.has_images }}
+    steps:
+      - name: Check out workflow metadata
+        uses: actions/checkout@v6
+
+      - name: Resolve source branch
+        id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        with:
+          repository: prtmax/opsforge
+          branches: main
+
+      - name: Check out opsforge
+        if: steps.source.outputs.matches == 'true'
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/opsforge
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+
+      - name: Detect mirror config changes
+        id: changes
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.source.outputs.matches }}" != "true" ]; then
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if git rev-parse --verify HEAD^1 >/dev/null 2>&1; then
+            changed_files=$(git diff --name-only HEAD^1 HEAD)
+          else
+            changed_files=$(git show --pretty="" --name-only HEAD)
+          fi
+
+          if printf '%s\n' "$changed_files" | grep -qx 'mirror-acr/skopeo-config.yaml'; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install yq
+        if: steps.changes.outputs.should_run == 'true'
+        uses: dcarbone/install-yq-action@v1
+
+      - name: Parse mirror config
+        id: parse
+        run: |
+          if [ "${{ steps.changes.outputs.should_run }}" != "true" ]; then
+            echo "has_images=false" >> "$GITHUB_OUTPUT"
+            echo 'matrix={"include":[]}' >> "$GITHUB_OUTPUT"
+            echo "No mirror-acr/skopeo-config.yaml changes on main; skipping mirror."
+            exit 0
+          fi
+
+          CONFIG_FILE="mirror-acr/skopeo-config.yaml"
+
+          # Build matrix JSON from config file
+          # Supports both 'dst-image' (single) and 'dst-images' (array)
+          # If both are provided, they are merged
+          matrix_json=$(yq -o=json '.mirror' "$CONFIG_FILE" | jq -c '[
+            .[] |
+            # Collect all dst images: merge dst-image and dst-images
+            (([.["dst-image"] // empty] + (.["dst-images"] // [])) | unique) as $all_dst |
+            # Expand each dst image into a separate entry
+            .["src-image"] as $src |
+            .["src-creds"] as $src_creds |
+            .["dst-creds"] as $dst_creds |
+            $all_dst[] |
+            {
+              "src-image": $src,
+              "dst-image": .,
+              "src-creds": $src_creds,
+              "dst-creds": $dst_creds
+            }
+          ]')
+
+          echo "Matrix JSON: $matrix_json"
+
+          # Check if there are images to mirror
+          count=$(echo "$matrix_json" | jq 'length')
+          if [ "$count" -gt 0 ]; then
+            echo "has_images=true" >> "$GITHUB_OUTPUT"
+            echo "matrix={\"include\":$matrix_json}" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_images=false" >> "$GITHUB_OUTPUT"
+            echo "matrix={\"include\":[]}" >> "$GITHUB_OUTPUT"
+          fi
+
+          echo "Found $count image(s) to mirror"
+
+  mirror:
+    name: Mirror
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    needs: parse-config
+    if: needs.parse-config.outputs.has_images == 'true'
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix: ${{ fromJson(needs.parse-config.outputs.matrix) }}
+    steps:
+      - name: Resolve credentials
+        id: creds
+        run: |
+          # Function to resolve credential code to actual credentials
+          resolve_creds() {
+            local code="$1"
+            case "$code" in
+              "anonymous")
+                echo ""
+                ;;
+              "ghcr-actor")
+                echo "${{ env.CREDS_GHCR_ACTOR }}"
+                ;;
+              "ghcr-0xfe10")
+                echo "${{ env.CREDS_GHCR_0XFE10 }}"
+                ;;
+              "dockerhub")
+                echo "${{ env.CREDS_DOCKERHUB }}"
+                ;;
+              "acr-sz")
+                echo "${{ env.CREDS_ACR_SZ }}"
+                ;;
+              "acr-hk")
+                echo "${{ env.CREDS_ACR_HK }}"
+                ;;
+              *)
+                echo ""
+                ;;
+            esac
+          }
+
+          # Resolve both src and dst credentials
+          echo "src=$(resolve_creds "${{ matrix.src-creds }}")" >> "$GITHUB_OUTPUT"
+          echo "dst=$(resolve_creds "${{ matrix.dst-creds }}")" >> "$GITHUB_OUTPUT"
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Install crane for config verification
+        run: |
+          set -euo pipefail
+          curl -fsSL https://github.com/google/go-containerregistry/releases/download/v0.22.1/go-containerregistry_Linux_x86_64.tar.gz -o /tmp/crane.tgz
+          echo "0ab7a1d6932a213aed964ce97666c3077fe691c8606413674a8b3e0b9ec4cda0  /tmp/crane.tgz" | sha256sum -c -
+          sudo tar -xzf /tmp/crane.tgz -C /usr/local/bin crane
+          rm -f /tmp/crane.tgz
+
+      - name: Mirror image with BuildKit gzip push
+        id: copy
+        env:
+          SRC_IMAGE: ${{ matrix.src-image }}
+          DST_IMAGE: ${{ matrix.dst-image }}
+          SRC_CREDS: ${{ steps.creds.outputs.src }}
+          DST_CREDS: ${{ steps.creds.outputs.dst }}
+        run: |
+          set -euo pipefail
+          registry_of() {
+            local ref="$1"
+            local first="${ref%%/*}"
+            if [[ "$first" == *.* || "$first" == *:* || "$first" == "localhost" ]]; then
+              echo "$first"
+            else
+              echo "index.docker.io"
+            fi
+          }
+
+          src_reg="$(registry_of "$SRC_IMAGE")"
+          dst_reg="$(registry_of "$DST_IMAGE")"
+
+          if [ -n "$SRC_CREDS" ]; then
+            src_user="${SRC_CREDS%%:*}"
+            src_pass="${SRC_CREDS#*:}"
+            printf '%s' "$src_pass" | docker login "$src_reg" -u "$src_user" --password-stdin
+          fi
+          if [ -n "$DST_CREDS" ]; then
+            dst_user="${DST_CREDS%%:*}"
+            dst_pass="${DST_CREDS#*:}"
+            printf '%s' "$dst_pass" | docker login "$dst_reg" -u "$dst_user" --password-stdin
+          fi
+
+          # Use BuildKit (proven in dsh-superagent-image.yml on 459 MiB layers to Shenzhen Personal ACR):
+          # compression=gzip,force-compression=true converts any +zstd layers to +gzip while keeping rootfs.diff_ids and runtime Config identical.
+          mkdir -p /tmp/empty-ctx
+          printf 'FROM %s\n' "$SRC_IMAGE" > /tmp/empty-ctx/Dockerfile
+
+          for attempt in 1 2 3; do
+            echo "BuildKit mirror attempt $attempt/3: $SRC_IMAGE -> $DST_IMAGE"
+            rm -f /tmp/meta.json
+            if timeout --kill-after=15 3600 docker buildx build \
+              --platform linux/amd64 \
+              --provenance=false \
+              --sbom=false \
+              --output "type=image,name=$DST_IMAGE,push=true,compression=gzip,force-compression=true" \
+              --metadata-file /tmp/meta.json \
+              /tmp/empty-ctx; then
+              src_cfg_sha="$(crane config "$SRC_IMAGE" | jq -S '{architecture, os, diff_ids: .rootfs.diff_ids, cmd: .config.Cmd, entrypoint: .config.Entrypoint, env: .config.Env, user: .config.User, workdir: .config.WorkingDir}' | sha256sum | awk '{print $1}')"
+              dst_cfg_sha="$(crane config "$DST_IMAGE" | jq -S '{architecture, os, diff_ids: .rootfs.diff_ids, cmd: .config.Cmd, entrypoint: .config.Entrypoint, env: .config.Env, user: .config.User, workdir: .config.WorkingDir}' | sha256sum | awk '{print $1}')"
+              echo "Config/diff_ids SHA256: src=$src_cfg_sha dst=$dst_cfg_sha"
+              [ "$src_cfg_sha" = "$dst_cfg_sha" ]
+              dst_digest="$(jq -r '."containerimage.digest"' /tmp/meta.json)"
+              echo "Mirrored digest: $dst_digest"
+              echo "dst_digest=$dst_digest" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Attempt $attempt failed or timed out; retrying in 5s..."
+            sleep 5
+          done
+          exit 1
+
+      - name: Summary
+        run: |
+          echo "### ✅ Image Mirrored" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| Field | Value |" >> $GITHUB_STEP_SUMMARY
+          echo "|-------|-------|" >> $GITHUB_STEP_SUMMARY
+          echo "| Source | \`${{ matrix.src-image }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| Target | \`${{ matrix.dst-image }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| Target Digest | \`${{ steps.copy.outputs.dst_digest }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| Src Creds | \`${{ matrix.src-creds }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| Dst Creds | \`${{ matrix.dst-creds }}\` |" >> $GITHUB_STEP_SUMMARY
