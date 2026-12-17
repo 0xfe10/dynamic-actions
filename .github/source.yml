@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3e9320b72469b1cfb8e922bc9c7401ed5c9335ea"
+  sha: "384459510c4cb91955ca5e9b17c558d58cd09c9f"
   ref_type: "branch"
-  ref_name: "feat/non-ios-ble-discovery"
-  run_id: 50008057046
+  ref_name: "fix/loading-1129"
+  run_id: 50008578553
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(device): merge main to include the settings icon test fix"
+  message: "fix(widgets): show shared loading motion and honor dialog transitions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:14:43Z"
+  created_at: "2026-12-17T08:17:50Z"
