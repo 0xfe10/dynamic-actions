@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a8f346e1cfc1ae4fa19377806a2cb901a70b852f"
+  sha: "17e874dfc047fce54e6a9aaf9509c203cf7a29dc"
   ref_type: "branch"
-  ref_name: "fix/creative-cache-1747"
-  run_id: 50110782794
+  ref_name: "main"
+  run_id: 50112682185
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "docs(editor): clarify cache and sticker recovery comments"
+  message: "feat(launch): require profile consent before opening Home (#1164)\n\nCloses #1054"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:12:50Z"
+  created_at: "2026-12-17T17:22:04Z"
