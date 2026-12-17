@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "96b02186a31363955a9ab557f26bd23d6f8d113b"
+  sha: "8b62e3af6ff800e361812b6340e880eca53b1e56"
   ref_type: "branch"
   ref_name: "feat/runtime-areas-1068"
-  run_id: 50136999698
+  run_id: 50138257339
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(mercury): pin generated area client and align catalog permission expectations"
+  message: "fix(mercury): localize profile region paths and reject orphan labels"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T19:21:25Z"
+  created_at: "2026-12-17T19:27:41Z"
