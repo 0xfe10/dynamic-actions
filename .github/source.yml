@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "037ebbfaf32cdd1e8820bf0915420d24ba9dc4d0"
+  sha: "d7c5810f846e604c05ee24f3856bff1bf51384ed"
   ref_type: "branch"
-  ref_name: "lxw06"
-  run_id: 50097873420
+  ref_name: "feat/lucid-paper-labels"
+  run_id: 50098345891
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): integrate normalized crops into the shared certificate preview"
-  authors: ["0xfe10","chenanshun"]
+  message: "test(lucid): expect configured paper names in host preview flow"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:13:11Z"
+  created_at: "2026-12-17T16:15:18Z"
