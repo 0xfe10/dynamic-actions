@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "27079a9c2e951bf9770e88c58a8ce62f24a3691c"
+  sha: "9b6349ea074561f0c0ae631413159d99043080b9"
   ref_type: "branch"
-  ref_name: "codex/fix-graffiti-preview"
-  run_id: 50095396284
+  ref_name: "fix/web-editor-horizontal-scroll"
+  run_id: 50095418347
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(editor): integrate template and draft fixes from main"
-  authors: ["0xfe10","chenanshun"]
+  message: "fix(template-editor-web): support mouse scrolling in horizontal lists"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:00:36Z"
+  created_at: "2026-12-17T16:00:53Z"
