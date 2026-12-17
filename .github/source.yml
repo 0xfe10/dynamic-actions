@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1afcd4aa470d7419879ae7064ff499fdf5a3a740"
+  sha: "bf6f35d022670b16bd74b3aafef5ca830692ef9e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49750824869
+  ref_name: "ao/video-slots/remote-video-slots"
+  run_id: 50101578974
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): pin editor with web font registration fix (#967)"
+  message: "feat(resources): support remote presentation video slots"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T08:12:08Z"
+  created_at: "2026-12-17T16:30:08Z"
