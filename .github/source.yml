@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "373c5b564669232d71797f0df28ac2d47a56ed10"
+  sha: "31a0a5d40a5eb37184ef2571e9984fe65585d549"
   ref_type: "branch"
-  ref_name: "fix/print-image-pick-policy"
-  run_id: 50103681237
+  ref_name: "main"
+  run_id: 50103665758
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(images): cap source pixels before allocating picker frames"
+  message: "perf(editor): preserve photo resolution in print and image cutting (#1150)\n\nCloses #1144"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:39:35Z"
+  created_at: "2026-12-17T16:39:36Z"
