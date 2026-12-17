@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "681209b38aa541ce48223a0d7049c70ac63d8770"
+  sha: "aae3280805d41d98979124589eec991e838d5d23"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50100328700
+  ref_name: "fix/editor-favorites-auth"
+  run_id: 50101348752
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel_build): detect active sessions before resource verification (#1159)\n\nProbe the checkout lock before validating local resources and report how to exit an active session and retry. Cover competing commands, restored assets, and missing directory declarations.\n\nCloses #1136"
+  message: "fix(editor): hide template Favorites when signed out"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:24:23Z"
+  created_at: "2026-12-17T16:28:52Z"
