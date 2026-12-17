@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4606bf3de5f5f212bdec7fbf7d1ce34f8daec9db"
+  sha: "103a4ebfbc8b82fbce84c678a59613f63bbf73db"
   ref_type: "branch"
-  ref_name: "fix/print-image-pick-policy"
-  run_id: 50102815184
+  ref_name: "main"
+  run_id: 50103603049
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(tests): settle collage preview and dispose the fixture before teardown"
-  authors: ["0xfe10","chenanshun"]
+  message: "fix(lucid): remove top paper-size switcher row from Print Preview (#1158)\n\nCloses #1152\nCloses #1138"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:35:41Z"
+  created_at: "2026-12-17T16:39:16Z"
