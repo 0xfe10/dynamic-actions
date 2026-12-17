@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "62fb922fa0e91c70ff6d587d06871e73c00aa7b8"
+  sha: "6b04bb41cac6f1f62b7a96918983aa67f8e832b1"
   ref_type: "branch"
-  ref_name: "feat/areas-client-1068"
-  run_id: 50130892850
+  ref_name: "feat/require-printer-1153"
+  run_id: 50131988315
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(runtime): merge main for generated client verification"
-  authors: ["0xfe10","chenanshun"]
+  message: "test(rigel): connect before picking a photo in the preview flow"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T18:51:00Z"
+  created_at: "2026-12-17T18:56:30Z"
