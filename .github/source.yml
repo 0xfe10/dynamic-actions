@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "0555ea0b9e4bd17dbbba13a6a2e331d89fcd1c1b"
+  sha: "fc2c0eb305305e1a5c8cb3bc6d97fec43ed08c2c"
   ref_type: "branch"
   ref_name: "feat/device-packet-observation"
-  run_id: 49953832709
+  run_id: 49954569175
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(device-adapter): observe packet timing and transfer statistics"
+  message: "fix(device-adapter): share equal broadcast streams across active listeners"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T01:48:52Z"
+  created_at: "2026-12-17T01:53:46Z"
