@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "291b5399926e6976561189c74057b22653d1619a"
+  sha: "00d811a9f5e15ad2b49115d5fca759c6a39495df"
   ref_type: "branch"
   ref_name: "fix/loading-1129"
-  run_id: 50009790660
+  run_id: 50010406655
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(widgets): defer replacement loading until the previous exit finishes"
+  message: "fix(widgets): ignore repeated taps on an exiting loading mask"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:25:02Z"
+  created_at: "2026-12-17T08:28:47Z"
