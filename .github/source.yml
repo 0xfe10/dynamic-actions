@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3ec30784cce2bf5675423f7fb8487eaabfd6c004"
+  sha: "31959860be6e0a5530fbf29235a7c4f782ed8d50"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 49958318135
+  run_id: 49964678175
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(developer): retain and share Bluetooth transfer timings from Mine (#1122)\n\nAdd bounded per-job and per-layer timing files, localized log management, native export, and a two-finger hold on Mine. Update printer SDK pins and verify retention, gesture cancellation, export and session behavior."
-  authors: ["0xfe10"]
+  message: "Merge remote-tracking branch 'origin/main'"
+  authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-17T02:20:03Z"
+  created_at: "2026-12-17T03:06:12Z"
