@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dd3925c0bee5fdf1d04bb2235d0c4aa497da4741"
+  sha: "eb694d886bed2a5b0f681c5e0840fa26fccf8ea0"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50105316088
+  ref_name: "feat/lucid-preview-crop"
+  run_id: 50105614299
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): preserve brush preview colors and graffiti sharpness (#1141)\n\nKeep the two double-line previews untinted, adapt monochrome brushes to the tile background and cache strokes at device resolution."
-  authors: ["chenanshun"]
+  message: "chore(lucid): reconcile preview tests with the updated paper controls"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:47:34Z"
+  created_at: "2026-12-17T16:48:45Z"
