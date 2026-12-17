@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "11b7cdfa0213e1e65964e774ff760f504792f910"
+  sha: "27b0509df4a86d9ace5aff395029115f17b7901d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50012515473
+  ref_name: "feat/developer-transfer-settings"
+  run_id: 50013527026
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(widgets): show shared loading motion and protect dialog handoffs (#1134)\n\nCloses #1129"
+  message: "feat(developer): add unified print transfer chunk settings and floating display clear"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:41:08Z"
+  created_at: "2026-12-17T08:47:31Z"
