@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ecce1c65e36faca552c996fb89595dca883b2b5b"
+  sha: "66ac5127aa38b5559db6b82cb0eb8f67027fd22d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49870610136
+  ref_name: "chore/upgrade-allblue-0.4.4"
+  run_id: 49946525785
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): reset dye layer reveals when the print sheet changes (#1118)\n\nClear both layer identities on a sheet change so a skipped preparation frame cannot carry the previous reveal into the next page. Cover four consecutive sheets in a widget test."
+  message: "chore(deps): upgrade ALLBlue to 0.4.4 and bump psdk pin"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T18:21:23Z"
+  created_at: "2026-12-17T00:59:55Z"
