@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "045212ba3153269e39a954565651dfa7fe22bf5b"
+  sha: "808bef2a770989b81fca41dccbfc4effff2df38c"
   ref_type: "branch"
-  ref_name: "feat/lucid-paper-labels"
-  run_id: 50119820968
+  ref_name: "main"
+  run_id: 50122146152
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(lucid): merge main with collage fixture cleanup"
+  message: "fix(editor): hide template Favorites when signed out (#1166)\n\nCloses #1165"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:56:39Z"
+  created_at: "2026-12-17T18:07:51Z"
