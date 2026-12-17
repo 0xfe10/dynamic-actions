@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "a28d0b64e5a2ae8aec9958d5389e01af5ab1839d"
+  sha: "5a097a2d795bf6bef623f72a2b95bf96ea8c963c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49840024311
+  ref_name: "chore/upgrade-allblue-0.4.4"
+  run_id: 49945510916
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): enable bounded IVT credit fallback on auto profile (#160)"
+  message: "chore(deps): upgrade Dart ALLBlue dependencies to 0.4.4"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-16T16:00:20Z"
+  created_at: "2026-12-17T00:53:12Z"
