@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "557059f4c65c0d00ce686ae1d5d54606c7282b6d"
+  sha: "8ef2475aadd1eb697a54505811064dfe9d0f9808"
   ref_type: "branch"
-  ref_name: "permission"
-  run_id: 50040170748
+  ref_name: "main"
+  run_id: 50040925747
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(permissions): bind console checks to signed sessions and isolate role edits"
-  authors: ["0xfe10"]
+  message: "feat(permissions): enforce console role grants and preserve client access (#215)\n\nPreserve legacy Woodii node grants until explicitly configured. Protect administrator routes, isolate role edits, surface bootstrap errors and reject unverified Malus sessions."
+  authors: ["caiwei12"]
 dispatch:
-  created_at: "2026-12-17T11:16:24Z"
+  created_at: "2026-12-17T11:20:50Z"
