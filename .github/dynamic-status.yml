@@ -30,6 +30,7 @@ source_reporting:
   - prtmax/labelix
   - prtmax/onestore
   - prtmax/openapps
+  - prtmax/opsforge
   - prtmax/psdk
   - prtmax/qurator
   - prtmax/sidecar
