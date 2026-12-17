@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "41a98e373cbf9aa6a70c396813ff4f0b8415c33f"
+  sha: "78be5c66d4cc92dc5dc18658f67170611c1c01e7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50113731074
+  ref_name: "fix/localization-1063"
+  run_id: 50116612539
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(images): preserve original print photos within picker budgets (#1149)\n\nCloses #1147"
+  message: "fix(localization): preserve editor control IDs and stop late language refreshes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:26:50Z"
+  created_at: "2026-12-17T17:40:42Z"
