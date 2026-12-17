@@ -3,15 +3,15 @@ source:
   repository: "prtmax/openapps"
   repository_id: 1026076912
   sha: "20652972171d335223a87a8606c51d70923babc3"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49956222332
+  ref_type: "tag"
+  ref_name: "v0.7.77-openapps"
+  run_id: 49956347891
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "docs(ota): document optional gzip transport for firmware upgrades"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-17T02:05:45Z"
+  created_at: "2026-12-17T02:06:07Z"
