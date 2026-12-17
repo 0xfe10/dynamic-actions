@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ec056b38c9a2cdc8961814608bb6556a60ef07bc"
+  sha: "d8c57855d7f1cd30dbdc97965ecb418190839952"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50101523054
+  ref_name: "fix/editor-favorites-auth"
+  run_id: 50101966343
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(telemetry): track active TX duration for average send speed (#1156)"
+  message: "docs(editor): clarify Favorites session handling in English"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:29:42Z"
+  created_at: "2026-12-17T16:31:59Z"
