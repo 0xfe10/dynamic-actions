@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9039f0b54e4cd6c53ff19d651089e00deaed6cb2"
+  sha: "acd502ee8d4da931512ce5312e30de8c9a22b8f4"
   ref_type: "branch"
-  ref_name: "feat/runtime-areas-1068"
-  run_id: 50139515773
+  ref_name: "main"
+  run_id: 50147457386
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): negotiate weighted area languages consistently across profiles"
+  message: "feat(mercury): serve localized administrative areas for user profiles (#971)\n\nImplement the backend for prtmax/orion#1068 with scoped area listing, localized profile selections and the corresponding generated client pin."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T19:33:50Z"
+  created_at: "2026-12-17T20:14:33Z"
