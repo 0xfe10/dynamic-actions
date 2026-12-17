@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ff9ecf905558832d9961e061014b61d7bbaa596e"
+  sha: "91535420ca9dd49373791fcf32a4f01ae68b9761"
   ref_type: "branch"
-  ref_name: "feat/h20-multipage-ui"
-  run_id: 50069964868
+  ref_name: "feat/h20-progress-multipage"
+  run_id: 50072941633
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): support waitingForPaper phase and align multi-page print progress UI"
+  message: "feat(rgb): integrate psdk RgbPrintSession for H20 progress and multi-sheet waiting"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T13:59:41Z"
+  created_at: "2026-12-17T14:14:04Z"
