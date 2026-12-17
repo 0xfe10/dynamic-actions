@@ -4,8 +4,8 @@ source:
   repository_id: 1036077198
   sha: "e98e08b091eac64a5abd8c8251924dc3bf9749c4"
   ref_type: "tag"
-  ref_name: "v0.7.69-byteone"
-  run_id: 49956515621
+  ref_name: "v0.7.70-byteone"
+  run_id: 50001482628
   run_attempt: 1
   workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "feat(ota): add default-off firmware gzip compression switch"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-17T02:07:33Z"
+  created_at: "2026-12-17T07:31:50Z"
