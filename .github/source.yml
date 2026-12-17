@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "7423a8645a1622de38fd6d1309b6d56e2d39ab85"
+  sha: "7eed1c1ca6ae4c2212c70824ddb772cd92ebf909"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50013402032
+  ref_name: "feat/rgb-events-and-multipage"
+  run_id: 50069582985
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(coloton): handle 0x02/0x07 print task start error codes with wait and retry (#163)"
+  message: "feat(rgb): add unified printer events, RGB frame parser, and multi-page session"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:46:29Z"
+  created_at: "2026-12-17T13:57:34Z"
