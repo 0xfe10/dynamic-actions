@@ -4,14 +4,14 @@ source:
   repository_id: 1110430942
   sha: "a0082db3af8308b2bf73d93b9155aedfd2c36ae3"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49240162183
+  ref_name: "permission"
+  run_id: 49940518407
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(rubus): \u4fee\u590d\u7269\u8054\u7f51\u5361\u5bfc\u5165\u63a5\u53e3 OpenAPI \u6807\u7b7e\u5bfc\u81f4\u7684\u542f\u52a8\u5931\u8d25"
-  authors: ["mijjjj"]
+  authors: ["caiwei12"]
 dispatch:
-  created_at: "2026-12-14T08:01:17Z"
+  created_at: "2026-12-17T00:21:37Z"
