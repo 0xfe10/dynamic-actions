@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "af78f7f7c14dd917113817220e39e2109e1a78c2"
+  sha: "7423a8645a1622de38fd6d1309b6d56e2d39ab85"
   ref_type: "branch"
-  ref_name: "fix/coloton-buffer-wait"
-  run_id: 50011793749
+  ref_name: "main"
+  run_id: 50013402032
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(coloton): handle 0x02/0x07 print task start error codes with wait and retry"
+  message: "fix(coloton): handle 0x02/0x07 print task start error codes with wait and retry (#163)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:37:04Z"
+  created_at: "2026-12-17T08:46:29Z"
