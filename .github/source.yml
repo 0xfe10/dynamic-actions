@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "103a4ebfbc8b82fbce84c678a59613f63bbf73db"
+  sha: "373c5b564669232d71797f0df28ac2d47a56ed10"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50103603049
+  ref_name: "fix/print-image-pick-policy"
+  run_id: 50103681237
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): remove top paper-size switcher row from Print Preview (#1158)\n\nCloses #1152\nCloses #1138"
+  message: "fix(images): cap source pixels before allocating picker frames"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:39:16Z"
+  created_at: "2026-12-17T16:39:35Z"
