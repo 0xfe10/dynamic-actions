@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6dec0cc5bd5147a76d48cdea0fd911ddea0cbc00"
+  sha: "7cf20c12a52dd84e60b1f43740d0c2fcfb5be790"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50077962193
+  ref_name: "fix/h20-progress-sync"
+  run_id: 50081349081
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rgb,lucid): H20 firmware progress, multi-sheet waiting, and updated multi-page UI (#1142)\n\n* feat(lucid): support waitingForPaper phase and align multi-page print progress UI\n\n* feat(rgb): integrate psdk RgbPrintSession for H20 progress and multi-sheet waiting"
+  message: "fix(rgb,lucid): sync H20 progress animation and bump psdk session watchdog"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T14:38:24Z"
+  created_at: "2026-12-17T14:54:28Z"
