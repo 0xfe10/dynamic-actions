@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0c75fd7953c636246d7425db65a0e782850dfef8"
+  sha: "5518c63f005911ccad583d5828d29e0b4f35f816"
   ref_type: "branch"
-  ref_name: "lxw05"
-  run_id: 49984426710
+  ref_name: "main"
+  run_id: 49984711869
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print-preview): integrate certificate printing with unified preview and resolve Foundation failures"
-  authors: ["0xfe10","chenanshun","jiangchengze"]
+  message: "feat(lucid): implement Lanhu print completion toast and error dialogs (#1121)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T05:32:36Z"
+  created_at: "2026-12-17T05:34:23Z"
