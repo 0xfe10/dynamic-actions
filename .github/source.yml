@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f93418f78611f08518dc8590f9f968494946cff7"
+  sha: "f011bb1a091d82de3259f318622ca07fceae3840"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50018257014
+  run_id: 50018273724
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): bump psdk pin to 7423a864 for Coloton buffer wait retry (#1137)"
+  message: "feat(developer): add unified print transfer chunk settings and floating display clear (#1135)\n\n* feat(developer): add unified print transfer chunk settings and floating display clear\n\n* fix(developer): keep floating bar speed and duration visible with long printer names\n\n* test(rigel_platform): reassemble chunked ESC frames in Bluetooth gateway fake"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T09:14:36Z"
+  created_at: "2026-12-17T09:14:56Z"
