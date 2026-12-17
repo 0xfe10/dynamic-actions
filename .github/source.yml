@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "27b0509df4a86d9ace5aff395029115f17b7901d"
+  sha: "b6dc30d56a9c234c3ed1ed027c0867062208c5aa"
   ref_type: "branch"
-  ref_name: "feat/developer-transfer-settings"
-  run_id: 50013527026
+  ref_name: "chore/bump-psdk-coloton-buffer-wait"
+  run_id: 50014370045
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(developer): add unified print transfer chunk settings and floating display clear"
+  message: "chore(deps): bump psdk pin to 7423a864 for Coloton buffer wait retry"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:47:31Z"
+  created_at: "2026-12-17T08:52:22Z"
