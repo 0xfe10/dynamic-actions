@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "529f5fdad9dc9965575700fce2d4a73079de6b5e"
+  sha: "6eee2f979f4de87959064b748c071ba5e3ba9e60"
   ref_type: "branch"
   ref_name: "permission"
-  run_id: 50001568538
+  run_id: 50038612424
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix\uff1a\u4fee\u6539\u6743\u9650\u7801\u663e\u793a\u6837\u5f0f"
-  authors: ["caiwei1"]
+  message: "fix(permissions): enforce console grants and preserve legacy client access"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T07:32:22Z"
+  created_at: "2026-12-17T11:07:45Z"
