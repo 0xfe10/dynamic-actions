@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7dc00033af0dcca7dc626000112a1b9742a2464c"
+  sha: "1ec3a9c088435978997b42ac6950f0c68383f878"
   ref_type: "branch"
-  ref_name: "lxw06"
-  run_id: 50089344518
+  ref_name: "chenas"
+  run_id: 50090409593
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): sync preview progress updates from main"
+  message: "fix(editor): migrate legacy draft effects when operations are missing"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T15:31:45Z"
+  created_at: "2026-12-17T15:37:07Z"
