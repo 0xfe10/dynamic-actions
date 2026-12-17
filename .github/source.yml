@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e5bfd2178b7e4f3ecd802133d883faafb5bb304e"
+  sha: "b998b3e630231f354981671c889bafbf6f9c77b7"
   ref_type: "branch"
-  ref_name: "feat/normalized-crop-1145"
-  run_id: 50087714064
+  ref_name: "fix/print-image-pick-policy"
+  run_id: 50087992995
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print-preview): apply normalized crops in a bounded single raster pass"
+  message: "fix(images): preserve original print photos within picker budgets"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T15:24:06Z"
+  created_at: "2026-12-17T15:25:23Z"
