@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "75184009af41cbbafa61f2a539fc1b2d67e39979"
+  sha: "c264bf561c4e428fe7433c68f0cb0f2e8e893547"
   ref_type: "branch"
-  ref_name: "codex/fix-graffiti-preview"
-  run_id: 50096320897
+  ref_name: "main"
+  run_id: 50096861956
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): retain adaptive contrast for monochrome brush previews"
+  message: "feat(print-preview): apply normalized crops in a bounded single raster pass (#1148)\n\nCloses #1145"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:06:54Z"
+  created_at: "2026-12-17T16:09:08Z"
