@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "093e5859bfd30a8cf7243834eb368f0440aca392"
+  sha: "501f0172bf5152a4e4ec9879cc327dfd7f5c6b37"
   ref_type: "branch"
-  ref_name: "fix/runtime-legal-kind"
-  run_id: 50112715223
+  ref_name: "main"
+  run_id: 50113588463
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): describe runtime legal document kinds as named strings"
+  message: "feat(resources): support remote presentation video slots (#968)\n\nManage app-scoped H.264 MP4 slots and deliver signed, digest-bound video descriptors through runtime configuration. Keep videos out of native packages."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:22:07Z"
+  created_at: "2026-12-17T17:26:00Z"
