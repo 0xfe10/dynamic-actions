@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e8cda9e66079e6fdd45fc22f517aa121338c0f36"
+  sha: "5b99a06c1760e6713f2372c672cbe7bdf311ecca"
   ref_type: "branch"
   ref_name: "feat/developer-transfer-settings"
-  run_id: 50015403969
+  run_id: 50016846679
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(developer): keep floating bar speed and duration visible with long printer names"
+  message: "test(rigel_platform): reassemble chunked ESC frames in Bluetooth gateway fake"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:58:22Z"
+  created_at: "2026-12-17T09:06:29Z"
