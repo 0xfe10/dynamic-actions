@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "00d811a9f5e15ad2b49115d5fca759c6a39495df"
+  sha: "052a6e38d570817cea988696cb0ffafafc74c047"
   ref_type: "branch"
-  ref_name: "fix/loading-1129"
-  run_id: 50010406655
+  ref_name: "main"
+  run_id: 50012408987
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(widgets): ignore repeated taps on an exiting loading mask"
+  message: "feat(device): gate non-iOS BLE discovery by model and keep iOS BLE-only (#1133)\n\nRespect the printer catalog BLE opt-in, preserve selectable radio links at shared addresses and label both channels in discovery. Filter Classic results and saved entries on iOS.\n\nCloses #1132"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T08:28:47Z"
+  created_at: "2026-12-17T08:40:42Z"
