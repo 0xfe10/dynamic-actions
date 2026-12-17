@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7f78992785cce1eb674fffad37c227840e926f3c"
+  sha: "ec056b38c9a2cdc8961814608bb6556a60ef07bc"
   ref_type: "branch"
-  ref_name: "feat/lucid-preview-crop"
-  run_id: 50101370114
+  ref_name: "main"
+  run_id: 50101523054
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): require adapter support before applying preview crops"
+  message: "fix(telemetry): track active TX duration for average send speed (#1156)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:29:10Z"
+  created_at: "2026-12-17T16:29:42Z"
