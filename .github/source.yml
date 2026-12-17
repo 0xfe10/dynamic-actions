@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "bf6f35d022670b16bd74b3aafef5ca830692ef9e"
+  sha: "c213d389809535e2936d952947737cfcd3796b3c"
   ref_type: "branch"
   ref_name: "ao/video-slots/remote-video-slots"
-  run_id: 50101578974
+  run_id: 50103303539
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(resources): support remote presentation video slots"
+  message: "fix(resources): validate AVC parameter sets and document upload limits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T16:30:08Z"
+  created_at: "2026-12-17T16:37:52Z"
