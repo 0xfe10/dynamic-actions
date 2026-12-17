@@ -3,15 +3,15 @@ source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
   sha: "7cdc8991017656ca26ac65de2f94a9be1d1f502b"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 49762419452
+  ref_type: "tag"
+  ref_name: "v0.7.68-byteone"
+  run_id: 49942333156
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "feat(ota): add CGO HPatchLite upgrades and unify delta type configuration"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-16T09:19:07Z"
+  created_at: "2026-12-17T00:33:14Z"
