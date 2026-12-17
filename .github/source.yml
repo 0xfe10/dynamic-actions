@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "66ac5127aa38b5559db6b82cb0eb8f67027fd22d"
+  sha: "233ea28ee09c23df22cfb5ef4a0851216a4fa2b4"
   ref_type: "branch"
-  ref_name: "chore/upgrade-allblue-0.4.4"
-  run_id: 49946525785
+  ref_name: "main"
+  run_id: 49948441176
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): upgrade ALLBlue to 0.4.4 and bump psdk pin"
+  message: "chore(deps): upgrade ALLBlue to 0.4.4 and bump psdk pin (#1120)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T00:59:55Z"
+  created_at: "2026-12-17T01:12:22Z"
