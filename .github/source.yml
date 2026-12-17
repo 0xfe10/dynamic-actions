@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "6eee2f979f4de87959064b748c071ba5e3ba9e60"
+  sha: "a41d0763bbed277709c3dbc3f169283fb7b3a60f"
   ref_type: "branch"
   ref_name: "permission"
-  run_id: 50038612424
+  run_id: 50038967713
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(permissions): enforce console grants and preserve legacy client access"
+  message: "fix(permissions): guard user administration and allow session logout"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T11:07:45Z"
+  created_at: "2026-12-17T11:09:50Z"
