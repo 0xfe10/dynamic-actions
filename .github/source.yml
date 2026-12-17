@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "326b2d3c9bb44882d9ba30c779651420a4ffdea2"
+  sha: "79980f80038fad97ec3e97400304a4277565eeb1"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50123071548
+  run_id: 50123178549
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): add non-destructive crop to print preview (#1162)\n\nCloses #1146"
+  message: "fix(localization): keep app UI in the selected language across navigation (#1167)\n\nCloses #1063"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T18:12:24Z"
+  created_at: "2026-12-17T18:13:21Z"
