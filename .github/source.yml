@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dcc879507348f6591c90cabd598116655704bcc1"
+  sha: "07bb89dbc2cee2b82a1dafb2320d4ff3fe893213"
   ref_type: "branch"
-  ref_name: "feat/lucid-paper-labels"
-  run_id: 50093280427
+  ref_name: "fix/lucid-preview-1152"
+  run_id: 50093919139
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): separate physical print paper dimensions from display labels"
+  message: "fix(lucid): remove top paper-size switcher row from Print Preview (#1138)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T15:49:50Z"
+  created_at: "2026-12-17T15:52:55Z"
