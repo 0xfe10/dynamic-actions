@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5b99a06c1760e6713f2372c672cbe7bdf311ecca"
+  sha: "f93418f78611f08518dc8590f9f968494946cff7"
   ref_type: "branch"
-  ref_name: "feat/developer-transfer-settings"
-  run_id: 50016846679
+  ref_name: "main"
+  run_id: 50018257014
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(rigel_platform): reassemble chunked ESC frames in Bluetooth gateway fake"
+  message: "chore(deps): bump psdk pin to 7423a864 for Coloton buffer wait retry (#1137)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T09:06:29Z"
+  created_at: "2026-12-17T09:14:36Z"
