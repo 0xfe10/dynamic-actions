@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "8ef2475aadd1eb697a54505811064dfe9d0f9808"
+  sha: "c21846faf53cb6629e37e34bd74ed9536fd3aa01"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50040925747
+  ref_name: "ao/labelix-permissions/legacy-console-grants"
+  run_id: 50065181834
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(permissions): enforce console role grants and preserve client access (#215)\n\nPreserve legacy Woodii node grants until explicitly configured. Protect administrator routes, isolate role edits, surface bootstrap errors and reject unverified Malus sessions."
-  authors: ["caiwei12"]
+  message: "fix(permissions): restore legacy cloud print and invocation limit grants"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T11:20:50Z"
+  created_at: "2026-12-17T13:34:59Z"
