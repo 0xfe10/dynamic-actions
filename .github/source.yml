@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "79980f80038fad97ec3e97400304a4277565eeb1"
+  sha: "83022dcf8eed702c16b517259acd816f590b2536"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50123178549
+  ref_name: "lxw06"
+  run_id: 50123243637
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(localization): keep app UI in the selected language across navigation (#1167)\n\nCloses #1063"
-  authors: ["0xfe10"]
+  message: "chore(orion): sync main to include collage test teardown fix"
+  authors: ["0xfe10","chenanshun"]
 dispatch:
-  created_at: "2026-12-17T18:13:21Z"
+  created_at: "2026-12-17T18:13:22Z"
