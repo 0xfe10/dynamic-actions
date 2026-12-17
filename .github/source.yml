@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fc05c07216ba0d8de2565edc5fc50806cb9f10e0"
+  sha: "2086bc6d4ab120683ac467511efc87c7d05b27a0"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50125410045
+  run_id: 50125797537
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): separate physical print paper dimensions from display labels (#1157)\n\nCloses #1151"
+  message: "fix(editor): share asset requests and recover stale sticker revisions (#1168)\n\nPreserve permanent public cover paths, bound sticker history, isolate file queues and refresh stale sticker detail once. Related to #482, #505 and #485."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T18:23:52Z"
+  created_at: "2026-12-17T18:25:43Z"
