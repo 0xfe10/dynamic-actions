@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dcbb3e0dfe69d946b7b4948e9e866c23d3c2dd4c"
+  sha: "5f289264e2795622e4721f797b2abb6d941167ab"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50133818476
+  run_id: 50135871213
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print-preview,lucid): require a connected printer for paper-sized flows (#1171)\n\nCloses #1153"
+  message: "feat(runtime): generate administrative area client (#1163)\n\nGenerate the localized administrative area operation and response models for #1068."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T19:05:52Z"
+  created_at: "2026-12-17T19:16:19Z"
