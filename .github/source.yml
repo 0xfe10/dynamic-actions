@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1fd1e6989481d38b1019125186bdbeb9e4a587e0"
+  sha: "ce6eed16d0d5c32fe6ce51910b63f31899d0ad1d"
   ref_type: "branch"
-  ref_name: "fix/android-label-1780"
-  run_id: 50224295715
+  ref_name: "fix/template-wasm-browser"
+  run_id: 50225280300
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-build): share native identity, permissions and assets across pinned and assembled builds"
+  message: "fix(ci): pin the template editor Wasm test browser"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T04:23:41Z"
+  created_at: "2026-12-18T04:31:34Z"

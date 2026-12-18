@@ -175,6 +175,18 @@ jobs:
           dart run tools/rigel_build/bin/develop.dart test-flutter "$SUITE" "${arguments[@]}"
       - uses: ./.github/actions/bundle-template-editor
         if: matrix.task == 'browser'
+      - name: Pin the Wasm test browser
+        if: matrix.mode == 'wasm'
+        working-directory: ${{ runner.temp }}
+        run: |
+          # Version 159 stalls before the first Wasm test on image 20261214.36.1.
+          version=158.0.8127.88
+          curl -fsSL --retry 3 -o browser.zip \
+            "https://storage.googleapis.com/chrome-for-testing-public/$version/linux64/chrome-linux64.zip"
+          echo "59e3b43f8b3aaa292238fbdcfb36a93127debd53e212510dcdc2cc8812b4b57e  browser.zip" | sha256sum --check
+          unzip -q browser.zip
+          "$PWD/chrome-linux64/chrome" --version
+          echo "CHROME_EXECUTABLE=$PWD/chrome-linux64/chrome" >> "$GITHUB_ENV"
       - name: Verify Rasto bundle and template editor browser tests
         if: matrix.task == 'browser'
         working-directory: apps/template_editor_web
