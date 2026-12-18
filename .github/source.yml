@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "38ddeff1997afef960efb2aa24d9429c56233376"
+  sha: "d9e92ef70b17e8b486262d677ef23047e9b916ef"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50287626147
+  ref_name: "fix/rgb-print-control"
+  run_id: 50326574987
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(home): restore the last visible home during startup and refresh Lucid layouts (#1199)\n\nRestore appearance and consent before mounting business routes. Cache verified home content, retire denied previews and keep live banners independent of feed readiness.\n\nRefresh Lucid shortcuts, feedback, saved work and photo selection. Remove the default photo layout selector and preserve printer routing, paper guards and keyboard focus."
-  authors: ["ShuangZiMoYin"]
+  message: "fix(print): serialize RGB cancellation and recover printer faults in place"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T11:39:48Z"
+  created_at: "2026-12-18T15:27:40Z"
