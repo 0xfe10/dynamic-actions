@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "23d36098a0479fac538682a4dbbb358ea9f35bad"
-  ref_type: "tag"
-  ref_name: "v0.13.18"
-  run_id: 50195279511
+  sha: "cccfe07441dd0eabbb3322fb276aca20790b71e4"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 50199336448
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(server): serve guard SPA routes"
+  message: "fix(web): make guard QR scanning reliable"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-18T00:46:10Z"
+  created_at: "2026-12-18T01:13:56Z"
