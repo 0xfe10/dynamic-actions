@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1bac4193323afed2c53df2bb107269b49d5a3917"
+  sha: "9c317fef56b8ed600875617788e3bead0e6490a4"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50228081013
+  run_id: 50228967507
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-build): align pinned and assembled app identity, permissions and assets (#1185)\n\nGenerate the selected app identity, versions, permissions and artwork from shared inputs. Keep pinned overrides outside tracked templates and recover consistent app state after interrupted writes or debug sessions."
+  message: "fix(account): nest Taiwan under China and unify region picker titles (#1180)\n\nCloses #1174"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T04:54:08Z"
+  created_at: "2026-12-18T05:01:25Z"
