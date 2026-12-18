@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bf9c58afeaaaba3f24d1f8120ca105989ccdd810"
+  sha: "e7677869a2c27f82383786981aa3db25c0d18c70"
   ref_type: "branch"
-  ref_name: "lxw07"
-  run_id: 50220739644
+  ref_name: "fix/region-selection-1174"
+  run_id: 50221077034
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "UI\u8c03\u6574 1"
-  authors: ["ShuangZiMoYin"]
+  message: "test(account): verify delayed region translations replace saved labels"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:55:27Z"
+  created_at: "2026-12-18T03:58:15Z"
