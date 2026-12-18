@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "50c11c1ac193b350e93330c43f0590552c0ff7ee"
+  sha: "56e071254f7320671ed5c60194dbfc0497bb06da"
   ref_type: "branch"
-  ref_name: "lxw07"
-  run_id: 50282068559
+  ref_name: "main"
+  run_id: 50283120257
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(home): integrate printer and paper guards with cached startup and preserve keyboard focus"
-  authors: ["0xfe10","chenanshun","downtail"]
+  message: "fix(ar-photo): improve cover selection, album visibility, and repeat saves (#1196)\n\nPreserve manual cover selection when frame extraction fails. Keep cloud records visible when saving local copies and avoid duplicate saves."
+  authors: ["downtail"]
 dispatch:
-  created_at: "2026-12-18T11:05:01Z"
+  created_at: "2026-12-18T11:11:22Z"
