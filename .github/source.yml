@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b91824ce3425707cd3be8e6859a5a3f93af5928c"
+  sha: "272f67a7fa67f6279414962936dee2ab1606ce9a"
   ref_type: "branch"
-  ref_name: "feat/prtmax-1763-saved-presence"
-  run_id: 50219461625
+  ref_name: "fix/region-selection-1174"
+  run_id: 50219730136
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(device-management): integrate current main for final verification"
+  message: "fix(account): preserve the saved language for offline Taiwan labels"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:44:58Z"
+  created_at: "2026-12-18T03:47:11Z"
