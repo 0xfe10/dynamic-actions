@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b8c860e5c4ee4ae2aa5f46733e27ea7e2fb34e09"
+  sha: "c22e5851166c6cfcc2502e8ab06b8c528d3c6dea"
   ref_type: "branch"
-  ref_name: "fix/qr-printer-resolution"
-  run_id: 50357068591
+  ref_name: "main"
+  run_id: 50358620072
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(device-management): cover both BLE matching policies with and without serials"
+  message: "fix(device-management): align printer QR parsing and connection resolution (#1207)\n\nResolve printer body, cloud share and Bluetooth URL payloads with model-specific discovery rules and direct Android Classic connections. Reject conflicting identities and preserve the existing scan screens.\n\nCloses #1204"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T18:09:10Z"
+  created_at: "2026-12-18T18:16:48Z"
