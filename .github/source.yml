@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "862ea59180e19592a2b3198fd41e1437b774d2d3"
+  sha: "b3a33b1b3356dde71e9b0fd8b80a191c0f976b4b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50246532424
+  ref_name: "fix/restore-editor-paper-guards"
+  run_id: 50248182110
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): improve font downloads and printer entry flows (#1194)\n\n* 1 ping code bug\n2 \u5f00\u53d1\u8005\u6dfb\u52a0\u514d\u8fde\u673a\u4e5f\u80fd\u8fdb\u5165\u7f16\u8f91\u5668\n3 connect_printer_view.dar\n\n* 1 ping code bug\n\n* 1 \u5b57\u4f53\u4e0b\u8f7d\u5f39\u7a97\n2 \u5b57\u8fb9\u6846\u5e94\u7528\u8c03\u6574"
-  authors: ["chenanshun"]
+  message: "fix(editor): restore paper guards and validated sticker history"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T07:15:11Z"
+  created_at: "2026-12-18T07:27:08Z"
