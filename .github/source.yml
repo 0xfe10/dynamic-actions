@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "21c7f1145b57cfbd50f398649b3c2994c772ba08"
+  sha: "8317e4773ff79fcfb4abd4c6f79830474a8ea0de"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50234211988
+  run_id: 50234527583
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(device-management): track saved printer presence and connect on demand (#1178)\n\nCloses #1177"
-  authors: ["0xfe10"]
+  message: "feat(ar-photo): update Lucid capture, preview and cloud management (#1176)\n\nPreserve the Lucid AR guide and signed-out access to local photos. Update capture controls, cover selection, cloud management, localized copy and bundled resources."
+  authors: ["downtail"]
 dispatch:
-  created_at: "2026-12-18T05:42:14Z"
+  created_at: "2026-12-18T05:45:04Z"
