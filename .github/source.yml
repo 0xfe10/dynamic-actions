@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "874b90e6d793659bce1999ec22668808333370cf"
+  sha: "5f6909aae5e572a78a1771d71f677c9c6ba0d0ed"
   ref_type: "branch"
-  ref_name: "feat/rigel-signing-1193"
-  run_id: 50257156237
+  ref_name: "main"
+  run_id: 50260514052
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel_build): discard temporary signing before interrupted recovery"
+  message: "feat(rigel_build): use gated signing for local debug builds (#1198)\n\nClear stale keys on selection changes and interrupted recovery. Apply matching development credentials only to explicit debug tasks.\n\nCloses #1193"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T08:29:13Z"
+  created_at: "2026-12-18T08:51:17Z"
