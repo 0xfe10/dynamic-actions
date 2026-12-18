@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "076dcbe538a7d7ba35fc1a6d73f325f3c4b2b0bc"
+  sha: "183b5c5a2fb59331ad999b8ef5471f0ffed57108"
   ref_type: "branch"
   ref_name: "fix/rgb-print-control"
-  run_id: 50328956324
+  run_id: 50330225225
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): pause sheet deadlines and guard partial writes during recovery"
+  message: "fix(print): retain coalesced faults and bound RGB completion waits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T15:39:51Z"
+  created_at: "2026-12-18T15:46:20Z"
