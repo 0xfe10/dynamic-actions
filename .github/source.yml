@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ce6eed16d0d5c32fe6ce51910b63f31899d0ad1d"
+  sha: "23e2ea432bf29cce6458e9fb5a092036eda7bfd3"
   ref_type: "branch"
-  ref_name: "fix/template-wasm-browser"
-  run_id: 50225280300
+  ref_name: "fix/android-label-1780"
+  run_id: 50226180729
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): pin the template editor Wasm test browser"
+  message: "fix(rigel-build): lock direct launches and roll back interrupted bootstrap updates"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T04:31:34Z"
+  created_at: "2026-12-18T04:38:45Z"
