@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c85fd33bab9810f49303145c9d3e0febac6cf329"
+  sha: "219c8ac1e46e3f001a3e06058c27faedfd0078b5"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50235749605
+  run_id: 50237007396
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): regenerate consumables client for device compatibility (#1188)\n\nRefs #1187"
+  message: "fix(rigel): isolate scanner fixture from live GeoIP requests (#1189)\n\nUse the unavailable region gateway in the Mellow fixture so session restoration cannot start a network timer at teardown."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T05:54:32Z"
+  created_at: "2026-12-18T06:04:24Z"
