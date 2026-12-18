@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "dc822dfc15f1604120de56d63022e037730b542f"
+  sha: "e3eb5b2b94d61629a60fd0c618fb49421a95c0cb"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50221502018
+  ref_name: "feat/consumable-compatibility"
+  run_id: 50232247766
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep row actions aligned and disable unavailable controls (#974)\n\nUse fixed action slots across mixed-ownership and lifecycle states. Disable unavailable controls, preserve permissions and guard confirmations. Cover action positions and availability with component and Chromium tests."
+  message: "chore(orion): pin generated consumable runtime client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T04:02:06Z"
+  created_at: "2026-12-18T05:26:41Z"
