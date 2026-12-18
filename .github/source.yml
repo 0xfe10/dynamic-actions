@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d2baed7dd00292bcf6291557bcaff2f9ecb0b82a"
+  sha: "665f68a4be332931e6d9592310cb4501ca6373e7"
   ref_type: "branch"
-  ref_name: "fix/conditional-onnx"
-  run_id: 50350137002
+  ref_name: "fix/lucid-print-results"
+  run_id: 50350473372
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): gate native matting and preserve iOS Release ONNX symbols"
+  message: "fix(print-preview): unify print outcomes and guard retries across preview flows"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T17:31:22Z"
+  created_at: "2026-12-18T17:32:59Z"
