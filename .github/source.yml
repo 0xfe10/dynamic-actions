@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6b05fbb487bbdd2d463d55cc2ba0692ce2354542"
+  sha: "193ec16d672154e7b7cfacfdeabfbc2af838b6df"
   ref_type: "branch"
-  ref_name: "feat/prtmax-1763-saved-presence"
-  run_id: 50217099859
+  ref_name: "fix/rigel-http-1766"
+  run_id: 50217281841
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(device-management): track saved printer presence and connect for complete print jobs"
+  message: "fix(rigel-build): retry safe HTTP reads once and report sanitized failures"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:26:10Z"
+  created_at: "2026-12-18T03:27:35Z"
