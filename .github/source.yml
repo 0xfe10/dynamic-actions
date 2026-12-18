@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dc92a74e0a1f11fdb907f54452b5b24620fb6a92"
+  sha: "ba94f8ce1a13d14e4a6ad4e99b7a9833f098ae52"
   ref_type: "branch"
-  ref_name: "fix/qr-printer-resolution"
-  run_id: 50352055521
+  ref_name: "fix/lucid-print-results"
+  run_id: 50352419184
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-management): resolve printer QR identities and direct Bluetooth targets"
+  message: "fix(ar-photo): prevent duplicate reprints during asynchronous preparation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T17:41:15Z"
+  created_at: "2026-12-18T17:43:12Z"
