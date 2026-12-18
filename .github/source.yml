@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "41780c6b9a97b2d8e0d5009651fe0fc8d48df75d"
+  sha: "957570681e07a7bc4d8e5e0dc31e99397d21f7cb"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50354869663
+  ref_name: "fix/qr-printer-resolution"
+  run_id: 50355699033
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print-preview): unify print results and guard against duplicate submissions (#1206)\n\nCloses #1077"
+  message: "fix(device-management): enforce QR identity and transport constraints"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T17:56:39Z"
+  created_at: "2026-12-18T18:01:18Z"
