@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "4493d435475963c6c73d7baa91ddd4481a0509c3"
+  sha: "7accddebf7c7f6bdf26243f447684f63d67bafe4"
   ref_type: "branch"
-  ref_name: "fix/mercury-spec-1765"
-  run_id: 50215791144
+  ref_name: "fix/vega-action-slots-1761"
+  run_id: 50216229209
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): reduce repeated work when freezing native build inputs"
+  message: "fix(vega): keep row actions aligned and disable unavailable controls"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:16:32Z"
+  created_at: "2026-12-18T03:19:24Z"
