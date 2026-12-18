@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1c2da43490d6def5921442e26d02c65db8110e03"
+  sha: "4e7c958e4fbb394cb06bd1c2329c938b5c0a165b"
   ref_type: "branch"
-  ref_name: "fix/rgb-print-control"
-  run_id: 50331040734
+  ref_name: "main"
+  run_id: 50333738237
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): confirm cancellation from ordered RGB status frames"
+  message: "fix(print): serialize RGB cancellation and recover printer faults in place (#1201)\n\nRefs #1190\n\nGate RGB packet writes, confirm device cancellation in wire order, and recheck hardware faults without replaying completed sheets. Match the top-first inkjet preview to the rendered raster and cover orientation, status and cancellation regressions."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T15:50:40Z"
+  created_at: "2026-12-18T16:04:53Z"
