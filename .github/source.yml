@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "06db829c2e17bd3e3fed933d2b6fac7e45b838c5"
+  sha: "75b0c5d0285d679e1a9e1d2cf7b0ab5521fb6430"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50207983994
+  ref_name: "ar_photo"
+  run_id: 50213124967
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(launch-consent): render bundled app logo instead of hardcoded icon (#1175)"
-  authors: ["0xfe10"]
+  message: "fix(ar-photo): merge main and preserve the Lucid AR guide"
+  authors: ["0xfe10","ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-18T02:16:20Z"
+  created_at: "2026-12-18T02:55:32Z"
