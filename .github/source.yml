@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d32af6e1f3c1c64ca5e523de28fc3a5948bbdb97"
+  sha: "73b640866946ef9f05c91cde5377a274818d0d27"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50159109270
+  ref_name: "fix/launch-consent-app-logo"
+  run_id: 50207033825
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(account): select profile regions from scoped runtime areas (#1172)\n\nCloses #1068"
+  message: "fix(launch-consent): render bundled app logo instead of hardcoded icon"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T21:14:02Z"
+  created_at: "2026-12-18T02:09:26Z"
