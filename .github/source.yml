@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c22e5851166c6cfcc2502e8ab06b8c528d3c6dea"
+  sha: "4e6333150a76e92fe27231bf2e20b208954db5ec"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50358620072
+  ref_name: "refactor/rasto-1202"
+  run_id: 50360947466
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-management): align printer QR parsing and connection resolution (#1207)\n\nResolve printer body, cloud share and Bluetooth URL payloads with model-specific discovery rules and direct Android Classic connections. Reject conflicting identities and preserve the existing scan screens.\n\nCloses #1204"
+  message: "refactor(rasto_image): adopt OpenCV-free Rasto v0.1.0 across mobile and web"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T18:16:48Z"
+  created_at: "2026-12-18T18:29:34Z"
