@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "7e59bb9a248781fcb39f7ed0e423fe8a92965ca6"
+  sha: "5983070c0784b4301e1b44e525df23ed12cb4413"
   ref_type: "branch"
   ref_name: "button-permission"
-  run_id: 50202667383
+  run_id: 50235767286
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(permissions): restore scoped legacy console grants (#216)\n\nRegister cloud print and invocation limit administration routes. Preserve exact legacy grants on role updates and separately authorize state edits."
-  authors: ["0xfe10"]
+  message: "fix:\u589e\u52a0\u6309\u94ae\u7684\u6743\u9650\u7801"
+  authors: ["caiwei1"]
 dispatch:
-  created_at: "2026-12-18T01:37:32Z"
+  created_at: "2026-12-18T05:54:37Z"
