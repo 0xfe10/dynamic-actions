@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4329f8d22e4cd042fe2350db5a99e54d5a66ab87"
+  sha: "b91824ce3425707cd3be8e6859a5a3f93af5928c"
   ref_type: "branch"
   ref_name: "feat/prtmax-1763-saved-presence"
-  run_id: 50219350079
+  run_id: 50219461625
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-management): verify live printer identity and refresh saved radio handles"
+  message: "chore(device-management): integrate current main for final verification"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:44:02Z"
+  created_at: "2026-12-18T03:44:58Z"
