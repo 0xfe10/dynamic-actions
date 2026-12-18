@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "510b7a870db26327bcb34bfa2c7c4d1c9e424cb3"
+  sha: "2a3dbfc9e75ce75720522d4d714c83c5af96e516"
   ref_type: "branch"
   ref_name: "feat/certificate-photos-1773"
-  run_id: 50232581917
+  run_id: 50234278961
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin generated certificate photo runtime client"
+  message: "fix(catalog): fall back when public photo icons become unavailable"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T05:29:48Z"
+  created_at: "2026-12-18T05:42:46Z"
