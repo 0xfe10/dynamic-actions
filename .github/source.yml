@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "7accddebf7c7f6bdf26243f447684f63d67bafe4"
+  sha: "d2877cbd6d2bb266a8450144887ea7444fc8f894"
   ref_type: "branch"
   ref_name: "fix/vega-action-slots-1761"
-  run_id: 50216229209
+  run_id: 50217300587
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep row actions aligned and disable unavailable controls"
+  message: "fix(vega): align regional group actions and disabled draft publishing"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:19:24Z"
+  created_at: "2026-12-18T03:27:43Z"
