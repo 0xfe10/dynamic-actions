@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0b13879e5d753be26b12274592c5838f86ac0b64"
+  sha: "dc822dfc15f1604120de56d63022e037730b542f"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50221485653
+  run_id: 50221502018
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): reduce repeated work when freezing native build inputs (#973)"
+  message: "fix(vega): keep row actions aligned and disable unavailable controls (#974)\n\nUse fixed action slots across mixed-ownership and lifecycle states. Disable unavailable controls, preserve permissions and guard confirmations. Cover action positions and availability with component and Chromium tests."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T04:01:41Z"
+  created_at: "2026-12-18T04:02:06Z"
