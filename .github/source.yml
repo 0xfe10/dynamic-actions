@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "417968a98b75728d49e97cf8283197bf9786941c"
+  sha: "724b306660e4e2851d17fc151660084b446a12be"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50232148465
+  run_id: 50232431655
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): generate certificate photo category and spec operations (#1183)\n\nGenerate the two certificate photo runtime operations and disambiguate the category type in the feature scope test.\n\nRefs #1173"
+  message: "feat(app-shell): open Developer Center with seven Mine header taps (#1181)\n\nCount seven rapid taps in the top-right Mine header. Reset on a pause, navigation or a competing button tap. Preserve developer build gating, haptics and floating tools."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T05:25:51Z"
+  created_at: "2026-12-18T05:28:12Z"
