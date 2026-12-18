@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "06634971c9f1782eb0cb9eff7721970a36526b70"
+  sha: "b8c860e5c4ee4ae2aa5f46733e27ea7e2fb34e09"
   ref_type: "branch"
   ref_name: "fix/qr-printer-resolution"
-  run_id: 50356454637
+  run_id: 50357068591
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-management): apply BLE body matching before serial fallback"
+  message: "test(device-management): cover both BLE matching policies with and without serials"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T18:05:24Z"
+  created_at: "2026-12-18T18:09:10Z"
