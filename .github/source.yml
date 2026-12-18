@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5c9bdd9168382d906cf34e9d716bdf0bd12c582a"
+  sha: "610e7e72742c4b2c4e296c0e621a18ce96cc5c87"
   ref_type: "branch"
-  ref_name: "fix/vega-action-slots-1761"
-  run_id: 50218062877
+  ref_name: "main"
+  run_id: 50218309900
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(vega): verify banner and region group action geometry in Chromium"
+  message: "fix(mercury): list native release history without loading frozen build inputs (#972)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:33:52Z"
+  created_at: "2026-12-18T03:35:42Z"
