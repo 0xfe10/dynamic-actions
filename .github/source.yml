@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e7677869a2c27f82383786981aa3db25c0d18c70"
+  sha: "9337e8dfac4f3bd024d8d9601ea930116f293da5"
   ref_type: "branch"
-  ref_name: "fix/region-selection-1174"
-  run_id: 50221077034
+  ref_name: "fix/android-label-1780"
+  run_id: 50222510949
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(account): verify delayed region translations replace saved labels"
+  message: "fix(rigel-build): use the configured launcher name during bootstrap and assembly"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:58:15Z"
+  created_at: "2026-12-18T04:09:31Z"
