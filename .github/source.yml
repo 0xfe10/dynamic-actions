@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4e6333150a76e92fe27231bf2e20b208954db5ec"
+  sha: "0adbed6d82a090d362abb788a08d1f98f4c27878"
   ref_type: "branch"
-  ref_name: "refactor/rasto-1202"
-  run_id: 50360947466
+  ref_name: "main"
+  run_id: 50362160741
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(rasto_image): adopt OpenCV-free Rasto v0.1.0 across mobile and web"
+  message: "refactor(rasto_image): adopt OpenCV-free Rasto v0.1.0 across mobile and web (#1208)\n\nCloses #1202"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T18:29:34Z"
+  created_at: "2026-12-18T18:36:22Z"
