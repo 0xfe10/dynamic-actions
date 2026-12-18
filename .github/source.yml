@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "25848a0d7ba5165f83da62dc52d47160efe17272"
+  sha: "417968a98b75728d49e97cf8283197bf9786941c"
   ref_type: "branch"
-  ref_name: "feat/prtmax-1763-saved-presence"
-  run_id: 50230950759
+  ref_name: "main"
+  run_id: 50232148465
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(device-management): integrate the pinned test browser from main"
+  message: "feat(runtime): generate certificate photo category and spec operations (#1183)\n\nGenerate the two certificate photo runtime operations and disambiguate the category type in the feature scope test.\n\nRefs #1173"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T05:16:40Z"
+  created_at: "2026-12-18T05:25:51Z"
