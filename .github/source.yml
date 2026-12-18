@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4d81446f156284771fcfc3b674b9c7e282d19996"
+  sha: "871bc513a460c74786a864f7c735f912b037eea5"
   ref_type: "branch"
-  ref_name: "codex/editor-text-borders-and-dismissal"
-  run_id: 50280923128
+  ref_name: "ar_photo"
+  run_id: 50281446025
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): keep photos selected when opening tools"
+  message: "fix(ar-photo): keep video drafts available for manual cover selection"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T10:57:56Z"
+  created_at: "2026-12-18T11:01:24Z"
