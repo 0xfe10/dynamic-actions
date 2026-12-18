@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "24a9038cc14a2f665a917ac8523241d219026fae"
+  sha: "1486695795185135ffbb666a684b32632ebc1bee"
   ref_type: "branch"
-  ref_name: "feat/certificate-photos-1773"
-  run_id: 50234662732
+  ref_name: "main"
+  run_id: 50239789058
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(catalog): verify every locale overrides a conflicting header"
+  message: "feat(catalog): manage and serve localized certificate photo sizes (#977)\n\nRefs prtmax/orion#1173. Add ordered category membership, localized public photo sizes, audited management, icon fallback, and the matching generated client pin."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T05:45:52Z"
+  created_at: "2026-12-18T06:25:12Z"
