@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/moar"
   repository_id: 1477268867
-  sha: "cccfe07441dd0eabbb3322fb276aca20790b71e4"
-  ref_type: "tag"
-  ref_name: "v0.13.19"
-  run_id: 50199529725
+  sha: "a0648dbc139548d1d8b0c80c49e9ff1caecd73d4"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 50202066238
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): make guard QR scanning reliable"
+  message: "fix(web): reuse guard session and camera permission"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-18T01:15:19Z"
+  created_at: "2026-12-18T01:33:38Z"
