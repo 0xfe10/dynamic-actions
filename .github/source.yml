@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e86c0fa8e4ffcf56bf11c88782a3e789afd0ffe0"
+  sha: "dc92a74e0a1f11fdb907f54452b5b24620fb6a92"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50351613513
+  ref_name: "fix/qr-printer-resolution"
+  run_id: 50352055521
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): gate native matting and preserve iOS Release ONNX symbols (#1205)\n\nRefs #608"
+  message: "fix(device-management): resolve printer QR identities and direct Bluetooth targets"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T17:38:48Z"
+  created_at: "2026-12-18T17:41:15Z"
