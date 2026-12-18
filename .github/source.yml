@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9264b6b758e8ce129e9330e568ea6624c9bfce19"
+  sha: "bf8be3290f05cdb993c41594039ac9213da6c957"
   ref_type: "branch"
-  ref_name: "feat/print-hardware-faults-1108"
-  run_id: 50232565903
+  ref_name: "fix/rigel-scanner-timer"
+  run_id: 50233950372
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(print-preview): integrate the browser test fix from main"
+  message: "chore(rigel): sync main for the pinned test browser"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T05:29:24Z"
+  created_at: "2026-12-18T05:40:16Z"
