@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a26c7a40908ab61b09fb8fd674d6c366f6806b78"
+  sha: "1fd1e6989481d38b1019125186bdbeb9e4a587e0"
   ref_type: "branch"
-  ref_name: "feat/certificate-runtime-1778"
-  run_id: 50223221785
+  ref_name: "fix/android-label-1780"
+  run_id: 50224295715
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(test): disambiguate the certificate photo category import"
+  message: "fix(rigel-build): share native identity, permissions and assets across pinned and assembled builds"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T04:15:12Z"
+  created_at: "2026-12-18T04:23:41Z"
