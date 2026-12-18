@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "56e071254f7320671ed5c60194dbfc0497bb06da"
+  sha: "5239ec25ec049652f463ab638d1107d6b389a490"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50283120257
+  run_id: 50283697514
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ar-photo): improve cover selection, album visibility, and repeat saves (#1196)\n\nPreserve manual cover selection when frame extraction fails. Keep cloud records visible when saving local copies and avoid duplicate saves."
-  authors: ["downtail"]
+  message: "fix(editor): preserve text size across border changes and dismiss editor panels (#1200)\n\nFixes ZPT-25. Preserve text layout and manual scale across border changes and draft restoration. Return the last valid selection on panel dismissal and clear photo selection only when tapping beside the controls."
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-18T11:11:22Z"
+  created_at: "2026-12-18T11:15:08Z"
