@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e61c72ccc7810474e7bba2da3a2ff6746e688bef"
+  sha: "7fcc72ae05d641b71af4b271be64a067e7255145"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50251921058
+  ref_name: "ar_photo"
+  run_id: 50252489689
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): restore paper guards and validated sticker history (#1195)\n\nPreserve edits during printer disconnects, restore validated sticker history and revision recovery, and use theme colors for editor dialogs. Cover reconnect, undo and failed history writes."
-  authors: ["0xfe10"]
+  message: "Align Lucid AR cover recommendations, album visibility, and repeat saves"
+  authors: ["downtail"]
 dispatch:
-  created_at: "2026-12-18T07:54:04Z"
+  created_at: "2026-12-18T07:58:08Z"
