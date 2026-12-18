@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d9e92ef70b17e8b486262d677ef23047e9b916ef"
+  sha: "076dcbe538a7d7ba35fc1a6d73f325f3c4b2b0bc"
   ref_type: "branch"
   ref_name: "fix/rgb-print-control"
-  run_id: 50326574987
+  run_id: 50328956324
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): serialize RGB cancellation and recover printer faults in place"
+  message: "fix(print): pause sheet deadlines and guard partial writes during recovery"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T15:27:40Z"
+  created_at: "2026-12-18T15:39:51Z"
