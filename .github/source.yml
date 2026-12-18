@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6336487e9fe0ade905711ccba33ee4060e61eed9"
+  sha: "25848a0d7ba5165f83da62dc52d47160efe17272"
   ref_type: "branch"
-  ref_name: "feat/mine-seven-taps"
-  run_id: 50230638976
+  ref_name: "feat/prtmax-1763-saved-presence"
+  run_id: 50230950759
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(app-shell): sync main for browser test stability"
+  message: "chore(device-management): integrate the pinned test browser from main"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T05:14:13Z"
+  created_at: "2026-12-18T05:16:40Z"
