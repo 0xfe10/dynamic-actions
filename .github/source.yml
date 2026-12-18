@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e70da8f6ad39b8883519fa9717a21d08d923f432"
+  sha: "c5b960117f4e08a85d6326fad6ee79919db9030b"
   ref_type: "branch"
-  ref_name: "feat/android-dev-signing-978"
-  run_id: 50247561676
+  ref_name: "main"
+  run_id: 50252471601
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(signing): gate and audit local Android development keystore downloads"
+  message: "feat(signing): gate and audit local Android development keystore downloads (#979)\n\nCloses #978"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T07:22:36Z"
+  created_at: "2026-12-18T07:58:03Z"
