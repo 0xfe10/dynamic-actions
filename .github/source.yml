@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9c317fef56b8ed600875617788e3bead0e6490a4"
+  sha: "a2d842aa9b8102fce6a3845c48ce9045107ab04c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50228967507
+  ref_name: "fix/rigel-scanner-timer"
+  run_id: 50229303097
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(account): nest Taiwan under China and unify region picker titles (#1180)\n\nCloses #1174"
+  message: "fix(rigel): isolate scanner fixture from live GeoIP requests"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T05:01:25Z"
+  created_at: "2026-12-18T05:04:03Z"
