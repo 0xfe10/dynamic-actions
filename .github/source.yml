@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c8224669911599d0e1808b34caf16ae79f8287d0"
+  sha: "38ddeff1997afef960efb2aa24d9429c56233376"
   ref_type: "branch"
-  ref_name: "lxw07"
-  run_id: 50286601873
+  ref_name: "main"
+  run_id: 50287626147
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(home): discard pending creative previews before returning from denial"
-  authors: ["0xfe10"]
+  message: "feat(home): restore the last visible home during startup and refresh Lucid layouts (#1199)\n\nRestore appearance and consent before mounting business routes. Cache verified home content, retire denied previews and keep live banners independent of feed readiness.\n\nRefresh Lucid shortcuts, feedback, saved work and photo selection. Remove the default photo layout selector and preserve printer routing, paper guards and keyboard focus."
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-18T11:33:23Z"
+  created_at: "2026-12-18T11:39:48Z"
