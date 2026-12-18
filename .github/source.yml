@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b3a33b1b3356dde71e9b0fd8b80a191c0f976b4b"
+  sha: "7907c0b6074ffab68c414ce3030fb7e2ae3cefe2"
   ref_type: "branch"
   ref_name: "fix/restore-editor-paper-guards"
-  run_id: 50248182110
+  run_id: 50250795802
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): restore paper guards and validated sticker history"
+  message: "test(editor): verify sticker undo and failed history commits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T07:27:08Z"
+  created_at: "2026-12-18T07:46:01Z"
