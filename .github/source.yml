@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5239ec25ec049652f463ab638d1107d6b389a490"
+  sha: "a87a9be09c0b8ce0285ca57230c9850fea36f953"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50283697514
+  ref_name: "lxw07"
+  run_id: 50284791454
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): preserve text size across border changes and dismiss editor panels (#1200)\n\nFixes ZPT-25. Preserve text layout and manual scale across border changes and draft restoration. Return the last valid selection on panel dismissal and clear photo selection only when tapping beside the controls."
-  authors: ["chenanshun"]
+  message: "fix(home): release live content after banner failures and retire denied snapshots"
+  authors: ["0xfe10","chenanshun","downtail"]
 dispatch:
-  created_at: "2026-12-18T11:15:08Z"
+  created_at: "2026-12-18T11:21:52Z"
