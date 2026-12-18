@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "acd502ee8d4da931512ce5312e30de8c9a22b8f4"
+  sha: "52613249ae34f008dc86e8f19cf7c33abbc9d383"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50147457386
+  ref_name: "fix/native-list-1760"
+  run_id: 50213994384
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): serve localized administrative areas for user profiles (#971)\n\nImplement the backend for prtmax/orion#1068 with scoped area listing, localized profile selections and the corresponding generated client pin."
+  message: "fix(mercury): list native release history without loading frozen build inputs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T20:14:33Z"
+  created_at: "2026-12-18T03:02:24Z"
