@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d2877cbd6d2bb266a8450144887ea7444fc8f894"
+  sha: "5c9bdd9168382d906cf34e9d716bdf0bd12c582a"
   ref_type: "branch"
   ref_name: "fix/vega-action-slots-1761"
-  run_id: 50217300587
+  run_id: 50218062877
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): align regional group actions and disabled draft publishing"
+  message: "test(vega): verify banner and region group action geometry in Chromium"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:27:43Z"
+  created_at: "2026-12-18T03:33:52Z"
