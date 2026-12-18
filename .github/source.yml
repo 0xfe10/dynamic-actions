@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "193ec16d672154e7b7cfacfdeabfbc2af838b6df"
+  sha: "7334ea5c930f3c708b0f4bd25b10d917ec49670c"
   ref_type: "branch"
-  ref_name: "fix/rigel-http-1766"
-  run_id: 50217281841
+  ref_name: "fix/region-selection-1174"
+  run_id: 50218314119
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-build): retry safe HTTP reads once and report sanitized failures"
+  message: "fix(account): nest Taiwan under China and unify region picker titles"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:27:35Z"
+  created_at: "2026-12-18T03:35:43Z"
