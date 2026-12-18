@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5719c8437fa9992698f0f4f0e88027cfc77f3031"
+  sha: "8595c2645b2ba52c9bdf039293454768fbff9e17"
   ref_type: "branch"
-  ref_name: "fix/sweep-down"
-  run_id: 50241340527
+  ref_name: "feat/certificate-catalog"
+  run_id: 50242909110
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): feed sweep print previews from top to bottom"
+  message: "feat(certificate-photo): load localized categories and sizes from the runtime catalog"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T06:36:47Z"
+  created_at: "2026-12-18T06:48:27Z"
