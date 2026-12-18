@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8317e4773ff79fcfb4abd4c6f79830474a8ea0de"
+  sha: "2ea5f2dee220505da2141a12772b2a7cc95c01e7"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50234527583
+  run_id: 50235226911
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ar-photo): update Lucid capture, preview and cloud management (#1176)\n\nPreserve the Lucid AR guide and signed-out access to local photos. Update capture controls, cover selection, cloud management, localized copy and bundled resources."
-  authors: ["downtail"]
+  message: "feat(print-preview): show specific hardware faults when printing stops (#1182)\n\nCloses #1108"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T05:45:04Z"
+  created_at: "2026-12-18T05:50:33Z"
