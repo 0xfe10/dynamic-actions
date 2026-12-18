@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7fcc72ae05d641b71af4b271be64a067e7255145"
+  sha: "faecadb3a9ab1e618c02cd10ba14c05153c06195"
   ref_type: "branch"
-  ref_name: "ar_photo"
-  run_id: 50252489689
+  ref_name: "feat/device-consumables-1187"
+  run_id: 50253462283
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Align Lucid AR cover recommendations, album visibility, and repeat saves"
-  authors: ["downtail"]
+  message: "feat(consumables): scope preview stock and print settings to the active printer"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T07:58:08Z"
+  created_at: "2026-12-18T08:04:52Z"
