@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "183b5c5a2fb59331ad999b8ef5471f0ffed57108"
+  sha: "1c2da43490d6def5921442e26d02c65db8110e03"
   ref_type: "branch"
   ref_name: "fix/rgb-print-control"
-  run_id: 50330225225
+  run_id: 50331040734
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): retain coalesced faults and bound RGB completion waits"
+  message: "fix(print): confirm cancellation from ordered RGB status frames"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T15:46:20Z"
+  created_at: "2026-12-18T15:50:40Z"
