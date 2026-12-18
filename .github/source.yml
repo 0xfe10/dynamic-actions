@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0f3dfd8d8198851e698f49b888b64634f8c93f4d"
+  sha: "25bdb32cde1c0143a46622e6cb832caa15a2080a"
   ref_type: "branch"
-  ref_name: "feat/prtmax-1763-saved-presence"
-  run_id: 50220360025
+  ref_name: "fix/region-selection-1174"
+  run_id: 50220424911
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-management): reject ambiguous name-derived radio identifiers"
+  message: "test(account): cover delayed and failed region lookups across locales"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T03:52:17Z"
+  created_at: "2026-12-18T03:52:56Z"
