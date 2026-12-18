@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8595c2645b2ba52c9bdf039293454768fbff9e17"
+  sha: "cd54ae3a67a7b456fe7df2504fa483b338619493"
   ref_type: "branch"
-  ref_name: "feat/certificate-catalog"
-  run_id: 50242909110
+  ref_name: "fix/sweep-down"
+  run_id: 50242437118
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(certificate-photo): load localized categories and sizes from the runtime catalog"
+  message: "test(lucid): keep print progress descriptions product neutral"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T06:48:27Z"
+  created_at: "2026-12-18T06:49:54Z"
