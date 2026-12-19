@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ebe2ff2782ed326a7548d043625ff329364f9685"
+  sha: "fa089609f8e4d220c7d455ec1fd39cae694731ca"
   ref_type: "branch"
-  ref_name: "fix/classic-spp-presence-scan"
-  run_id: 50466298578
+  ref_name: "main"
+  run_id: 50466387000
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(presence): discover classic SPP printers during Android presence scans"
+  message: "fix(presence): discover classic SPP printers during Android presence scans (#1220)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T08:39:03Z"
+  created_at: "2026-12-19T08:39:47Z"
