@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f877e56985c0dd482eda64813cc0c62a0c97cf5d"
+  sha: "481e54d6ad577d9cffbd646f1c3c61570eeda3da"
   ref_type: "branch"
-  ref_name: "feat/home-feed-template-categories"
-  run_id: 50491857375
+  ref_name: "main"
+  run_id: 50495654474
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(home-feed): support scoped template categories and reusable section titles"
+  message: "perf(mercury): avoid redundant GitHub lookups in release readiness (#987)\n\nCheck dispatch configuration locally for frozen or archived releases and resolve a draft revision once across targets. Preserve start and retry validation."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T13:15:31Z"
+  created_at: "2026-12-19T13:55:24Z"
