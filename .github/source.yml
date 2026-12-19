@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e661843bd14a38065efbc107cf16f3dace822f01"
+  sha: "51a098fd2383bdd6f0d74f82e73c48d04fa7f7c6"
   ref_type: "branch"
   ref_name: "fix/home-feed-default-capabilities"
-  run_id: 50510029426
+  run_id: 50511678821
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): default Home feed capabilities"
+  message: "chore(contract): update Home feed OpenAPI baseline"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T16:18:12Z"
+  created_at: "2026-12-19T16:33:34Z"
