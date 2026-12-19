@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a209adbe8630eebc6d32388aa2ccdc021a335852"
+  sha: "29e80644b6a670280d53d7bf73bef606b2c85f37"
   ref_type: "branch"
-  ref_name: "fix/consumables-latency"
-  run_id: 50466766916
+  ref_name: "main"
+  run_id: 50469840126
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): batch runtime consumable media and purchase lookups"
+  message: "fix(mercury): batch runtime consumable media and purchase lookups (#981)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T08:43:59Z"
+  created_at: "2026-12-19T09:17:46Z"
