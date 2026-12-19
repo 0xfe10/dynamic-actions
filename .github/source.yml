@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b6def6cb41cbc2f0c0142602d23364ef5422ddf8"
+  sha: "02f9ad63511eeeeb47c5b80b84e8ff412640dbd5"
   ref_type: "branch"
   ref_name: "feat/calibration-pack"
-  run_id: 50496202531
+  run_id: 50497106280
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(coloton): verify and apply runtime calibration packs"
+  message: "test(coloton): verify calibrated plane bytes and allow compatible SDK updates"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T14:01:06Z"
+  created_at: "2026-12-19T14:10:12Z"
