@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "2ccb4b369a602f3585391ca22a80fa0e2b478fc7"
+  sha: "a7a0a3b44aec59a5f9aae379756a5ff79e6ed21c"
   ref_type: "branch"
-  ref_name: "fix/mercury-runtime-latency"
-  run_id: 50471284522
+  ref_name: "main"
+  run_id: 50474834018
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): reduce creative runtime queries and reuse validated language compositions"
+  message: "fix(mercury): reduce creative runtime queries and reuse validated language compositions (#982)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T09:33:31Z"
+  created_at: "2026-12-19T10:12:27Z"
