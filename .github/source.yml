@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5454283ddefdaa2bf9359db469634986f6ac1a53"
+  sha: "421151fa7c65c1846ebebead12e2efe94e5edc75"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50491147666
+  ref_name: "fix/mercury-readiness-dispatch"
+  run_id: 50491738804
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(calibration): version ICC profiles with LUTs and processing settings (#985)\n\nCloses #983"
+  message: "perf(mercury): avoid redundant GitHub lookups in release readiness"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T13:08:11Z"
+  created_at: "2026-12-19T13:14:11Z"
