@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c6a645226b51efbd4df580e72ac1239daaa22d86"
+  sha: "5454283ddefdaa2bf9359db469634986f6ac1a53"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50490116161
+  run_id: 50491147666
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(mercury): speed up release snapshot verification and batch IAM checks (#984)\n\nPreserve snapshot integrity validation and reuse verified immutable release metadata. Evaluate active platform permissions together while preserving individual denials for empty keys."
+  message: "feat(calibration): version ICC profiles with LUTs and processing settings (#985)\n\nCloses #983"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T12:57:32Z"
+  created_at: "2026-12-19T13:08:11Z"
