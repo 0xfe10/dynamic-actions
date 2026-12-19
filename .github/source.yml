@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6f2946a77c4b469442f7b42039a58fee12c485e1"
+  sha: "e34b923d2f9ada782f762b0342b6700d29091af8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50455819744
+  ref_name: "fix/one-click-dialog-backdrop"
+  run_id: 50456317661
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(auth): use native bottom-sheet one-tap sign-in dialog (#1212)"
+  message: "fix(auth): dim one-tap dialog backdrop and show dark close icon"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T06:43:01Z"
+  created_at: "2026-12-19T06:48:33Z"
