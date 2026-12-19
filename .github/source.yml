@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5920771fcf95bec3f490df73b7a5364157a3ff71"
+  sha: "6cc939778ef666ea2554ae6dd98a486e2e47de77"
   ref_type: "branch"
-  ref_name: "feat/short-lived-printer-connections"
-  run_id: 50459936707
+  ref_name: "main"
+  run_id: 50460005563
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(device-management): use short-lived connections for all printer links"
+  message: "feat(device-management): use short-lived connections for all printer links (#1216)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T07:28:41Z"
+  created_at: "2026-12-19T07:29:30Z"
