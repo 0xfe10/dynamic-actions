@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "23200200912384cc01e95035fca45f3eb46c6b2d"
+  sha: "e661843bd14a38065efbc107cf16f3dace822f01"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50501414787
+  ref_name: "fix/home-feed-default-capabilities"
+  run_id: 50510029426
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(mercury): reuse validated Fluent trees during language composition (#989)\n\nReuse parsed resources for text replacements and signature checks within each composition. Validate each intermediate layer and verify repeated ZIP output."
+  message: "fix(mercury): default Home feed capabilities"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T14:53:41Z"
+  created_at: "2026-12-19T16:18:12Z"
