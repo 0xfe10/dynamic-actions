@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9134d879ce942d7d5649e0d19b796ed5543e9a69"
+  sha: "ebe2ff2782ed326a7548d043625ff329364f9685"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50465716681
+  ref_name: "fix/classic-spp-presence-scan"
+  run_id: 50466298578
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(presence): decouple paper gate from passive expiry and scan on BLE ready (#1219)"
+  message: "fix(presence): discover classic SPP printers during Android presence scans"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T08:32:29Z"
+  created_at: "2026-12-19T08:39:03Z"
