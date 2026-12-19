@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6cc939778ef666ea2554ae6dd98a486e2e47de77"
+  sha: "79845b37de94bab8335349de4ae69622851d1194"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50460005563
+  ref_name: "fix/add-device-saved-order-and-rescan"
+  run_id: 50461935562
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(device-management): use short-lived connections for all printer links (#1216)"
+  message: "fix(lucid): keep discovery status card above saved printers\n\nMove LucidSavedPrinterRow items below LucidDiscoverySearching / LucidDiscoveryComplete so background PrinterPresence updates that flip saved printers online or offline never push the status card down after a scan completes.\n\nAlso add a widget test verifying saved printers render below the status card with 14px spacing and above discovered printers, and that presence updates do not restart scanning."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T07:29:30Z"
+  created_at: "2026-12-19T07:51:10Z"
