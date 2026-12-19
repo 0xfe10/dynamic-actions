@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ad9368c6a5954e65bac3cd1878fd3b355227ea93"
+  sha: "e4d6c97ce5a8c987411defc2828e1100df2ab808"
   ref_type: "branch"
-  ref_name: "fix/configured-print-polish"
-  run_id: 50510603349
+  ref_name: "main"
+  run_id: 50510681297
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print_preview): remove redundant mode bar and extend bottom bar behind nav inset"
+  message: "fix(print_preview): remove redundant mode bar and extend bottom bar behind nav inset (#1233)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T16:23:11Z"
+  created_at: "2026-12-19T16:24:09Z"
