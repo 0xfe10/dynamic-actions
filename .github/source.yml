@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c5b960117f4e08a85d6326fad6ee79919db9030b"
+  sha: "4253d603c366edc0dc89c2d2f514b3d3eb1193b9"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50252471601
+  ref_name: "fix/social-provider-country"
+  run_id: 50447022997
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(signing): gate and audit local Android development keystore downloads (#979)\n\nCloses #978"
+  message: "fix(mercury): resolve country codes in social provider filters"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T07:58:03Z"
+  created_at: "2026-12-19T05:07:19Z"
