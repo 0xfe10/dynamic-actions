@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "22fffcae4dbc7cddf95ad177c40ecd7486b022f2"
+  sha: "04f35e0bf3a5487031a3e02bee60176092c56a7f"
   ref_type: "branch"
-  ref_name: "feat/configured-print-ux"
-  run_id: 50504912396
+  ref_name: "main"
+  run_id: 50504988731
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print_preview): refine configured print UX with override printing and i18n"
+  message: "feat(print_preview): refine configured print UX with override printing and i18n (#1232)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T15:27:59Z"
+  created_at: "2026-12-19T15:28:40Z"
