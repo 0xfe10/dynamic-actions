@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f70613f04922b056580d84fc02460d8cccbf08dc"
+  sha: "a209adbe8630eebc6d32388aa2ccdc021a335852"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50450082266
+  ref_name: "fix/consumables-latency"
+  run_id: 50466766916
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): resolve country codes in social provider filters (#980)\n\nMatch explicit country and locale filters against active regions before applying runtime precedence. Preserve HTTP 400 for unknown filters."
+  message: "fix(mercury): batch runtime consumable media and purchase lookups"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T05:40:26Z"
+  created_at: "2026-12-19T08:43:59Z"
