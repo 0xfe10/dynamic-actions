@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0adbed6d82a090d362abb788a08d1f98f4c27878"
+  sha: "bb79140873aa85ce85ee702accf3e70b26d078e1"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50362160741
+  ref_name: "fix/rigel-build-dev-signing-api-key"
+  run_id: 50439787761
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(rasto_image): adopt OpenCV-free Rasto v0.1.0 across mobile and web (#1208)\n\nCloses #1202"
+  message: "fix(rigel_build): support COSMOS_API_KEY for Android dev signing"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T18:36:22Z"
+  created_at: "2026-12-19T03:49:56Z"
