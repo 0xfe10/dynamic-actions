@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "57f57dcb040dce04c612f23c5318c2824fba6dad"
+  sha: "d01764ca4e694f21e1405cd888f310688c29bc77"
   ref_type: "branch"
   ref_name: "fix/home-template-list"
-  run_id: 50489568216
+  run_id: 50490333961
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(home): cover localized template lists and direct editor handoff"
+  message: "fix(home): skip unsupported template source modes before caching"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T12:51:28Z"
+  created_at: "2026-12-19T13:00:01Z"
