@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "33463ab64e55e273cbc0a9b13319967e43663d54"
+  sha: "23200200912384cc01e95035fca45f3eb46c6b2d"
   ref_type: "branch"
-  ref_name: "fix/mercury-language-composition"
-  run_id: 50497532824
+  ref_name: "main"
+  run_id: 50501414787
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(mercury): reuse validated Fluent trees during language composition"
+  message: "perf(mercury): reuse validated Fluent trees during language composition (#989)\n\nReuse parsed resources for text replacements and signature checks within each composition. Validate each intermediate layer and verify repeated ZIP output."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T14:14:24Z"
+  created_at: "2026-12-19T14:53:41Z"
