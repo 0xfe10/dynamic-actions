@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "64db97841ff7fea0c0998fcd8e3c14bbc260adf0"
+  sha: "6f2946a77c4b469442f7b42039a58fee12c485e1"
   ref_type: "branch"
-  ref_name: "feat/one-click-bottom-sheet-dialog"
-  run_id: 50455750044
+  ref_name: "main"
+  run_id: 50455819744
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(auth): use native bottom-sheet one-tap sign-in dialog"
+  message: "feat(auth): use native bottom-sheet one-tap sign-in dialog (#1212)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T06:42:14Z"
+  created_at: "2026-12-19T06:43:01Z"
