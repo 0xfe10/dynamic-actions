@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bb79140873aa85ce85ee702accf3e70b26d078e1"
+  sha: "5a2c154e321e6fc16e4210dcbd9efaa80950b554"
   ref_type: "branch"
-  ref_name: "fix/rigel-build-dev-signing-api-key"
-  run_id: 50439787761
+  ref_name: "main"
+  run_id: 50440802822
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel_build): support COSMOS_API_KEY for Android dev signing"
+  message: "fix(rigel_build): support COSMOS_API_KEY for Android dev signing (#1209)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T03:49:56Z"
+  created_at: "2026-12-19T04:01:05Z"
