@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "1470725d9d482aee830566122b25f8034e7f2825"
+  sha: "120d468e7cbb52bf94bc6d26b6f0e3f084de1ddb"
   ref_type: "branch"
-  ref_name: "fix/coloton-calibration"
-  run_id: 50486738340
+  ref_name: "main"
+  run_id: 50487552677
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(coloton): apply calibrated thermal processing to CMY planes"
+  message: "fix(coloton): apply calibrated thermal processing to CMY planes (#167)\n\nCloses #166."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T12:21:45Z"
+  created_at: "2026-12-19T12:30:20Z"
