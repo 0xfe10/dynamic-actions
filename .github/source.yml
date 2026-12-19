@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "33114f2b7cea02236e14ccd31530c73f437f35b4"
+  sha: "83a4e643b37b01d6d6182a782c7e59b9c5b3e63f"
   ref_type: "branch"
-  ref_name: "feat/runtime-calibration-client"
-  run_id: 50482223342
+  ref_name: "fix/classic-presence-ci"
+  run_id: 50484645534
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(runtime): regenerate the calibration pack client"
+  message: "fix(tests): verify printer presence and short-lived probe connections"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T11:33:10Z"
+  created_at: "2026-12-19T12:00:15Z"
