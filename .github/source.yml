@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cacd8a5b398705c3a3f9465efcd7a165b4c8fa77"
+  sha: "7e203a7586f864fb2ae139951c6340a0b413267c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50445085387
+  ref_name: "fix/android-aliyun-login-activity"
+  run_id: 50446126502
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): send ISO country codes via X-Region for social-providers (#1210)\n\n* fix(auth): send ISO country codes via X-Region for social-providers\n\n* fix(auth): always attach X-Region for explicit ISO country codes"
+  message: "fix(android): declare Aliyun LoginAuthActivity and AuthWebVeiwActivity"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T04:46:45Z"
+  created_at: "2026-12-19T04:57:55Z"
