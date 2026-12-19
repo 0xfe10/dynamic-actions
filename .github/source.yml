@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "efb09ecf6185a6d27e12dddada6a21a96cd4282c"
+  sha: "9134d879ce942d7d5649e0d19b796ed5543e9a69"
   ref_type: "branch"
-  ref_name: "fix/presence-gate-and-cold-start"
-  run_id: 50465647202
+  ref_name: "main"
+  run_id: 50465716681
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(presence): decouple paper gate from passive expiry and scan on BLE ready"
+  message: "fix(presence): decouple paper gate from passive expiry and scan on BLE ready (#1219)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T08:31:38Z"
+  created_at: "2026-12-19T08:32:29Z"
