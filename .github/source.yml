@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8b4bd68feede3d8bec958031ed71e38a6c8bdc19"
+  sha: "64db97841ff7fea0c0998fcd8e3c14bbc260adf0"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50446196089
+  ref_name: "feat/one-click-bottom-sheet-dialog"
+  run_id: 50455750044
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(android): declare Aliyun LoginAuthActivity and AuthWebVeiwActivity (#1211)"
+  message: "feat(auth): use native bottom-sheet one-tap sign-in dialog"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T04:58:47Z"
+  created_at: "2026-12-19T06:42:14Z"
