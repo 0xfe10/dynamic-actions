@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d942339049e99a45a4abdd360bd12bc3e63574cf"
+  sha: "1470725d9d482aee830566122b25f8034e7f2825"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50080702790
+  ref_name: "fix/coloton-calibration"
+  run_id: 50486738340
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rgb): refresh progress watchdog and guard sheet ejection (#165)"
+  message: "fix(coloton): apply calibrated thermal processing to CMY planes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T14:51:20Z"
+  created_at: "2026-12-19T12:21:45Z"
