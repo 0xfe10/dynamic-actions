@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cf739a5d127998bcada57ec3fd513be0c5182673"
+  sha: "cacd8a5b398705c3a3f9465efcd7a165b4c8fa77"
   ref_type: "branch"
-  ref_name: "fix/social-providers-region"
-  run_id: 50444531580
+  ref_name: "main"
+  run_id: 50445085387
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): always attach X-Region for explicit ISO country codes"
+  message: "fix(auth): send ISO country codes via X-Region for social-providers (#1210)\n\n* fix(auth): send ISO country codes via X-Region for social-providers\n\n* fix(auth): always attach X-Region for explicit ISO country codes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T04:40:32Z"
+  created_at: "2026-12-19T04:46:45Z"
