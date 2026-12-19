@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3966f066fed88c23b12837990ade6ca78ba1bee3"
+  sha: "33463ab64e55e273cbc0a9b13319967e43663d54"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50496334571
+  ref_name: "fix/mercury-language-composition"
+  run_id: 50497532824
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(home-feed): support scoped template categories and reusable section titles (#988)\n\nCloses #986"
+  message: "perf(mercury): reuse validated Fluent trees during language composition"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T14:02:26Z"
+  created_at: "2026-12-19T14:14:24Z"
