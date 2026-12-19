@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fc4f89076012e9cc3284a608b8b309724d3c4ba1"
+  sha: "4fb0d37c8ef596f921a45622bfa031d4d90e6516"
   ref_type: "branch"
-  ref_name: "fix/paper-size-flicker-and-empty"
-  run_id: 50463319502
+  ref_name: "main"
+  run_id: 50463971352
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(paper): prevent disconnect flicker and false empty state on slow consumables"
+  message: "fix(paper): prevent disconnect flicker and false empty state on slow consumables (#1218)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T08:06:27Z"
+  created_at: "2026-12-19T08:13:31Z"
