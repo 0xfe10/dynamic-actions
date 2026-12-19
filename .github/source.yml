@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cd331f17aa4bdf584091b1ac4921088b51b57da5"
+  sha: "54009a6c391fbfb117062e29cc2e0b958c4f6fe3"
   ref_type: "branch"
-  ref_name: "fix/printer-details-refresh"
-  run_id: 50486181517
+  ref_name: "main"
+  run_id: 50486280623
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): keep printer details visible during refresh"
+  message: "fix(lucid): keep printer details visible during refresh (#1227)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T12:16:10Z"
+  created_at: "2026-12-19T12:16:59Z"
