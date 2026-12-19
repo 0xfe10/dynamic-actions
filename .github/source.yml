@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d791ce784c3039e2772ece5121ef2ca72dbebd59"
+  sha: "552ada1bc702f980269b76d2074bdb3eed212238"
   ref_type: "branch"
-  ref_name: "feat/debug-color-preview"
-  run_id: 50502896422
+  ref_name: "main"
+  run_id: 50502967877
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print_preview): add developer-mode color pipeline preview page"
+  message: "feat(print_preview): add developer-mode color pipeline preview page (#1231)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T15:08:10Z"
+  created_at: "2026-12-19T15:08:52Z"
