@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7733a465e1b24a60bf7d0bfb5e342588943cc1b0"
+  sha: "d791ce784c3039e2772ece5121ef2ca72dbebd59"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50497923252
+  ref_name: "feat/debug-color-preview"
+  run_id: 50502896422
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(coloton): verify and apply runtime calibration packs (#1230)\n\nResolve and cache verified ICC and LUT assets with their pipeline configuration. Share intent and black point compensation between the CMY proof and print job. Cover offline use and calibrated plane bytes.\n\nCloses #1222. Tracks #1223."
+  message: "feat(print_preview): add developer-mode color pipeline preview page"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T14:18:10Z"
+  created_at: "2026-12-19T15:08:10Z"
