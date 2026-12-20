@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "7d65799772d6d499c63b61609d664df9c70249e9"
+  sha: "d686d4760f1b6651e2677c7852f8267c7a14147b"
   ref_type: "branch"
   ref_name: "fix/page-agent-grant-cleanup"
-  run_id: 50685798905
+  run_id: 50689319535
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-chat): revoke page-agent grants on setup failure"
+  message: "test(ai-chat): cover page-agent construction cleanup"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T22:02:09Z"
+  created_at: "2026-12-20T22:35:22Z"
