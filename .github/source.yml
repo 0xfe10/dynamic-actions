@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e2e683ef9a119a3c8faba058068dcd381935148f"
+  sha: "97ccc64a1a5a293b542a473abc5ea2159bbdf1b8"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-integration"
-  run_id: 50674568408
+  run_id: 50675540536
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "style(phase3): format adapter sources"
+  message: "fix(test): bind registered route to fixture session"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T20:15:26Z"
+  created_at: "2026-12-20T20:24:37Z"
