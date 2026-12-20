@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a37f738a0ae07b5e258b7e81f4096f05a7432da1"
+  sha: "8afa5e5001312ce04b91111a6127ff822bbc0741"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-integration"
-  run_id: 50638453628
+  run_id: 50639144290
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ai-chat): add swappable Phase 3 adapters"
+  message: "fix(ai-chat): bind page agent to issued grant"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T14:37:34Z"
+  created_at: "2026-12-20T14:44:12Z"
