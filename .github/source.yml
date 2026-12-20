@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ddf2ca921e049f7774f7b73a77f204975700b7db"
+  sha: "29aa9ea509f02ec5ccef44f93f9e88a3df5d9626"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-integration"
-  run_id: 50650789955
+  run_id: 50654572525
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-chat): enforce stream contract invariants"
+  message: "fix(ai-chat): tighten form and surface adapter contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T16:32:17Z"
+  created_at: "2026-12-20T17:07:45Z"
