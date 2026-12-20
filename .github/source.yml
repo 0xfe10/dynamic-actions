@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "57aafbcbbbe23cfae5c98824351c6b5320568dc7"
+  sha: "33fe08b94d8a45c75778060224f67fbf7ee3a2a7"
   ref_type: "branch"
   ref_name: "feat/phase-2-dynamic-manifest"
-  run_id: 50630532320
+  run_id: 50631126047
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(ai): complete manifest boundary coverage"
+  message: "test(ai): assert manifest ETag dimensions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T13:21:13Z"
+  created_at: "2026-12-20T13:27:01Z"
