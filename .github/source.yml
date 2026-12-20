@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0ba80c38d536b9829e218f159f20f095ce3f3bae"
+  sha: "30568e1a168e8dcc7247adce090e02b9aa216831"
   ref_type: "branch"
   ref_name: "feat/phase-2-dynamic-manifest"
-  run_id: 50634208029
+  run_id: 50637826310
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(api): refresh generated agent manifest client"
+  message: "fix(api): type page manifest responses"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T13:57:19Z"
+  created_at: "2026-12-20T14:31:44Z"
