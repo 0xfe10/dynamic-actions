@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d30abcd2936c05432d98e57b4ac726e0ea10bbf9"
+  sha: "06ebc54b62c121b865539b573f3c991f2679eb66"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-integration"
-  run_id: 50659250005
+  run_id: 50661507524
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-agent): secure phase three turn and proxy state"
+  message: "fix(ai-agent): bind phase three adapters to trusted state"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T17:51:28Z"
+  created_at: "2026-12-20T18:12:39Z"
