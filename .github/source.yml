@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "88e5f91257cfa6549321ce0a6e32dd8dcf35ade3"
+  sha: "08a5794bd0b78bae1951e041211e6780b7d0df56"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-integration"
-  run_id: 50665093846
+  run_id: 50671073520
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(api): regenerate platform client"
+  message: "test(phase3): lock adapter and approval contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T18:45:47Z"
+  created_at: "2026-12-20T19:41:46Z"
