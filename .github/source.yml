@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5613b5c51318a227be8a99d07f207c644878c539"
+  sha: "c5513df389f5684216260645fd1341d6ca504149"
   ref_type: "branch"
   ref_name: "feat/phase-2-dynamic-manifest"
-  run_id: 50626794110
+  run_id: 50628527307
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ai): expose authenticated dynamic page manifests"
+  message: "fix(ai): refresh manifest context on resumed turns"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T12:44:38Z"
+  created_at: "2026-12-20T13:01:53Z"
