@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "60c3505b6a6668c1677d5d3414b7b1ea90327e73"
+  sha: "8bc5d63d12e9d6b7c9fbbe64cec6fe2a51abe9af"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-integration"
-  run_id: 50671502622
+  run_id: 50672557187
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(phase3): type adapter composition wrapper"
+  message: "test(phase3): exercise native forms through rendering"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T19:46:16Z"
+  created_at: "2026-12-20T19:56:36Z"
