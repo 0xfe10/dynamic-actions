@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e6fc5742e333290c7b003e45d74be1956b8fca44"
+  sha: "eae8a8b1e40f471476f88f7ea9515a8657812812"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50642096342
+  ref_name: "feat/vega-phase3-integration"
+  run_id: 50642482328
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ai): expose authenticated dynamic page manifests (#993)\n\n* feat(ai): expose authenticated dynamic page manifests\n\n* fix(ai): refresh manifest context on resumed turns\n\n* test(ai): cover manifest endpoints and resume changes\n\n* test(ai): complete manifest boundary coverage\n\n* test(ai): assert manifest ETag dimensions\n\n* fix(api): refresh generated agent manifest client\n\n* fix(api): type page manifest responses"
+  message: "fix(ai-chat): lock phase three adapter contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T15:11:51Z"
+  created_at: "2026-12-20T15:15:15Z"
