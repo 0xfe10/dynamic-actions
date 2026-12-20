@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8bc5d63d12e9d6b7c9fbbe64cec6fe2a51abe9af"
+  sha: "07636f211714faac56c46974472328f41e3e222e"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-integration"
-  run_id: 50672557187
+  run_id: 50672629447
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(phase3): exercise native forms through rendering"
+  message: "test(phase3): verify Mercury route registration"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T19:56:36Z"
+  created_at: "2026-12-20T19:57:20Z"
