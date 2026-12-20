@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9925d33554b0fd732251c1dfb252c77405ef9c5f"
+  sha: "d7d2087b35bf527c41f0fe4116eca9266a2d327a"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-integration"
-  run_id: 50658599484
+  run_id: 50659050661
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-chat): enforce strict stream and form payloads"
+  message: "fix(ai-agent): bind phase three to active turns"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T17:45:24Z"
+  created_at: "2026-12-20T17:49:40Z"
