@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8142bd78c539279f2999a2785ab27dd66fd9a1a7"
+  sha: "be60728aa58aabd6d1c49e09855df36b927dfcb4"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-integration"
-  run_id: 50655438412
+  run_id: 50657151810
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-chat): align phase three route contracts"
+  message: "fix(ai-agent): wire phase three runtime contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T17:16:00Z"
+  created_at: "2026-12-20T17:31:42Z"
