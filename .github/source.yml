@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "c61b1cfe5146381d7c9e09bcf727417c4813334d"
+  sha: "d07405941262898fd112bf21bd120245b8fa4c7c"
   ref_type: "branch"
-  ref_name: "feat/rgb-h20-pipeline"
-  run_id: 50813090543
+  ref_name: "main"
+  run_id: 50814407969
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rgb): support the H20 LUT, paired ICC and host sharpening pipeline"
+  message: "feat(rgb): support the H20 LUT, paired ICC and host sharpening pipeline (#174)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T13:38:56Z"
+  created_at: "2026-12-21T13:46:26Z"
