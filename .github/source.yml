@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "464c5a892ffc243dac05cfa1bf9ee8e5b2d8e2d8"
+  sha: "c23fe4e625c991cddc6071eda539794e08f7a44f"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-chat"
-  run_id: 50732609601
+  run_id: 50733841345
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-chat): support live routes without router context"
+  message: "fix(ai-chat): reject stale page-agent routes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T05:06:30Z"
+  created_at: "2026-12-21T05:15:52Z"
