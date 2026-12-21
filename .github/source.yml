@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "f810ea0029c18627be2fd96a651913530e4fcfe9"
+  sha: "fc6e0b16306aee88cd93fb8510e6e59bad074eef"
   ref_type: "branch"
-  ref_name: "feat/rgb-h20-arc-compensation"
-  run_id: 50809917907
+  ref_name: "main"
+  run_id: 50811917263
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rgb): add H20 arc compensation"
+  message: "feat(rgb): add H20 arc compensation (#173)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T13:21:30Z"
+  created_at: "2026-12-21T13:32:45Z"
