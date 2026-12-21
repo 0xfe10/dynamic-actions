@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "38537d85b8ff9617a273cb0ada864ace10bb440a"
+  sha: "ac70f4242d2187ea6c30825f46d76c8889f309ff"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50743538099
+  ref_name: "fix/runtime-context-phase3"
+  run_id: 50749590531
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ai-chat): wire Vega Phase 3 surfaces and handoffs (#1002)\n\n* feat(ai-chat): wire Vega Phase 3 surfaces and handoffs\n\n* fix(ai-chat): harden Phase 3 handoff lifecycle\n\n* test(ai-chat): cover live page-agent route cleanup\n\n* fix(ai-chat): close pending page-agent startups\n\n* test(ai-chat): cover deferred page-agent teardown\n\n* fix(ai-chat): support live routes without router context\n\n* fix(ai-chat): reject stale page-agent routes\n\n* fix(ai-chat): lazy-load page agent"
+  message: "fix(aiagent): keep phase3 instructions in manifest markdown"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T06:31:14Z"
+  created_at: "2026-12-21T07:15:26Z"
