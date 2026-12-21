@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c2306bba6ba7e0470c0af92a0c2664cfcfad5e46"
+  sha: "dc794b1c73659841ce513aa8369cca188c5c89b1"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50715358009
+  ref_name: "fix/resource-payloads-followup"
+  run_id: 50719709839
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(releasebuild): decouple frozen resource payloads (#999)\n\n* fix(releasebuild): decouple frozen resource payloads\n\n* chore(orion): pin merged resource download client\n\n* chore(orion): pin formatted resource download client"
+  message: "fix(releasebuild): secure packaging resource downloads"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T02:36:01Z"
+  created_at: "2026-12-21T03:14:19Z"
