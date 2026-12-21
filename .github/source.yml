@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4e225882cb77227a95f18cb223afdbfdc9f5f35c"
+  sha: "71ac9dbb04dd825d2f88a760fb755addba910ab3"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50712921890
+  ref_name: "fix/format-resource-download"
+  run_id: 50714925242
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-build): download frozen resources individually (#1237)"
+  message: "fix(rigel-build): format resource download changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T02:15:18Z"
+  created_at: "2026-12-21T02:32:19Z"
