@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fa2b29f765b924ba6fadec252432541159d0a490"
+  sha: "59892440e234fd9339518dcbf0793e8779db7cac"
   ref_type: "branch"
   ref_name: "ar-photo-1250-repaired"
-  run_id: 50809420067
+  run_id: 50812712229
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ar-photo): add home video guide"
+  message: "fix(ar-photo): preserve guide playback position after eviction"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T13:18:47Z"
+  created_at: "2026-12-21T13:36:48Z"
