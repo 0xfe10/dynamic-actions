@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "53009c1fa5cd5ff401611f25624c6839d1b35051"
+  sha: "a1d3e2b2106dfe4656acf180825c0a51eba8b547"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50723528748
+  ref_name: "fix/lucid-scope-colors"
+  run_id: 50724914222
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "build(rasto_image): bump rasto to forward CMAKE_MAKE_PROGRAM (#1241)"
+  message: "fix(lucid): respect startup cache restoration and use semantic UI colors"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:47:30Z"
+  created_at: "2026-12-21T04:00:10Z"
