@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1e13f62f4d0f772348f92d6e256f1b96e2a006ec"
+  sha: "85be76b8d43928b9ee4882635cb5cc982270026c"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50727708631
+  run_id: 50744210074
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "docs(runtime-api): regenerate resource download contract descriptions (#1243)"
-  authors: ["0xfe10"]
+  message: "feat(editor,lucid): refine cutout preview/UI, use local photo replace, and update photo source sheet (#1244)\n\n* \u62a0\u56fe\u4fee\u6539 00\n\n* \u56fe\u7247\u7f16\u8f91\uff0c\u66f4\u6362\u56fe\u7247 \u6539\u9009\u62e9\u672c\u5730\n\n* \u7167\u7247\u9009\u62e9 \u5f39\u7a97"
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-21T04:23:39Z"
+  created_at: "2026-12-21T06:36:08Z"
