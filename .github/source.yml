@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a1d3e2b2106dfe4656acf180825c0a51eba8b547"
+  sha: "4b9415934d2ea1b3b54262c50aa51c9ffe9c8469"
   ref_type: "branch"
-  ref_name: "fix/lucid-scope-colors"
-  run_id: 50724914222
+  ref_name: "main"
+  run_id: 50725965934
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): respect startup cache restoration and use semantic UI colors"
+  message: "fix(lucid): respect startup cache restoration and use semantic UI colors\n\nMerges the reviewed Lucid regression fixes and formatter updates."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T04:00:10Z"
+  created_at: "2026-12-21T04:09:19Z"
