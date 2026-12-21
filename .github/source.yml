@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6841739b06458c2d82ec73ca24348dd0ad9c614e"
+  sha: "5f0aa3015b8545fcf8bdc9fd0345a036b80d86b7"
   ref_type: "branch"
-  ref_name: "ar_photo"
-  run_id: 50755996394
+  ref_name: "lxw1"
+  run_id: 50757511844
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "cicd: ar_photo\u9996\u9875\u89c6\u9891"
-  authors: ["downtail"]
+  message: "\u8bc1\u4ef6\u6253\u5370 \u8df3\u8f6c\u5230\u6253\u5370\u9884\u89c8"
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-21T08:00:20Z"
+  created_at: "2026-12-21T08:10:37Z"
