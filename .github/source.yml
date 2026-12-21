@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "dc78e8ecfd523e97756923efa6576bd1ba005db2"
+  sha: "1befdeec9421dbb7e6f4dc2a2b5698072013d3c7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50735063703
+  ref_name: "fix/legal-template-restore-998"
+  run_id: 50735510755
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(releasebuild): secure packaging resource downloads (#1000)\n\n* chore(releasebuild): pin secure resource client\n\n* fix(releasebuild): secure packaging resource downloads\n\n* fix(releasebuild): map debug owner errors\n\n* test(releasebuild): initialize active resource run\n\n* fix(releasebuild): bind debug access to authorized owner IDs\n\n* fix(releasebuild): serve listed runner resources under the runtime API\n\n* fix(releasebuild): match binary download responses to generated clients\n\n* docs(releasebuild): describe authenticated binary downloads and runner errors\n\n* chore(releasebuild): pin verified Orion resource contract\n\n* test(releasebuild): verify authentication precedes debug owner lookup\n\n* test(releasebuild): cover missing sessions across all debug routes"
+  message: "chore(legal): integrate main with the verified Orion contract"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T05:25:24Z"
+  created_at: "2026-12-21T05:29:07Z"
