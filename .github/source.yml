@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "79221c20656f4526103446f083dac6fe84e0cb56"
+  sha: "a2a42bbbbff0d0d08e8b3967d49d54faf6a5b115"
   ref_type: "branch"
-  ref_name: "feat/vega-phase3-chat"
-  run_id: 50724279203
+  ref_name: "fix/resource-payloads-followup"
+  run_id: 50724762780
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ai-chat): wire Vega Phase 3 surfaces and handoffs"
+  message: "fix(releasebuild): serve listed runner resources under the runtime API"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:54:12Z"
+  created_at: "2026-12-21T03:58:46Z"
