@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d07405941262898fd112bf21bd120245b8fa4c7c"
+  sha: "26859222f6efab724af7e03592c49b5c43523c98"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50814407969
+  ref_name: "fix/rgb-budget-overflow"
+  run_id: 50817232190
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rgb): support the H20 LUT, paired ICC and host sharpening pipeline (#174)"
+  message: "fix(rgb): handle JPEG budget overflow with quality ladder"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T13:46:26Z"
+  created_at: "2026-12-21T14:02:14Z"
