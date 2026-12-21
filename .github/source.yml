@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "4eff5062af73254d38bdb51f81180b39e5cb64b1"
+  sha: "30fa965872b426726d35a2b559354ec45714dd6c"
   ref_type: "branch"
   ref_name: "ao/email-signup/fix-email-signup"
-  run_id: 50752696692
+  run_id: 50754094055
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): show and submit sign-up preferences for email bindings"
+  message: "fix(mercury): persist sign-up preferences for enabled email bindings"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T07:37:01Z"
+  created_at: "2026-12-21T07:46:58Z"
