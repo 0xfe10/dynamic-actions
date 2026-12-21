@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d9140b0ab95ab73f0c12807778eaf7d7c0b5771c"
+  sha: "f810ea0029c18627be2fd96a651913530e4fcfe9"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50721374015
+  ref_name: "feat/rgb-h20-arc-compensation"
+  run_id: 50809917907
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rgb): add opt-in H20 host color and default JPEG renderers (#169)\n\nCloses #168"
+  message: "feat(rgb): add H20 arc compensation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:28:25Z"
+  created_at: "2026-12-21T13:21:30Z"
