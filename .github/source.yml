@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "63bb43a1a8d285640988215c3c1ea092c82bdd38"
+  sha: "e2e1fe1a833b719ebdf81126e334fbafd7299768"
   ref_type: "branch"
   ref_name: "fix/ci-pr1244"
-  run_id: 50746708236
+  run_id: 50748554085
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): bound photo normalization retries"
+  message: "fix(lucid): align replacement test with host picker"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T06:54:30Z"
+  created_at: "2026-12-21T07:07:51Z"
