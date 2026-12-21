@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c23fe4e625c991cddc6071eda539794e08f7a44f"
+  sha: "dc78e8ecfd523e97756923efa6576bd1ba005db2"
   ref_type: "branch"
-  ref_name: "feat/vega-phase3-chat"
-  run_id: 50733841345
+  ref_name: "main"
+  run_id: 50735063703
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-chat): reject stale page-agent routes"
+  message: "fix(releasebuild): secure packaging resource downloads (#1000)\n\n* chore(releasebuild): pin secure resource client\n\n* fix(releasebuild): secure packaging resource downloads\n\n* fix(releasebuild): map debug owner errors\n\n* test(releasebuild): initialize active resource run\n\n* fix(releasebuild): bind debug access to authorized owner IDs\n\n* fix(releasebuild): serve listed runner resources under the runtime API\n\n* fix(releasebuild): match binary download responses to generated clients\n\n* docs(releasebuild): describe authenticated binary downloads and runner errors\n\n* chore(releasebuild): pin verified Orion resource contract\n\n* test(releasebuild): verify authentication precedes debug owner lookup\n\n* test(releasebuild): cover missing sessions across all debug routes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T05:15:52Z"
+  created_at: "2026-12-21T05:25:24Z"
