@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "645aeff1cbf48b0a5f7c196a11e88039c9c90cb5"
+  sha: "9d5cdd54b915fa8b98f80d221cf4418cdd858d3f"
   ref_type: "branch"
-  ref_name: "fix/unique-app-catalog-routes"
-  run_id: 50889814442
+  ref_name: "fix/agent-multireplica-staging"
+  run_id: 50890626891
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): aggregate authorized app references by route key"
+  message: "fix(aiagent): share gateway state across replicas"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T20:17:40Z"
+  created_at: "2026-12-21T20:21:55Z"
