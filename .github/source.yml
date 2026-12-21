@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "74d1d1e93c9a8f4981c3c51085df9e0f29341c52"
+  sha: "1e13f62f4d0f772348f92d6e256f1b96e2a006ec"
   ref_type: "branch"
-  ref_name: "docs/resource-download-contract"
-  run_id: 50726077428
+  ref_name: "main"
+  run_id: 50727708631
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "docs(runtime-api): regenerate resource download contract descriptions"
+  message: "docs(runtime-api): regenerate resource download contract descriptions (#1243)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T04:10:12Z"
+  created_at: "2026-12-21T04:23:39Z"
