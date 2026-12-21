@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "089e235bd6c87e66741eb1bcbd5f8cfa4f846e45"
+  sha: "cd58a94c1253e8dfe9197ec7d2927e818a93e118"
   ref_type: "branch"
   ref_name: "feat/vega-phase3-chat"
-  run_id: 50727313350
+  run_id: 50727599254
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-chat): harden Phase 3 handoff lifecycle"
+  message: "test(ai-chat): cover live page-agent route cleanup"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T04:20:19Z"
+  created_at: "2026-12-21T04:22:39Z"
