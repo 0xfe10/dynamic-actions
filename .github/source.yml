@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1c34b69355d9a2dfb54929ed0a202ec3ebdcd5fd"
+  sha: "8bc467800aa94bbbea335980165c638837404707"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50897485656
+  ref_name: "fix/mercury-runtime-entities"
+  run_id: 50900227027
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): aggregate authorized app references by route key (#1061)"
+  message: "fix(aiagent): marshal empty runtime entities"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T20:58:21Z"
+  created_at: "2026-12-21T21:12:34Z"
