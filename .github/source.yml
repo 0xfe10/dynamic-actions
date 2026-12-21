@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "334f008b26ba563ea0c5e8835b657d9d905bd588"
+  sha: "5fe8d524f4e4f56f62c0ddb0a07757b882b79cd7"
   ref_type: "branch"
-  ref_name: "feat/editor-template-drafts"
-  run_id: 50817762417
+  ref_name: "main"
+  run_id: 50819663674
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): keep filter actions reachable on short screens"
+  message: "feat(editor): preserve template layers and support named drafts (#1259)\n\nUnify creative search, preserve edits during photo replacement and keep filter actions reachable on short screens. Update Rigel assets, web integration and development build handling."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T14:04:55Z"
+  created_at: "2026-12-21T14:14:38Z"
