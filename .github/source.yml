@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "35450c4d0454efb5d6a08463a13ad84d840574f1"
+  sha: "fa2b29f765b924ba6fadec252432541159d0a490"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 50794052338
+  ref_name: "ar-photo-1250-repaired"
+  run_id: 50809420067
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): \u6362\u56fe\u6309\u94ae\u4f7f\u7528\u5de5\u5177\u680f\u4e13\u7528\u6587\u6848"
-  authors: ["chenanshun"]
+  message: "feat(ar-photo): add home video guide"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T11:49:28Z"
+  created_at: "2026-12-21T13:18:47Z"
