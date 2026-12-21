@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8bc467800aa94bbbea335980165c638837404707"
+  sha: "954db10221ea29a615b5973b8bdd3ed9cd5c2662"
   ref_type: "branch"
-  ref_name: "fix/mercury-runtime-entities"
-  run_id: 50900227027
+  ref_name: "main"
+  run_id: 50915207685
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): marshal empty runtime entities"
+  message: "fix(aiagent): marshal empty runtime entities (#1062)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T21:12:34Z"
+  created_at: "2026-12-21T22:32:00Z"
