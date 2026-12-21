@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "dc794b1c73659841ce513aa8369cca188c5c89b1"
+  sha: "df2206d1421b2174ca669572efa9e56fca71a208"
   ref_type: "branch"
   ref_name: "fix/resource-payloads-followup"
-  run_id: 50719709839
+  run_id: 50721403184
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(releasebuild): secure packaging resource downloads"
+  message: "fix(releasebuild): map debug owner errors"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:14:19Z"
+  created_at: "2026-12-21T03:28:48Z"
