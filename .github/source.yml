@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cbd8a3707683457de9ccd91262f874fd85ede05e"
+  sha: "40a32dbf1ac2c43596be845dac5d18c98600e690"
   ref_type: "branch"
-  ref_name: "lxw08"
-  run_id: 50718420377
+  ref_name: "fix/resource-payload-followup"
+  run_id: 50719136965
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u56fe\u7247\u7f16\u8f91\uff0c\u66f4\u6362\u56fe\u7247 \u6539\u9009\u62e9\u672c\u5730"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(rigel-build): secure frozen resource downloads"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:03:38Z"
+  created_at: "2026-12-21T03:09:31Z"
