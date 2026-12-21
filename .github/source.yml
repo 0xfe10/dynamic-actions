@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "124fad65c5e7e3c08f1ce5415dd04922651f6aff"
+  sha: "ce936a42110b2b04d1c5b6339260454680726ef4"
   ref_type: "branch"
   ref_name: "fix/resource-payloads-followup"
-  run_id: 50728773582
+  run_id: 50729567124
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(releasebuild): verify authentication precedes debug owner lookup"
+  message: "test(releasebuild): cover missing sessions across all debug routes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T04:32:31Z"
+  created_at: "2026-12-21T04:39:22Z"
