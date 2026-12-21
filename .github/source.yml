@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0a8c3810640f0e430faf2a2d13a2c333ab10e440"
+  sha: "4eff5062af73254d38bdb51f81180b39e5cb64b1"
   ref_type: "branch"
-  ref_name: "fix/runtime-context-phase3"
-  run_id: 50752645127
+  ref_name: "ao/email-signup/fix-email-signup"
+  run_id: 50752696692
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(aiagent): cover phase3 manifest instructions"
+  message: "fix(vega): show and submit sign-up preferences for email bindings"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T07:36:32Z"
+  created_at: "2026-12-21T07:37:01Z"
