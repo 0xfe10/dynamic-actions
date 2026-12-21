@@ -2,10 +2,10 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a219af71140a139035f86fbc8fdd690856f62f71"
+  sha: "3ca40b29f77de2c2339baa62b1dd735016972e14"
   ref_type: "branch"
   ref_name: "fix/agent-multireplica-staging"
-  run_id: 50888346431
+  run_id: 50889645596
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix(aiagent): share gateway state across replicas"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T20:09:47Z"
+  created_at: "2026-12-21T20:16:41Z"
