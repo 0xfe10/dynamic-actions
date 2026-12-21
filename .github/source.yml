@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3ce269ce161981658b69925017232a164de6bbb6"
+  sha: "ef3378ac8fb6f6a8c36ca1dac6a28ce9b7d706f5"
   ref_type: "branch"
-  ref_name: "fix/legal-template-restore-998"
-  run_id: 50724108940
+  ref_name: "fix/resource-payloads-followup"
+  run_id: 50724198327
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): reload templates outside filters and guard disabled restores"
+  message: "fix(releasebuild): bind debug access to authorized owner IDs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:52:35Z"
+  created_at: "2026-12-21T03:53:36Z"
