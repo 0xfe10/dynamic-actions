@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "df2206d1421b2174ca669572efa9e56fca71a208"
+  sha: "669bcd2a932d4f662ea968ead4098d1acdd4f99a"
   ref_type: "branch"
-  ref_name: "fix/resource-payloads-followup"
-  run_id: 50721403184
+  ref_name: "fix/legal-template-restore-998"
+  run_id: 50721531104
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(releasebuild): map debug owner errors"
+  message: "fix(legal): restore archived locale templates with revision checks"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:28:48Z"
+  created_at: "2026-12-21T03:29:51Z"
