@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "2b93e595689a98edb708d050fedd484ebb099f82"
+  sha: "38537d85b8ff9617a273cb0ada864ace10bb440a"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50740662677
+  run_id: 50743538099
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(legal): restore archived locale templates with revision checks\n\nFixes #998"
+  message: "feat(ai-chat): wire Vega Phase 3 surfaces and handoffs (#1002)\n\n* feat(ai-chat): wire Vega Phase 3 surfaces and handoffs\n\n* fix(ai-chat): harden Phase 3 handoff lifecycle\n\n* test(ai-chat): cover live page-agent route cleanup\n\n* fix(ai-chat): close pending page-agent startups\n\n* test(ai-chat): cover deferred page-agent teardown\n\n* fix(ai-chat): support live routes without router context\n\n* fix(ai-chat): reject stale page-agent routes\n\n* fix(ai-chat): lazy-load page agent"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T06:09:43Z"
+  created_at: "2026-12-21T06:31:14Z"
