@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "501b05d844ff9bd64a85a5a10d84d868bb4504d1"
+  sha: "461e65771ce985fa07fbf943a4843608093305c9"
   ref_type: "branch"
-  ref_name: "feat/orion-1253-preview-closure"
-  run_id: 50813741835
+  ref_name: "main"
+  run_id: 50814017473
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rigel): resume certificate preview and refresh Mellow account closure"
+  message: "feat(ar-photo): add home video guide\n\nPreserve the repaired AR photo home video guide and its playback position across widget eviction."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T13:43:04Z"
+  created_at: "2026-12-21T13:44:15Z"
