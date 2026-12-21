@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "59892440e234fd9339518dcbf0793e8779db7cac"
+  sha: "e3c96b4c8c403c5b62919f016c6294dfc8f0dc3b"
   ref_type: "branch"
-  ref_name: "ar-photo-1250-repaired"
-  run_id: 50812712229
+  ref_name: "fix/photo-print-layout-rgb"
+  run_id: 50813706550
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ar-photo): preserve guide playback position after eviction"
+  message: "fix(print): align photo layout, RGB paper feed and saved printer controls\n\nMatch stock by device compatibility and apply head limits after layout. Keep photo fit independent of borderless support while respecting cut tile framing. Follow firmware progress and verify saved Classic addresses before reconnecting."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T13:36:48Z"
+  created_at: "2026-12-21T13:42:26Z"
