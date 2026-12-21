@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "826c559d59395432765fe022b06d9079aa6819cd"
+  sha: "fad0647264b4cb2e9581725da7cb071a196da325"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50692699688
+  ref_name: "fix/resource-payloads-direction-b"
+  run_id: 50712576818
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ai-chat): revoke page-agent grants on setup failure\n\nRevoke issued page-agent grants when proxy validation or PageAgent construction fails, with regression coverage."
+  message: "fix(releasebuild): decouple frozen resource payloads"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T23:08:05Z"
+  created_at: "2026-12-21T02:12:11Z"
