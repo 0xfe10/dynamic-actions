@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "38c809409a1ba62f3ad9471aaeff4380c71da979"
+  sha: "d9140b0ab95ab73f0c12807778eaf7d7c0b5771c"
   ref_type: "branch"
-  ref_name: "feat/rgb-image-renderer"
-  run_id: 50720494680
+  ref_name: "main"
+  run_id: 50721374015
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rgb): add opt-in H20 host color and default JPEG renderers"
+  message: "feat(rgb): add opt-in H20 host color and default JPEG renderers (#169)\n\nCloses #168"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:21:00Z"
+  created_at: "2026-12-21T03:28:25Z"
