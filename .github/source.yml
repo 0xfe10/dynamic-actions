@@ -2,10 +2,10 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "36e69e67be248438b6846c0156e88df748b9946f"
+  sha: "205db2c6287dbad09f35403c048d28af02583e74"
   ref_type: "branch"
   ref_name: "button-permission"
-  run_id: 50759330676
+  run_id: 50763906760
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix(permissions): close review authorization gaps"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T08:22:19Z"
+  created_at: "2026-12-21T08:51:19Z"
