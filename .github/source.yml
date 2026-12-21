@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a14fd0f722e12c8858b7d4ae8e5f08d2eb9caed8"
+  sha: "1c34b69355d9a2dfb54929ed0a202ec3ebdcd5fd"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50896618392
+  run_id: 50897485656
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): share gateway state across replicas (#1060)"
+  message: "fix(mercury): aggregate authorized app references by route key (#1061)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T20:53:44Z"
+  created_at: "2026-12-21T20:58:21Z"
