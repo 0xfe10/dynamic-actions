@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "035438ea33db923a5e028c8127d4a41e1dea89e7"
+  sha: "bb71a603530586aed721dc533d05d1d5639d6ef9"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50815062238
+  run_id: 50815849001
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): align photo layout, RGB paper feed and saved printer controls (#1257)\n\nSelect compatible paper independently of head width and apply raster limits after layout. Preserve cut tile framing, follow RGB firmware progress and verify saved Classic addresses before reconnecting."
+  message: "feat(rigel): resume certificate preview and refresh Mellow account closure (#1258)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T13:50:03Z"
+  created_at: "2026-12-21T13:54:27Z"
