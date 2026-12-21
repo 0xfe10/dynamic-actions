@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "71ac9dbb04dd825d2f88a760fb755addba910ab3"
+  sha: "5065f3fbedeaa08d94d8b1b21adeedf4dfcebaf4"
   ref_type: "branch"
-  ref_name: "fix/format-resource-download"
-  run_id: 50714925242
+  ref_name: "main"
+  run_id: 50715069255
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-build): format resource download changes"
+  message: "fix(rigel-build): format resource download changes (#1238)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T02:32:19Z"
+  created_at: "2026-12-21T02:33:37Z"
