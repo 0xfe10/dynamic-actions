@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "21a26bba085dee57e77cbe19f2821a216ad8a25a"
+  sha: "0a8c3810640f0e430faf2a2d13a2c333ab10e440"
   ref_type: "branch"
   ref_name: "fix/runtime-context-phase3"
-  run_id: 50750131293
+  run_id: 50752645127
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into fix/runtime-context-phase3\n\n# Conflicts:\n#\tsolar/mercury/internal/aiagent/conversation_context.go"
+  message: "test(aiagent): cover phase3 manifest instructions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T07:19:16Z"
+  created_at: "2026-12-21T07:36:32Z"
