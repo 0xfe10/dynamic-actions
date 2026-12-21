@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "954db10221ea29a615b5973b8bdd3ed9cd5c2662"
+  sha: "31afdc19ed69ee6112f6470677acbecde94e4997"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50915207685
+  ref_name: "fix/phase3-browser-bugs"
+  run_id: 50921170268
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): marshal empty runtime entities (#1062)"
+  message: "fix(vega): repair Phase 3 browser handoffs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T22:32:00Z"
+  created_at: "2026-12-21T23:05:19Z"
