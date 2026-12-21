@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "85c026912725db381f831e803ba0e146f663609c"
+  sha: "0b3eb031ba58b7adc9425c08e3b7dde43d29bd5c"
   ref_type: "branch"
   ref_name: "fix/vega-page-agent-deeplinks"
-  run_id: 50852261518
+  run_id: 50856777904
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "style(vega): format Page Agent adapter"
+  message: "fix(aiagent): match app consumable route paths"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T16:58:52Z"
+  created_at: "2026-12-21T17:21:32Z"
