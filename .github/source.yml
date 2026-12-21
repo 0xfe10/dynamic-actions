@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "744a03cea7de67c4e5b3cde690ac692fe7d6ac20"
+  sha: "31f744502c1e7d9e278dbaecfb21df3ce458d7e0"
   ref_type: "branch"
-  ref_name: "fix/vega-page-agent-deeplinks"
-  run_id: 50862348425
+  ref_name: "main"
+  run_id: 50872228789
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): align page agent grant routes"
+  message: "fix(aiagent): repair Vega deep links and Page Agent grants\n\nSquash merge of the verified AI agent navigation, NativeForm API prefix, and Page Agent grant/proxy fixes."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T17:50:54Z"
+  created_at: "2026-12-21T18:43:10Z"
