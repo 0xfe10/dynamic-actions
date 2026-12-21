@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "205db2c6287dbad09f35403c048d28af02583e74"
+  sha: "941deb64c61a346cd7e296791fb73f5f93bd9007"
   ref_type: "branch"
-  ref_name: "button-permission"
-  run_id: 50763906760
+  ref_name: "main"
+  run_id: 50766379590
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(permissions): close review authorization gaps"
-  authors: ["0xfe10"]
+  message: "Fix permission migration and authorization boundaries (#217)\n\n* fix(permissions): add button permission codes\n\n* fix(permissions): align permission codes\n\n* fix(permissions): close review authorization gaps\n\n---------\n\nCo-authored-by: 0xfe10 <0xfe10@proton.me>"
+  authors: ["caiwei12"]
 dispatch:
-  created_at: "2026-12-21T08:51:19Z"
+  created_at: "2026-12-21T09:06:46Z"
