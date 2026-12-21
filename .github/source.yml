@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fcc4dfb980c2829a3ea880f461583f50ff95eb55"
+  sha: "38cf2f0b1b56c6760872420e955c6571f0d06225"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50879858618
+  run_id: 50886580022
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): preserve page agent route prefixes (#1057)"
+  message: "fix(aiagent): project consumable routes outside app workspace (#1059)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T19:24:06Z"
+  created_at: "2026-12-21T20:00:28Z"
