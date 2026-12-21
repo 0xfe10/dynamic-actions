@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b66dc86eb45e3fe3f4e5f963a2c65387b2ad1a19"
+  sha: "116932bfd66f007465217cd7e09b1b4a6a157ac8"
   ref_type: "branch"
-  ref_name: "fix/resource-staging-format"
-  run_id: 50723369520
+  ref_name: "build/bump-rasto-ninja"
+  run_id: 50723434916
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): apply formatting required by resource staging checks"
+  message: "build(rasto_image): bump rasto to forward CMAKE_MAKE_PROGRAM"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:45:56Z"
+  created_at: "2026-12-21T03:46:32Z"
