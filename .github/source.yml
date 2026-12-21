@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
-  sha: "3bd7df9d0ee08487b123ec8aa0d8dc08a8bd20ec"
+  sha: "a6f107ec29abbca984b33ff3a885c435a68422fc"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50706002681
+  run_id: 50708236038
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat: \u652f\u6301\u8bbe\u5907\u8c03\u8bd5\u5f00\u5173\u3001OSS/S3 \u65e5\u5fd7 POST \u76f4\u4f20\u53ca\u540e\u53f0\u67e5\u770b\u6e05\u7406"
+  message: "fix: \u79fb\u9664\u8bbe\u5907\u8c03\u8bd5\u65e5\u5fd7\u7684\u6570\u636e\u5e93\u68c0\u67e5\u548c\u9ed8\u8ba4\u503c\uff0c\u66f4\u65b0\u8fc1\u79fb\u89c4\u8303"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-21T01:13:41Z"
+  created_at: "2026-12-21T01:33:26Z"
