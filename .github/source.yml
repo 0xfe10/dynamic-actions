@@ -3,15 +3,15 @@ source:
   repository: "prtmax/openapps"
   repository_id: 1026076912
   sha: "5e52919d2ff9b41da0583d4e89d43b5f79ccfd0e"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 50721644782
+  ref_type: "tag"
+  ref_name: "v0.7.78"
+  run_id: 50721866641
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "docs(protocol): \u8865\u5145\u83b7\u53d6\u8bbe\u5907\u65e5\u5fd7\u6307\u4ee4\u4e0e\u9884\u7b7e\u540d PUT \u76f4\u4f20\u6d41\u7a0b"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-21T03:30:49Z"
+  created_at: "2026-12-21T03:32:44Z"
