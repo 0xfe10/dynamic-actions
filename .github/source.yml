@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "42587feff0cdd5a9e7a4cb078d116d45e4b5b1d4"
+  sha: "3e62e48701ef6b4ad1cc170a89db6a8fc119254b"
   ref_type: "branch"
-  ref_name: "fix/zpt-21-issue-1266"
-  run_id: 50964110738
+  ref_name: "main"
+  run_id: 50964142638
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): separate crop and white border controls"
+  message: "fix(print-library): remove local draft count limit\n\nRemove the hardcoded local draft count limit while preserving file-size safeguards and update regression coverage. Closes #1269."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:33:33Z"
+  created_at: "2026-12-22T03:33:54Z"
