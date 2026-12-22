@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a4ac6de74242741fdb8d398fb25fa297b37fc1a9"
+  sha: "202d9f6fbef449ba3183c2bad3a011578e2684e6"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50999623480
+  ref_name: "lxw3"
+  run_id: 51001928587
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): delete and reconfigure Wi-Fi printers from details (#1295)\n\nCloses #1293"
-  authors: ["0xfe10"]
+  message: "AR bug  2\n\u5bc6\u7801\u767b\u5f55 \u5206\u4e3a \u624b\u673a\u53f7\u5bc6\u7801\u767b\u5f55\u548c\u90ae\u7bb1\u5bc6\u7801\u767b\u5f55"
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-22T07:23:37Z"
+  created_at: "2026-12-22T07:37:22Z"
