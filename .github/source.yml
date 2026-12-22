@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "6dc1940932c9340f2a62bab6bb49db40d4d47848"
+  sha: "57e20ebcca297897be686c48b991de586a0aa103"
   ref_type: "branch"
-  ref_name: "fix/vega-tag-dialog-overlap"
-  run_id: 50957057806
+  ref_name: "feat/mercury-closure-1252"
+  run_id: 50957063876
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep tag dialog close and create actions separated"
+  message: "feat(mercury): verify identity before account closure"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T02:47:02Z"
+  created_at: "2026-12-22T02:47:20Z"
