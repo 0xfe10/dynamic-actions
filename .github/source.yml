@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f717151e174657b3d35a90e7e43bf5aa7d83037b"
+  sha: "cf6b173beba07d1a4eb4f6a9ecfcd0130e7bc3b4"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50935547439
+  run_id: 50935775416
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): resolve NativeForms by turn owner and runtime page (#1065)"
+  message: "fix(aiagent): project missing runtime catalog routes (#1064)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T00:30:20Z"
+  created_at: "2026-12-22T00:31:29Z"
