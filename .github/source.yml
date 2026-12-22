@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d7b1340eb1965a258a39131590a3d957ccc3839d"
+  sha: "5b8b55c538f22cb06986c01f15343e8cfcb614f8"
   ref_type: "branch"
-  ref_name: "feat/rgb-jpeg-fallback"
-  run_id: 51000538816
+  ref_name: "main"
+  run_id: 51001912988
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rgb): support injectable JPEG encoding and 4:2:0 budget fallback"
+  message: "feat(rgb): support injectable JPEG encoding and 4:2:0 budget fallback (#181)\n\nCloses #180"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T07:29:11Z"
+  created_at: "2026-12-22T07:37:16Z"
