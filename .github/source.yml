@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7953b3e89f9ff745ada879d7adbd36346e2c2c56"
+  sha: "b545a449c8084de3f87d35363f3fb52c2bbffa52"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51006816685
+  ref_name: "feat/orion-1289-preview-capabilities"
+  run_id: 51007310598
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): align printer maintenance and auto-off choices by protocol (#1302)\n\nRestrict cleaning to RGB and ejection to RGB and SUBLIMATION when available. Hide sublimation ribbon levels and offer 15/30/60 minutes for both live and saved printers. Remove the unused firmware suffix translations after #1296."
-  authors: ["jiangchengze"]
+  message: "feat(print-preview): gate tools by printer capabilities"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T08:06:52Z"
+  created_at: "2026-12-22T08:08:58Z"
