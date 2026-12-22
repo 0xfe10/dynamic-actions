@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "5823589dad074a2cf26a051a3f656f2b9fbc1ae2"
+  sha: "2e4e86f1a244a119e091ba7e294083901a786a72"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50963096877
+  run_id: 50964637214
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creative): show entitled categories for adopted platform text borders (#1075)\n\nCloses #1071"
+  message: "fix(mercury): show app-owned template covers in the studio workspace (#1076)\n\nPrefer draft covers for owned rows and keep preview authorization for inherited assets. Cover both draft and published workspace URLs with a PostgreSQL regression test.\n\nCloses #1072"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:26:42Z"
+  created_at: "2026-12-22T03:37:09Z"
