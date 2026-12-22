@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dc93ae52850c867b64751e35b9b77864df759c92"
+  sha: "0c951a25c22383e8f1a2a7a46d7098540046d4d1"
   ref_type: "branch"
-  ref_name: "fix/launch-consent-disagree"
-  run_id: 50982100253
+  ref_name: "feat/orion-1252-account-closure"
+  run_id: 50983072277
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(launch-consent): handle disagree action"
+  message: "test(account): cover closure identity verification"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T05:34:14Z"
+  created_at: "2026-12-22T05:40:42Z"
