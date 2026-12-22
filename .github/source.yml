@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "babc58fcd2d6b42a9f14ec07509627ab96303380"
+  sha: "50d18df094609e203776c546d4650a65e90bbb29"
   ref_type: "branch"
-  ref_name: "feat/unified-home-tags"
-  run_id: 50960135362
+  ref_name: "fix/ai-dock-conversation-continuity"
+  run_id: 50960242402
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(home): guard unsaved tag edits"
+  message: "fix(vega): preserve overview chat handoff in dock"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:07:28Z"
+  created_at: "2026-12-22T03:07:56Z"
