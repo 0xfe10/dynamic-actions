@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "d4f6936cd3976d5a61e818ca7188891c89a01030"
+  sha: "dd2b0d940fe0be91919484123eed183e3bab3a99"
   ref_type: "branch"
-  ref_name: "fix/rgb-arc-full-fan-176"
-  run_id: 50952378783
+  ref_name: "main"
+  run_id: 50954433421
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rgb): use full fan height for arc compensation"
+  message: "fix(rgb): use full fan height for arc compensation\n\nFixes #176."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T02:16:46Z"
+  created_at: "2026-12-22T02:30:00Z"
