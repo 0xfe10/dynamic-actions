@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2d72f786b5d47d7324d8a9fccc76bac7bef96833"
+  sha: "93d8463ef927f77a2ad1a6ac982f7f0135360ad6"
   ref_type: "branch"
-  ref_name: "feat/orion-1265-home-tags"
-  run_id: 50986497989
+  ref_name: "main"
+  run_id: 50987951233
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(home): restore unified menu regressions"
+  message: "feat(home): unify runtime Home tags (#1282)\n\n* feat(home): unify runtime menu tags\n\n* fix(home): restore unified menu regressions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T06:03:09Z"
+  created_at: "2026-12-22T06:12:23Z"
