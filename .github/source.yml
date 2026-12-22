@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "770fd3aedb1db1ea15e67509a342f5cce3bc6772"
+  sha: "601ed7f5634f40faed620639e4e4dab43f30a94f"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50961216094
+  run_id: 50962000439
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): preserve overview chat handoff in dock\n\nAllow overview conversations to follow platform navigation into the floating assistant dock. Preserve same-workspace guards for dock-origin navigation and add focused coverage."
+  message: "fix(vega): explain empty and failed category lists during asset creation\n\nCloses #1069"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:14:30Z"
+  created_at: "2026-12-22T03:19:29Z"
