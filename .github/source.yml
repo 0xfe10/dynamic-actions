@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9261d55f680c9023ba121f7bce389c953506c43d"
+  sha: "e51ca7682973a8f004f5eeb415429c7294a213a2"
   ref_type: "branch"
-  ref_name: "fix/orion-1312-snapshot-schema"
-  run_id: 51025182149
+  ref_name: "fix/orion-1310-offline-details"
+  run_id: 51026337866
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-platform): bump snapshot schema versions"
+  message: "style(lucid): format offline printer assertion"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T09:43:00Z"
+  created_at: "2026-12-22T09:49:36Z"
