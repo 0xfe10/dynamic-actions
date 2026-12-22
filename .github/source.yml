@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "106319a890d6127706025692ec79f7ea9099df11"
+  sha: "d076397ceac0a3e8894bc61592fa3e9e77765fe7"
   ref_type: "branch"
-  ref_name: "feat/unified-home-tags"
-  run_id: 50996931299
+  ref_name: "feat/mercury-closure-1252"
+  run_id: 50996946359
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(vega): align shell tests with unified home items"
+  message: "fix(migrations): avoid duplicate closure migration version"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T07:08:07Z"
+  created_at: "2026-12-22T07:08:21Z"
