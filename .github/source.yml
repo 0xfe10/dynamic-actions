@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c6866cb54d2b85d24e9eafed8fcd15cef5e02f8b"
+  sha: "7953b3e89f9ff745ada879d7adbd36346e2c2c56"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51006605752
+  run_id: 51006816685
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): bundle LUCID account closure icons (#1299)\n\nRegister five LUCID account closure icons and their source hashes for Git-bundled themes. Follow-up to prtmax/orion#1286."
-  authors: ["0xfe10"]
+  message: "fix(lucid): align printer maintenance and auto-off choices by protocol (#1302)\n\nRestrict cleaning to RGB and ejection to RGB and SUBLIMATION when available. Hide sublimation ribbon levels and offer 15/30/60 minutes for both live and saved printers. Remove the unused firmware suffix translations after #1296."
+  authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-22T08:05:16Z"
+  created_at: "2026-12-22T08:06:52Z"
