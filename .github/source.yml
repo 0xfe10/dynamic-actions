@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b34021663165b5dfd54659ae2caa1d27b955478e"
+  sha: "9b821d2319010b9ce72f51162c8c9bb1e9e0ac54"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50959048515
+  ref_name: "fix/android12-location-discovery"
+  run_id: 50959569697
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): keep screen awake during active print jobs (#1270)\n\n* fix(print): keep screen awake during active jobs\n\n* fix(print): refresh wake lock timeout"
+  message: "fix(devices): integrate current SSID lookup with Android access checks"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:00:20Z"
+  created_at: "2026-12-22T03:03:47Z"
