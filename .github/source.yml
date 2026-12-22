@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f13c38b6122a1dc8a1d2116f27ce300751bc5b73"
+  sha: "d6fa9cd1cead92535db8d41ed26d966c051ab20a"
   ref_type: "branch"
-  ref_name: "fix/email-otp-1074"
-  run_id: 50967237009
+  ref_name: "main"
+  run_id: 50969926006
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(orion): pin merged email OTP runtime client"
+  message: "fix(aiagent): route chat navigation to authorized Vega pages (#1084)\n\nShare Vega page templates, verify scoped parameters and prioritize requested destinations within gateway limits."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:55:09Z"
+  created_at: "2026-12-22T04:12:45Z"
