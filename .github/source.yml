@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "edd98e1f39576575026da47f7ab9ec2b5eb16fd7"
+  sha: "770fd3aedb1db1ea15e67509a342f5cce3bc6772"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50961012341
+  run_id: 50961216094
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): restore page agent assistance flow\n\nRestore Page Agent assistance across Vega and Mercury routes."
+  message: "fix(vega): preserve overview chat handoff in dock\n\nAllow overview conversations to follow platform navigation into the floating assistant dock. Preserve same-workspace guards for dock-origin navigation and add focused coverage."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:13:18Z"
+  created_at: "2026-12-22T03:14:30Z"
