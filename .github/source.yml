@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e1cf521caefa23bd368c7f2b7df7401f1c2fc99d"
+  sha: "b25a8f68be1e489e2f268a959e2370051a643fc8"
   ref_type: "branch"
   ref_name: "fix/orion-1321-calling-code"
-  run_id: 51082111929
+  run_id: 51086806745
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): send separate callingCode for password auth"
+  message: "fix(auth): forward calling codes for password sign-in"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T14:27:25Z"
+  created_at: "2026-12-22T14:48:16Z"
