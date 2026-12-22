@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "9c4257132d310255d42082d1dc1e6289cccc7383"
+  sha: "de24017017a5ab6f61acb6a61999bd63cd4eba04"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51029928747
+  ref_name: "feat/cosmos-1086-calling-codes"
+  run_id: 51031707830
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): report new accounts and verify account closure\n\nPart 1 of prtmax/orion#1245. Includes Runtime isNewUser reporting, account closure verification, generated contract synchronization, and updated Vega E2E coverage."
+  message: "fix(vega): resolve merged fixture duplicates"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T10:07:11Z"
+  created_at: "2026-12-22T10:16:25Z"
