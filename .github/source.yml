@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c16d0abe5019d44757dabc238853d443f7f5159f"
+  sha: "b90dd64f80900f4b9c50d5e94f7b03f1c0dfaed8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51015079361
+  ref_name: "fix/orion-1305-print-reconnect"
+  run_id: 51015084726
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print-preview,device-management): bind print preview tools to printer model capabilities\n\nCloses #1289"
+  message: "fix(lucid): route print preview reconnect by printer model"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T08:51:03Z"
+  created_at: "2026-12-22T08:51:16Z"
