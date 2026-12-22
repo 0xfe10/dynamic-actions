@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0f75a694c54ef1cef323c7f25d8d169d2be122f8"
+  sha: "edd98e1f39576575026da47f7ab9ec2b5eb16fd7"
   ref_type: "branch"
-  ref_name: "fix/vega-navigation-2016"
-  run_id: 50960485355
+  ref_name: "main"
+  run_id: 50961012341
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): project authorized Vega destinations and preserve page hints"
+  message: "fix(aiagent): restore page agent assistance flow\n\nRestore Page Agent assistance across Vega and Mercury routes."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:09:39Z"
+  created_at: "2026-12-22T03:13:18Z"
