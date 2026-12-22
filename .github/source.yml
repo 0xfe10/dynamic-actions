@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a887d6992d6a17fcbac21f75efc168877d24ed41"
+  sha: "8ed62cd420bd735d30cfba2b9e4cc7b52dda8ef4"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51010002967
+  ref_name: "lxw3"
+  run_id: 51012551911
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): \u4f18\u5316\u64a4\u9500\u8bb0\u5f55\u63d0\u4ea4\u548c\u591a\u56fe\u7f16\u8f91\u4ea4\u4e92 (#1304)\n\n* 1 \u7f16\u8f91\u5668ui\u8c03\u6574\n\n* 1 \u63d0\u4ea4\u64cd\u4f5c\u8bb0\u5f55\u5361UI\u4fee\u590d\n2 \u8c03\u6574ui bug\n\n* 1 bug"
-  authors: ["chenanshun"]
+  message: "Merge remote-tracking branch 'origin/main' into fix/merge-pr-1298"
+  authors: ["0xfe10","chenanshun","jiangchengze"]
 dispatch:
-  created_at: "2026-12-22T08:24:05Z"
+  created_at: "2026-12-22T08:37:43Z"
