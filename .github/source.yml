@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "2fed680e7b47765cbb7100fc374631bcff51771e"
+  sha: "2ec431dad4c211943390c65b105baf00408b833e"
   ref_type: "branch"
-  ref_name: "feat/mercury-closure-1252"
-  run_id: 50984363981
+  ref_name: "feat/unified-home-tags"
+  run_id: 50988154414
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin merged closure client"
+  message: "chore(orion): pin unified home tags runtime"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T05:49:13Z"
+  created_at: "2026-12-22T06:13:43Z"
