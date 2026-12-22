@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "099a3575730caac0317a4be1eeb381438e7c0a65"
+  sha: "ae7d7c275bb536c439a81e3fae26799ba1d262c6"
   ref_type: "branch"
-  ref_name: "fix/zpt-22-lucid-full-bleed"
-  run_id: 50961244188
+  ref_name: "main"
+  run_id: 50961939285
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): preserve full-bleed photo preview"
+  message: "fix(lucid): preserve full-bleed photo preview (#1276)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:14:37Z"
+  created_at: "2026-12-22T03:19:16Z"
