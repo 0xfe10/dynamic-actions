@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "45943512f38332b9517bde5957ce567ab6494a08"
+  sha: "5823589dad074a2cf26a051a3f656f2b9fbc1ae2"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50962696932
+  run_id: 50963096877
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): keep tag dialog close and create actions separated (#1078)\n\nCloses #1070"
+  message: "fix(creative): show entitled categories for adopted platform text borders (#1075)\n\nCloses #1071"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:24:08Z"
+  created_at: "2026-12-22T03:26:42Z"
