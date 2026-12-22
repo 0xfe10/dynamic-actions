@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "979cb02fcb84def2ee69263dc667613a5a4feb67"
+  sha: "40b9f6c8e8f88dec65aef17339d4a22245997b9a"
   ref_type: "branch"
-  ref_name: "fix/studio-template-covers"
-  run_id: 50956628399
+  ref_name: "fix/vega-category-feedback"
+  run_id: 50956676866
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): show app-owned template covers in the studio workspace"
+  message: "fix(vega): explain empty and failed category lists during asset creation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T02:44:10Z"
+  created_at: "2026-12-22T02:44:32Z"
