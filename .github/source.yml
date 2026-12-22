@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "47809562cc357137baa971ad3110c79e38188b36"
+  sha: "be6668e333c50fe7030129a915348d7dc01eeeb3"
   ref_type: "branch"
-  ref_name: "fix/draft-adoption-limit-1074"
-  run_id: 50973694120
+  ref_name: "main"
+  run_id: 50977175660
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print-library): verify new drafts save after adoption"
+  message: "fix(print-library): verify new drafts save after adoption (#1281)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T04:38:09Z"
+  created_at: "2026-12-22T05:01:56Z"
