@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8ed62cd420bd735d30cfba2b9e4cc7b52dda8ef4"
+  sha: "25167ad936777a9335625ebaaa577755ee8a4fc4"
   ref_type: "branch"
-  ref_name: "lxw3"
-  run_id: 51012551911
+  ref_name: "feat/orion-1289-preview-capabilities"
+  run_id: 51013447002
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into fix/merge-pr-1298"
-  authors: ["0xfe10","chenanshun","jiangchengze"]
+  message: "test(print-preview): update capability-gated fixtures"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T08:37:43Z"
+  created_at: "2026-12-22T08:42:25Z"
