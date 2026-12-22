@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bfb9c81a6be1d28e22c52ed773d28fcd732ae07a"
+  sha: "e0b3fd9c9152a0c6392a2914fc018348090e8192"
   ref_type: "branch"
-  ref_name: "lxw3"
-  run_id: 51016553985
+  ref_name: "feat/print-preview-mirror"
+  run_id: 51018259845
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into fix/merge-pr-1298"
+  message: "Merge remote-tracking branch 'origin/main' into feat/print-preview-mirror"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T08:59:16Z"
+  created_at: "2026-12-22T09:07:54Z"
