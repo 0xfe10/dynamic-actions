@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3c24cbce7d903c5bbd9ec7d5ba24c83dac62744c"
+  sha: "6439978840b8d9b9ff338a419bf42af39c9b9d71"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1094-font-region-groups"
-  run_id: 51124145416
+  ref_name: "main"
+  run_id: 51127868646
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): translate font region groups in Traditional Chinese"
+  message: "feat(vega): add Browser Page Agent mode and auto-navigation (#1104)\n\n* feat(vega): add browser page agent mode and navigation\n\n* fix(vega): wire composer mode into page agent behavior\n\n* style(vega): format page agent e2e spec\n\n* test(vega): cover sandbox mode in canonical send"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T17:32:53Z"
+  created_at: "2026-12-22T17:49:55Z"
