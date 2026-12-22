@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e0b3fd9c9152a0c6392a2914fc018348090e8192"
+  sha: "0f9b613cd6b12ee3495f927099787b63800e14f7"
   ref_type: "branch"
-  ref_name: "feat/print-preview-mirror"
-  run_id: 51018259845
+  ref_name: "fix/orion-1308-fallback-banner"
+  run_id: 51019886575
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into feat/print-preview-mirror"
+  message: "fix(lucid): sample fallback home hero banner"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T09:07:54Z"
+  created_at: "2026-12-22T09:16:11Z"
