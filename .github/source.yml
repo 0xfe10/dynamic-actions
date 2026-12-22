@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "be6668e333c50fe7030129a915348d7dc01eeeb3"
+  sha: "a080fc8bed7de55b4140a65cae5f83b04c9b2355"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50977175660
+  ref_name: "feat/orion-1252-account-closure"
+  run_id: 50977272709
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print-library): verify new drafts save after adoption (#1281)"
+  message: "test(account): update closure verification fixtures"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T05:01:56Z"
+  created_at: "2026-12-22T05:02:30Z"
