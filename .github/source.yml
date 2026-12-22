@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0b04d85f8b85b155c10b920410966c677fefbeee"
+  sha: "47610fb3de422681ea96ba95bfa8520fdb6a13c6"
   ref_type: "branch"
   ref_name: "feat/mercury-closure-1252"
-  run_id: 50998139890
+  run_id: 50998458021
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "merge: sync cosmos main before final staging"
+  message: "chore(orion): sync submodule with cosmos main"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T07:15:07Z"
+  created_at: "2026-12-22T07:17:11Z"
