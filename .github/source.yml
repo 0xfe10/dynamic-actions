@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f7f5f8e9f39794d6060584c4ed66af61562794b0"
+  sha: "c1026948aea48e8ed5b1ea5feeb6562dc1f337ee"
   ref_type: "branch"
-  ref_name: "feat/orion-1245-set-password"
-  run_id: 51005172972
+  ref_name: "codex/printer-details-by-protocol"
+  run_id: 51005602537
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(auth): offer password setup after new account sign-in"
-  authors: ["0xfe10"]
+  message: "fix(lucid): align printer maintenance and auto-off choices by protocol\n\nRestrict cleaning to RGB and ejection to RGB and SUBLIMATION when available. Hide sublimation ribbon levels and offer 15/30/60 minutes for both live and saved printers. Remove the unused firmware suffix translations after #1296."
+  authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-22T07:56:39Z"
+  created_at: "2026-12-22T07:59:20Z"
