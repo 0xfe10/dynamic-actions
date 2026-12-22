@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fd368365a342efbcb734981c144fd31e900d8ecd"
+  sha: "c2ca37a2d1687b3a74fbb21565e67eeb5e24a601"
   ref_type: "branch"
-  ref_name: "fix/zpt-3-filter-scroll"
-  run_id: 50960096547
+  ref_name: "fix/printer-presence-1260"
+  run_id: 50960949797
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template_editor_web): mount the filter scrollbar before controller attachment"
+  message: "fix(printers): persist manual disconnect and detect lost printers promptly"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:07:31Z"
+  created_at: "2026-12-22T03:12:46Z"
