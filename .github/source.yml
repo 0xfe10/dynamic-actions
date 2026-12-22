@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f392cd93b980085492f04bb72e04bceb5cd882fe"
+  sha: "34ab2dc3ae06d654297ffbed4b3ea7c80d135da7"
   ref_type: "branch"
-  ref_name: "lxw2"
-  run_id: 50946072866
+  ref_name: "fix/print-keep-alive"
+  run_id: 50953345778
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u6ce8\u9500 \u8c03\u6574"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(print): keep screen awake during active jobs"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T01:36:09Z"
+  created_at: "2026-12-22T02:22:56Z"
