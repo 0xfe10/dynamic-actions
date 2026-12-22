@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "dd8b1d3eef1f2150c3e92b9fac47c6c05b126c2f"
+  sha: "000b1ce1014c6ff911e7e4d05e36d850c65a6711"
   ref_type: "branch"
-  ref_name: "feat/unified-home-tags"
-  run_id: 50970883853
+  ref_name: "fix/email-otp-1074"
+  run_id: 50977290125
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(api): refresh home tags contracts"
+  message: "fix(orion): pin corrected draft adoption test for staging"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T04:19:03Z"
+  created_at: "2026-12-22T05:02:54Z"
