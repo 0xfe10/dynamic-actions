@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b90dd64f80900f4b9c50d5e94f7b03f1c0dfaed8"
+  sha: "eaa2873c1f55b18224771322d6a7e4a051e91dd2"
   ref_type: "branch"
-  ref_name: "fix/orion-1305-print-reconnect"
-  run_id: 51015084726
+  ref_name: "main"
+  run_id: 51016016576
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): route print preview reconnect by printer model"
+  message: "fix(editor): clear failed image initialization and test collage collapse (#1306)\n\nClear the shared initialization future even when invalid image data fails before the first await. Update the multi-photo tests for the Collapse control introduced in #1304."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T08:51:16Z"
+  created_at: "2026-12-22T08:56:05Z"
