@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "808833e9c087a778f8d092eee4a2b01554f271c5"
+  sha: "bf72a4b2f1ca1e5cc748f414b056fad36bd06da1"
   ref_type: "branch"
-  ref_name: "fix/page-agent-unavailable"
-  run_id: 50959027210
+  ref_name: "main"
+  run_id: 50959273894
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): restore page agent assistance flow"
+  message: "fix(vega): preserve subpage hints when starting dock conversations (#1073)\n\nRead the active route from the shared chat session router. Only replace the page hint for canonical conversation creation on platform overview. Cover both entry points in app-level regression tests."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:00:12Z"
+  created_at: "2026-12-22T03:02:17Z"
