@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "faa5398aa7d733a51b9e4f63a664fc39e09c3951"
+  sha: "2d72f786b5d47d7324d8a9fccc76bac7bef96833"
   ref_type: "branch"
-  ref_name: "lxw2"
-  run_id: 50985724976
+  ref_name: "feat/orion-1265-home-tags"
+  run_id: 50986497989
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "AR bug"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(home): restore unified menu regressions"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T05:58:14Z"
+  created_at: "2026-12-22T06:03:09Z"
