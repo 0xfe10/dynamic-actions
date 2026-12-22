@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "70676060a18f8ba5e2ad71031d1934f86c5f9b1c"
+  sha: "051e6d15a654580fc9257060c7eb98527a0d9fb6"
   ref_type: "branch"
   ref_name: "feat/mercury-closure-1252"
-  run_id: 51004279312
+  run_id: 51006784901
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(platform-api): regenerate client after home tags contract"
+  message: "fix(vega): satisfy required home item tags"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T07:51:20Z"
+  created_at: "2026-12-22T08:06:01Z"
