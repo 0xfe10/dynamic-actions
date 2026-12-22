@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "987bccb645c58e55dc1414cfa053090e8d8e221a"
+  sha: "90d2209e189ac09bfb874fb6d46c51d633a8f1f6"
   ref_type: "branch"
-  ref_name: "codex/shared-loading-hud-and-photo-replacement"
-  run_id: 51039470130
+  ref_name: "main"
+  run_id: 51040048457
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(rigel): refresh fixture digest and reveal editor tools"
+  message: "fix(lucid): disable disconnected Print and route reconnect by printer model (#1307)\n\nCloses #1305"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T10:55:46Z"
+  created_at: "2026-12-22T10:58:46Z"
