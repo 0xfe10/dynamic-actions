@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "7ef3b3eff74c55b0fda4848d6e2f42d343148cbd"
+  sha: "cb2ff2f65a5b8cfce7cbaa1ed3ae0b9ee7f5c23a"
   ref_type: "branch"
   ref_name: "feat/cosmos-1094-font-region-groups"
-  run_id: 51148180425
-  run_attempt: 2
+  run_id: 51157768802
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creativecatalog): preserve missing legacy font references"
+  message: "chore(platformfonts): merge latest main"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T19:39:50Z"
+  created_at: "2026-12-22T20:09:18Z"
