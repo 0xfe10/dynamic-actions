@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "b8b2dca00a6d36b4bd5b1e2870774a51910b3882"
+  sha: "7a7bcf2960e9bb2fada210388dfa96517279a8a1"
   ref_type: "branch"
-  ref_name: "fix/orion-1310-offline-details"
-  run_id: 51022212372
+  ref_name: "fix/orion-1305-print-reconnect"
+  run_id: 51024141985
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): mark offline printer tile disconnected"
+  message: "test(lucid): cover print preview reconnect return"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T09:27:53Z"
+  created_at: "2026-12-22T09:37:51Z"
