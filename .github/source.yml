@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "90d2209e189ac09bfb874fb6d46c51d633a8f1f6"
+  sha: "2dd99771e59bd0df80bc92d32fe8e2a7ac723dd7"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51040048457
+  run_id: 51040706532
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): disable disconnected Print and route reconnect by printer model (#1307)\n\nCloses #1305"
+  message: "fix(device-management): detect powered-off printers faster\n\nCloses #1317"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T10:58:46Z"
+  created_at: "2026-12-22T11:02:13Z"
