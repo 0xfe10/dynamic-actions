@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f9e8272c2a08970073de23ae91ec5dba971b07b6"
+  sha: "a806d9552a0f76fdd33907b9ce6cd84a02ddfcbe"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51008010213
+  run_id: 51008876777
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): adapt Home status icons to banner luminance (#1300)\n\nCloses #1297"
+  message: "feat(auth): offer password setup after new account sign-in (#1301)\n\nCloses #1245"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T08:12:55Z"
+  created_at: "2026-12-22T08:17:53Z"
