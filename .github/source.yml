@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "2926d5af036f9b9b54f89e0df4f770ef4f19740e"
+  sha: "1fffe5be673c8148116c32cd20ac2d1793f1ea1e"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1094-font-region-groups"
-  run_id: 51167934740
+  ref_name: "main"
+  run_id: 51177601291
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creativecatalog): support legacy font schemas"
+  message: "feat(platformfonts): add dynamic region group targeting for fonts (#1103)\n\n* feat(platformfonts): target fonts by region groups\n\n* fix(platformfonts): correct region group scans and validation\n\n* fix(platformfonts): validate font region groups on create\n\n* fix(platformfonts): enforce effective font coverage and group dependencies\n\n* fix(vega): translate font region groups in Traditional Chinese\n\n* fix(creativecatalog): preserve missing legacy font references\n\n* chore(platformfonts): align orion gitlink with main\n\n* fix(creativecatalog): support legacy font schemas"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T20:57:56Z"
+  created_at: "2026-12-22T21:44:04Z"
