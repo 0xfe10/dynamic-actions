@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d7e281c8b51fd2e6a78102d4f0f15c3171c67e89"
+  sha: "c9680c78b7f6744ab61cd051ea9852a26ba2b08a"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1094-font-region-groups"
-  run_id: 51117570252
+  ref_name: "feat/cosmos-1100-page-agent"
+  run_id: 51117551246
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(platformfonts): validate font region groups on create"
+  message: "style(vega): format page agent e2e spec"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T17:03:24Z"
+  created_at: "2026-12-22T17:03:29Z"
