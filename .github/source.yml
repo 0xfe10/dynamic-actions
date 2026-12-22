@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e9994ea8970d8420f75e4146229a7e3e3d790c37"
+  sha: "f9adcf8f3e04770e19c32a6ff56bda2eea6900fb"
   ref_type: "branch"
-  ref_name: "fix/orion-1317-fast-offline"
-  run_id: 51037129514
+  ref_name: "fix/orion-1305-print-reconnect"
+  run_id: 51038195461
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device-management): detect powered-off printers faster"
+  message: "test(lucid): avoid settling the active printer scan during preview reconnect"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T10:43:36Z"
+  created_at: "2026-12-22T10:49:04Z"
