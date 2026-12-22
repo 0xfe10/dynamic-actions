@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "202d9f6fbef449ba3183c2bad3a011578e2684e6"
+  sha: "c1ea2cd10841b3d9685071c2f1e8f658407d118d"
   ref_type: "branch"
-  ref_name: "lxw3"
-  run_id: 51001928587
+  ref_name: "fix/lucid-closure-theme-assets"
+  run_id: 51002931861
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "AR bug  2\n\u5bc6\u7801\u767b\u5f55 \u5206\u4e3a \u624b\u673a\u53f7\u5bc6\u7801\u767b\u5f55\u548c\u90ae\u7bb1\u5bc6\u7801\u767b\u5f55"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(rigel): bundle LUCID account closure icons\n\nFollow up on prtmax/orion#1286 by registering all five account assets and their matching source hashes for builds using Git-bundled themes."
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T07:37:22Z"
+  created_at: "2026-12-22T07:43:19Z"
