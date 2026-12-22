@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dd4cffba555878de284d0dad25ac0ed075f2cd85"
+  sha: "b1e44694fe19b3f24ed31e47450ba878b080f13f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51041991923
+  ref_name: "fix/orion-1320-pii-masking"
+  run_id: 51068274742
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): \u7edf\u4e00\u52a0\u8f7d\u5f39\u7a97\u5e76\u4f18\u5316\u6362\u56fe\u4ea4\u4e92 (#1315)\n\n* 1 bug\n\n* test(rigel): reveal editor rotate control before tapping\n\n* test(rigel): refresh fixture digest and reveal editor tools\n\n---------\n\nCo-authored-by: 0xfe10 <0xfe10@proton.me>"
-  authors: ["chenanshun"]
+  message: "test(lucid): remove redundant import blocking Foundation analysis"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T11:08:42Z"
+  created_at: "2026-12-22T13:22:32Z"
