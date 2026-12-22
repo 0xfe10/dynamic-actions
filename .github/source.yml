@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "93d8463ef927f77a2ad1a6ac982f7f0135360ad6"
+  sha: "a6d53278b5ce0d64d8eaf89f2178df957b4122b1"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50987951233
+  ref_name: "fix/merge-pr-1285"
+  run_id: 50989197370
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(home): unify runtime Home tags (#1282)\n\n* feat(home): unify runtime menu tags\n\n* fix(home): restore unified menu regressions"
+  message: "fix(orion): reconcile lxw2 with main"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T06:12:23Z"
+  created_at: "2026-12-22T06:20:13Z"
