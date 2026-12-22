@@ -393,7 +393,7 @@ jobs:
           sbom: false
           labels: ${{ steps.checkout.outputs.oci_labels }}
           build-args: |
-            MERCURY_UPSTREAM=https://mercury.iprtapp.com
+            MERCURY_UPSTREAM=https://mercury.cosmos.iprtapp.com
           tags: |
             ${{ env.DOCKER_REGISTRY }}/${{ env.SOURCE_REPO }}/cosmos-vega:${{ env.SOURCE_TAG }}
             ${{ env.DOCKER_REGISTRY }}/${{ env.SOURCE_REPO }}/cosmos-vega:sha-${{ env.SHORT_SHA }}
