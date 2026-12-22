@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "94b4c8ce518e8f842119e6124dbe69c249149c61"
+  sha: "21a615c5f6cad6cda8a0363af8a7bffa389bf58b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51020079446
+  run_id: 51021041659
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "AR bug  2 (#1298)\n\n\u5bc6\u7801\u767b\u5f55 \u5206\u4e3a \u624b\u673a\u53f7\u5bc6\u7801\u767b\u5f55\u548c\u90ae\u7bb1\u5bc6\u7801\u767b\u5f55\n\nCo-authored-by: 0xfe10 <0xfe10@proton.me>"
-  authors: ["ShuangZiMoYin"]
+  message: "feat(print-preview): add mirror tool for H20 printers (#1309)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T09:17:02Z"
+  created_at: "2026-12-22T09:21:53Z"
