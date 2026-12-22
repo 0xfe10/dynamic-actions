@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9b821d2319010b9ce72f51162c8c9bb1e9e0ac54"
+  sha: "fd368365a342efbcb734981c144fd31e900d8ecd"
   ref_type: "branch"
-  ref_name: "fix/android12-location-discovery"
-  run_id: 50959569697
+  ref_name: "fix/zpt-3-filter-scroll"
+  run_id: 50960096547
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): integrate current SSID lookup with Android access checks"
+  message: "fix(template_editor_web): mount the filter scrollbar before controller attachment"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:03:47Z"
+  created_at: "2026-12-22T03:07:31Z"
