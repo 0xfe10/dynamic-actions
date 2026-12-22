@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "7246e97c7218944fc256b01775434edac0a95da6"
+  sha: "e451e20861ccb1cc011183bc6665188857da4e0f"
   ref_type: "branch"
-  ref_name: "fix/email-otp-1074"
-  run_id: 50957464165
+  ref_name: "feat/unified-home-tags"
+  run_id: 50958069050
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): register new email OTP users when signup is enabled"
+  message: "feat(home): replace tiers with free-form tags"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T02:49:39Z"
+  created_at: "2026-12-22T02:53:40Z"
