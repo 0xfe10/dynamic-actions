@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cb1c26b9e98d4304819c3bbca2e18240dbe7a0c4"
+  sha: "296609a87bac42e5839969bd7ae971a1edc089cf"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50971933852
+  run_id: 50973390114
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): separate crop and white border controls (#1279)"
+  message: "fix(jigsaw): restore graffiti double-line strokes on web\n\nFix minified Flutter Web graffiti decoding by resolving StrokeCap values through stable enum names."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T04:26:10Z"
+  created_at: "2026-12-22T04:36:22Z"
