@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a17882385f9aaee15568d7718c63f4b5ca8ca6a8"
+  sha: "2a4a81c5b1b0d7be8dd29f829d438cf0a11dad38"
   ref_type: "branch"
   ref_name: "fix/cosmos-1093-effective-app-regions"
-  run_id: 51078348008
+  run_id: 51081041494
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into fix/cosmos-1093-effective-app-regions"
+  message: "fix(mercury): preserve icon integrity checks before migration 222"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T14:10:29Z"
+  created_at: "2026-12-22T14:22:31Z"
