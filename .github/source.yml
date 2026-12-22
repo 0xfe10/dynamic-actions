@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "2f899eaac963ec2c76e471d768249a2b4ef6092a"
+  sha: "5e2261c4bc34ec3cf02ab02484eaa3af43c41123"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1094-font-region-groups"
-  run_id: 51111278309
+  ref_name: "feat/cosmos-1100-page-agent"
+  run_id: 51112033443
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(platformfonts): target fonts by region groups"
+  message: "feat(vega): add browser page agent mode and navigation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T16:35:18Z"
+  created_at: "2026-12-22T16:38:37Z"
