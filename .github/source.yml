@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8d563e057b4eea2dc456bc076afcd3840c3662e6"
+  sha: "6dc1940932c9340f2a62bab6bb49db40d4d47848"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50956715012
+  ref_name: "fix/vega-tag-dialog-overlap"
+  run_id: 50957057806
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): allow Mercury platform owners to access NativeForms (#1068)"
+  message: "fix(vega): keep tag dialog close and create actions separated"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T02:44:50Z"
+  created_at: "2026-12-22T02:47:02Z"
