@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "21a615c5f6cad6cda8a0363af8a7bffa389bf58b"
+  sha: "be1b339583543c64fe48f94f7f2f386011452e7a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51021041659
+  ref_name: "fix/orion-1305-print-reconnect"
+  run_id: 51021057568
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(print-preview): add mirror tool for H20 printers (#1309)"
+  message: "merge(main): reconcile print preview capability gating"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T09:21:53Z"
+  created_at: "2026-12-22T09:22:09Z"
