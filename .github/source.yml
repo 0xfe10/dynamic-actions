@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "9e395710ed2e1e939a0706171e7e8eff89ac6169"
+  sha: "d7b1340eb1965a258a39131590a3d957ccc3839d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50958638784
+  ref_name: "feat/rgb-jpeg-fallback"
+  run_id: 51000538816
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rgb): rotate frames before arc compensation\n\nFixes #177."
+  message: "feat(rgb): support injectable JPEG encoding and 4:2:0 budget fallback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T02:57:24Z"
+  created_at: "2026-12-22T07:29:11Z"
