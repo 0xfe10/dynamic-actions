@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "416d6a6ecedc72083880647d9e6c4e9d91a54aa7"
+  sha: "eaab36c909fe4756ae8720e4a752e50d5b4d15f5"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1098-background-domain"
-  run_id: 51106045949
+  ref_name: "fix/cosmos-1095-vega-region-groups"
+  run_id: 51106395617
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(creativecatalog): merge main and regenerate the runtime contract"
+  message: "fix(vega): align region group targeting"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T16:12:38Z"
+  created_at: "2026-12-22T16:14:12Z"
