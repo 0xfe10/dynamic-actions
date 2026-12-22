@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fa244b9c89b5788e1dbeaff588ad0dbafa5f8556"
+  sha: "f7e1b62a39b3844cd73341a123a54c1e91477888"
   ref_type: "branch"
-  ref_name: "fix/cosmos-1092-region-groups"
-  run_id: 51074841784
+  ref_name: "main"
+  run_id: 51074919862
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creativecatalog): enforce effective region targets for template dependencies\n\nResolve template, resource and category coverage from static keys and dynamic groups. Validate app selections and allow app-only keys by removing the two platform-only region constraints. Normalize draft group IDs and check home feed group ownership."
+  message: "feat(vega): add platform and app calling codes pages and catalog-backed SMS route picker (#1089)\n\n* feat(vega): add platform and app calling codes pages and catalog-backed SMS route picker\n\n* fix(ci): allow twenty minutes for Mercury integration packages"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T13:53:54Z"
+  created_at: "2026-12-22T13:54:15Z"
