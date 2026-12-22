@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "601ed7f5634f40faed620639e4e4dab43f30a94f"
+  sha: "904d65a7c358921fc1102e5f4f2b348553c43e6a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50962000439
+  ref_name: "fix/vega-navigation-2016"
+  run_id: 50962037820
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): explain empty and failed category lists during asset creation\n\nCloses #1069"
+  message: "chore(aiagent): merge main and preserve verified browser paths"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T03:19:29Z"
+  created_at: "2026-12-22T03:19:42Z"
