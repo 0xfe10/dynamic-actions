@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3e2a02abb51c2abc94b9c3ebe355d21cf0f93119"
+  sha: "431991c2e294fe0ad2a80788e2bbfaa33a58fd54"
   ref_type: "branch"
-  ref_name: "fix/cosmos-1092-region-groups"
-  run_id: 51077173730
+  ref_name: "feat/cosmos-1090-auth-calling-code"
+  run_id: 51078192528
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creativecatalog): enforce effective region targets for template dependencies\n\nResolve template, resource and category coverage from static keys and dynamic groups. Validate app selections and allow app-only keys by removing the two platform-only region constraints. Normalize draft group IDs and check home feed group ownership."
+  message: "Merge remote-tracking branch 'origin/main' into feat/cosmos-1090-auth-calling-code"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T14:05:01Z"
+  created_at: "2026-12-22T14:09:51Z"
