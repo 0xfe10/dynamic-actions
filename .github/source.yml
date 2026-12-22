@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f4c59202f6bab409446dd094b2ed6d903995ec4f"
+  sha: "3948c1d0b720b2ed10b76d6547afed0ece208392"
   ref_type: "branch"
-  ref_name: "feat/wifi-printer-details-1293"
-  run_id: 50997491175
+  ref_name: "main"
+  run_id: 50997556735
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(lucid): delete and reconfigure saved Wi-Fi printers from details"
+  message: "fix(orion): reconcile lxw2 with main\n\nReconcile lxw2 with the latest main changes, preserving printer disconnect persistence, separate crop and white-border controls, account-closure identity verification, unified Home tags, and AR print preview behavior."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T07:11:07Z"
+  created_at: "2026-12-22T07:11:47Z"
