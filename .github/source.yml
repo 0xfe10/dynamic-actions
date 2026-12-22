@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "207a6952383db6a25ddd784cf164962c637b0f93"
+  sha: "1ff068737ff98bb7f09865d9badc33d8cae8a484"
   ref_type: "branch"
   ref_name: "fix/orion-1321-calling-code"
-  run_id: 51090109352
+  run_id: 51091315210
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(auth): cover calling codes in Mellow login"
+  message: "test(auth): cover Lucid calling codes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T15:03:15Z"
+  created_at: "2026-12-22T15:08:17Z"
