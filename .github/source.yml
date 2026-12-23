@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c6f56fbffd012f8d4b517f3c8703c1c7db2e78b8"
+  sha: "a442ee59e459e3b5376e1ba8eb93bae3d327a454"
   ref_type: "branch"
-  ref_name: "codex/print-network-ios-presence"
-  run_id: 51308466975
+  ref_name: "lxw6"
+  run_id: 51308724773
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): check printer availability before entering ID photos from Home"
-  authors: ["jiangchengze"]
+  message: "fix(lucid): preserve bottom safe areas on pinned pages"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T10:23:03Z"
+  created_at: "2026-12-23T10:24:36Z"
