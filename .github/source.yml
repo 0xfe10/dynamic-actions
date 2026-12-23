@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "488e32aa754dabec4ee97b4247da007d2f2dee67"
+  sha: "8e09fb97f01ab2902d5eb30211ff9f5ce84f4740"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1116-account-security"
-  run_id: 51329930703
+  ref_name: "fix/fix-cosmos-page-agent-sync"
+  run_id: 51331242930
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin runtime account security support"
+  message: "fix(vega): retry rejected conversation sends while the sandbox is busy"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T12:16:38Z"
+  created_at: "2026-12-23T12:23:18Z"
