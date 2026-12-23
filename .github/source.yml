@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0bbb28e9f45918434b0ede329bffb3b0dd038ffe"
-  ref_type: "tag"
-  ref_name: "v0.0.1"
-  run_id: 51233192594
+  sha: "c8e7da6e3b09033cc3dee38c175918890b3187ac"
+  ref_type: "branch"
+  ref_name: "fix/pg17-not-null-migrations"
+  run_id: 51236405915
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aiagent): accept and validate chat mode on message requests (#1106)\n\nAccept the optional Vega chat mode while keeping strict input validation and the downstream relay unchanged."
+  message: "fix(mercury): guard not-null migration renames for PostgreSQL 17"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T02:59:12Z"
+  created_at: "2026-12-23T03:19:19Z"
