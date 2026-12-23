@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "5b8b55c538f22cb06986c01f15343e8cfcb614f8"
+  sha: "93e74967a13d095629104be07d3631d39414445b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51001912988
+  run_id: 51302415857
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rgb): support injectable JPEG encoding and 4:2:0 budget fallback (#181)\n\nCloses #180"
-  authors: ["0xfe10"]
+  message: "fix(sublimation): honor low battery warnings with zero charge and during paper pickup"
+  authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-22T07:37:16Z"
+  created_at: "2026-12-23T09:52:44Z"
