@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "7ea0df41584d0d6e587c8ef1796575d0fa8fe3ad"
+  sha: "e6574231db9154d44dad886d0ce6cad0ace694fd"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51337161783
+  run_id: 51337448401
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): recover conversation sends when the sandbox is busy (#1120)\n\nRetry canonical sends explicitly rejected by the sandbox lock before stream acceptance. Preserve the draft and show localized guidance when contention persists."
+  message: "feat(mercury): verify bound contacts and support authenticated OTP password reset (#1118)\n\nCloses #1116"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T12:54:17Z"
+  created_at: "2026-12-23T12:55:49Z"
