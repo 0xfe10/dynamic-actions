@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d7a2f054c12a91592bfbea73e32c7eac8d3a53b1"
+  sha: "9b20f5eb4015e9f0c483d51735e0032d14a2a117"
   ref_type: "branch"
-  ref_name: "codex/printer-presence-and-photo-preview"
-  run_id: 51268486501
+  ref_name: "chenas"
+  run_id: 51268615702
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(rigel): verify Lucid discovery fallback before photo selection"
+  message: "fix(editor): keep one replace action per photo mode and preserve host restrictions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T06:43:01Z"
+  created_at: "2026-12-23T06:43:36Z"
