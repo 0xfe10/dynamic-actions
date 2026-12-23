@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3461a7e0383a19d262d5945bab506bda9153b01a"
+  sha: "f565615234c459f0ff4faaa414609228ed8166a8"
   ref_type: "branch"
-  ref_name: "feat/orion-1337-user-owned"
-  run_id: 51276929087
+  ref_name: "feat/orion-1331-ar-cover"
+  run_id: 51278372255
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(editor): verify Home and draft photos across template switches and history"
-  authors: ["0xfe10","ShuangZiMoYin","chenanshun","jiangchengze"]
+  message: "feat(ar-photo): display runtime demo covers without interrupting playback"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T07:32:41Z"
+  created_at: "2026-12-23T07:41:14Z"
