@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "389905616ecc80000b68735dc3e6baa1a401798a"
+  sha: "6aa8634437a5d9104bfcdc53c45847a1e739aca2"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1121-client-eligibility"
-  run_id: 51393465298
+  ref_name: "main"
+  run_id: 51400392111
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin runtime capability gating support"
+  message: "feat(mercury,vega): gate shell entries and login providers by platform and version (#1122)\n\nCloses #1121"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T17:23:20Z"
+  created_at: "2026-12-23T17:57:04Z"
