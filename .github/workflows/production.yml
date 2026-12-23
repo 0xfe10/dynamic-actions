@@ -24,7 +24,7 @@ jobs:
         include:
           - package: spectra-cli
             binary: spectra-cli
-            args: --release --package spectra-cli --features=proxy-legacy
+            args: --release --package spectra-cli
           - package: kerria-cli
             binary: kerria-cli
             args: --release --package kerria-cli --features=education-compat-api
