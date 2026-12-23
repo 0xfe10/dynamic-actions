@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "ccf9b9971c01f8ac6fd3981c1deefffb6acdbc5e"
-  ref_type: "tag"
-  ref_name: "v0.0.2"
-  run_id: 51241974401
+  sha: "768565af8b137b3b8624b686d9c7c51f24759d9f"
+  ref_type: "branch"
+  ref_name: "perf/cosmos-1110-creative-search"
+  run_id: 51261252971
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): guard not-null migration renames for PostgreSQL 17 (#1107)"
+  message: "perf(creativecatalog): index multilingual search within region-visible paths"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T03:54:54Z"
+  created_at: "2026-12-23T05:59:24Z"
