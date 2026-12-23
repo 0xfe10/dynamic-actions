@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "0d670f7ddec224dd0da23c23d9ca67c47f7f95d3"
+  sha: "389905616ecc80000b68735dc3e6baa1a401798a"
   ref_type: "branch"
   ref_name: "feat/cosmos-1121-client-eligibility"
-  run_id: 51386549432
+  run_id: 51393465298
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(mercury): require client headers in the regional shell cache assertion"
+  message: "chore(orion): pin runtime capability gating support"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T16:50:38Z"
+  created_at: "2026-12-23T17:23:20Z"
