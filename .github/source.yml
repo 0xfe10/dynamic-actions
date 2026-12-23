@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f6e65a9ed1709f3e411b77105e6429a2d56ce674"
+  sha: "88843ffc5ca6002d3a6bb1de572ff80d913e7eb5"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1111-ar-presets"
-  run_id: 51282204071
+  ref_name: "main"
+  run_id: 51285952025
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin runtime AR photo cover support"
+  message: "feat(mercury): enhance app user management APIs (#1114)\n\nAdd searchable, paginated app users, masked contacts, security summaries, closure history and audited session revocation. Update the platform API client and Vega consumers.\n\nCloses #1108"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T08:03:34Z"
+  created_at: "2026-12-23T08:24:09Z"
