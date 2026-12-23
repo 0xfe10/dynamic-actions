@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d0baa08cadf2b6f89dfc3baf2d60aa719976bdba"
+  sha: "edb4843b6eb518e609b5f686c1eddbce54620042"
   ref_type: "branch"
   ref_name: "fix/fix-orion-1341-banner-scope"
-  run_id: 51285701517
+  run_id: 51287261394
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-platform): mount BannerScope whenever HOME is assembled"
+  message: "fix(rigel): verify Breeze home banners with and without a standalone presentation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T08:22:52Z"
+  created_at: "2026-12-23T08:31:23Z"
