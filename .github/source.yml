@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "6f5832af2f0b3f5f06f63195d54cea921d9c62be"
+  sha: "5e8784072e9ca6a88f2286fe6e642db4c7408737"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51330098604
+  ref_name: "fix/orion-1347-calling-code"
+  run_id: 51369725210
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): preserve cut preview seams and support tiled stitch exports (#1349)\n\nPreserve image content at tile boundaries and retain offline paper sizing. Support horizontal and vertical photo strips, draft restoration and tiled export while keeping stitch controls hidden by default."
-  authors: ["chenanshun"]
+  message: "fix(auth): initialize phone calling codes from the resolved user region"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T12:17:27Z"
+  created_at: "2026-12-23T15:32:14Z"
