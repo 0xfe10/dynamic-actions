@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "650ca37b1b997a003650dd3aa25ad9df8a53b1fd"
+  sha: "6f873af3af3cf9ef1b690147833af43ed692fd78"
   ref_type: "branch"
-  ref_name: "feat/orion-1337-user-owned"
-  run_id: 51275698302
+  ref_name: "main"
+  run_id: 51276298315
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): capture photo ownership with each document edit"
-  authors: ["0xfe10"]
+  message: "fix(editor): restore the single-photo replace button and dedicated label (#1335)\n\nKeep replacement above the toolbar for single photos and in the toolbar for collages. Respect host restrictions, preload the web artwork, and keep reset on the photo controls."
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-23T07:25:31Z"
+  created_at: "2026-12-23T07:29:19Z"
