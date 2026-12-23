@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8a289495b19abd0cf5e751f3535868e9c6c74b89"
+  sha: "782d00a3b61743bc97268580d5c1acd5366ba7b2"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51302738093
+  run_id: 51307995325
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega): upgrade App Studio user management and account closures (ZPT-76) (#1117)"
+  message: "feat(arphoto,vega): distribute platform presets and support app link overrides (#1115)\n\nCloses #1111"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T09:53:19Z"
+  created_at: "2026-12-23T10:20:39Z"
