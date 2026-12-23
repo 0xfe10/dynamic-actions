@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d4c195508c97eba7669ce73eb4431ce4272d9eaf"
+  sha: "c6b23b3a59573be0714b80367584d6cfc2136fe5"
   ref_type: "branch"
-  ref_name: "fix/fix-orion-1330-recent-search"
-  run_id: 51261749922
+  ref_name: "chenas"
+  run_id: 51263767184
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): align recent template search matching"
-  authors: ["0xfe10"]
+  message: "Merge remote-tracking branch 'origin/chenas' into chenas"
+  authors: ["0xfe10","ShuangZiMoYin","chenanshun"]
 dispatch:
-  created_at: "2026-12-23T06:02:30Z"
+  created_at: "2026-12-23T06:14:31Z"
