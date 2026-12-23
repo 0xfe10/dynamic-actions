@@ -3,15 +3,15 @@ source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
   sha: "b98c97924b8bdf1a65f4f08f0b1abeb4a284c80b"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 51331891248
+  ref_type: "tag"
+  ref_name: "v0.0.162"
+  run_id: 51335439932
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(rubus): restore C-end vs admin auth boundaries and decouple registry (#224)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T12:27:05Z"
+  created_at: "2026-12-23T12:45:11Z"
