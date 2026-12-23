@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "768565af8b137b3b8624b686d9c7c51f24759d9f"
+  sha: "c87f65c4ec1bfc0c9191416c56ab3dbd9164d726"
   ref_type: "branch"
-  ref_name: "perf/cosmos-1110-creative-search"
-  run_id: 51261252971
+  ref_name: "fix/vega-agent-unavailable"
+  run_id: 51261705921
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "perf(creativecatalog): index multilingual search within region-visible paths"
+  message: "fix(vega): show an empty chat state for unconfigured agent gateways"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T05:59:24Z"
+  created_at: "2026-12-23T06:02:08Z"
