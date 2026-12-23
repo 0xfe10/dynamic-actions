@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "c8e7da6e3b09033cc3dee38c175918890b3187ac"
+  sha: "ccf9b9971c01f8ac6fd3981c1deefffb6acdbc5e"
   ref_type: "branch"
-  ref_name: "fix/pg17-not-null-migrations"
-  run_id: 51236405915
+  ref_name: "main"
+  run_id: 51241966540
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): guard not-null migration renames for PostgreSQL 17"
+  message: "fix(mercury): guard not-null migration renames for PostgreSQL 17 (#1107)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T03:19:19Z"
+  created_at: "2026-12-23T03:54:46Z"
