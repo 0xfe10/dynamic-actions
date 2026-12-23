@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "782d00a3b61743bc97268580d5c1acd5366ba7b2"
+  sha: "d97e80255b68e38702a6ba014b1d64f7a19d5931"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51307995325
+  ref_name: "feat/cosmos-1116-account-security"
+  run_id: 51308196472
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(arphoto,vega): distribute platform presets and support app link overrides (#1115)\n\nCloses #1111"
+  message: "fix(mercury): preserve contact verification on failed OTP attempts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T10:20:39Z"
+  created_at: "2026-12-23T10:21:37Z"
