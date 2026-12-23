@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "57d4067c25575f960c416076c5adecbcd911b5ab"
+  sha: "59a8c8c8175959e89980cea01aff768d92c957c2"
   ref_type: "branch"
-  ref_name: "feat/orion-1251-account-security"
-  run_id: 51315298566
+  ref_name: "chenas"
+  run_id: 51324917364
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(account): verify existing contacts and reset passwords by bound channel"
-  authors: ["0xfe10"]
+  message: "fix(editor): keep stitch layouts available while hiding default toolbar entries"
+  authors: ["0xfe10","ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-23T10:59:10Z"
+  created_at: "2026-12-23T11:49:48Z"
