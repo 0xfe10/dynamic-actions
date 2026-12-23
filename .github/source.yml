@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "540be3ae2e764dd36d5c05441ef82de32e827053"
+  sha: "8dacc9d9fa96c5976bf7c466e7195696d8ee37c9"
   ref_type: "branch"
-  ref_name: "lxw5"
-  run_id: 51240623970
+  ref_name: "fix/fix-orion-1328-jigsaw-layout-id"
+  run_id: 51255616491
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u767b\u5f55\u754c\u9762\u4fee\u6539"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(jigsaw): normalize layout delegate IDs"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T03:45:55Z"
+  created_at: "2026-12-23T05:22:56Z"
