@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a6e2ff6d9fa7192ba3b9629a5ac5b2e00707c4e2"
+  sha: "8127dfcc4f66e9f153572692bfde9cb249a613f7"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1116-account-security"
-  run_id: 51308727267
+  ref_name: "fix/app-studio-users-1109"
+  run_id: 51328804433
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(mercury): reconcile account security migration and baseline with main"
+  message: "fix(mercury): restore App Studio user lists for administrators"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T10:24:35Z"
+  created_at: "2026-12-23T12:10:41Z"
