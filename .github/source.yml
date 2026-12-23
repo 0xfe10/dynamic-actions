@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "15223260b7603fc2129b7eaaf5883b293938c669"
+  sha: "20c995d00d8de980d9fbecb00a32e31d88474da1"
   ref_type: "branch"
-  ref_name: "feat/orion-1337-user-owned"
-  run_id: 51269328092
+  ref_name: "lxw5"
+  run_id: 51269323144
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): preserve user-owned photos across templates"
+  message: "fix(auth): preserve login fallbacks and align bundled calling codes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T06:47:50Z"
+  created_at: "2026-12-23T06:47:54Z"
