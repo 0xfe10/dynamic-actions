@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "32773f18b1991a32dae0aff36391e07d539873a1"
+  sha: "cc5f70124d753c50fb75e2cde89f135349c588a8"
   ref_type: "branch"
   ref_name: "lxw6"
-  run_id: 51297144011
+  run_id: 51305651930
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u9996\u9875\u4fee\u6539\uff0c\u5934\u50cf\u4fee\u6539"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(orion): merge main and preserve system bars, feedback insets and upload progress coverage"
+  authors: ["0xfe10","ShuangZiMoYin","chenanshun","jiangchengze"]
 dispatch:
-  created_at: "2026-12-23T09:24:09Z"
+  created_at: "2026-12-23T10:08:30Z"
