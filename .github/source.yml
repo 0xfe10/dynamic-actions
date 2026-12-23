@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "cc5f70124d753c50fb75e2cde89f135349c588a8"
+  sha: "2927b9eb9f1907fc6e04b639707107fb648625ae"
   ref_type: "branch"
-  ref_name: "lxw6"
-  run_id: 51305651930
+  ref_name: "codex/print-network-ios-presence"
+  run_id: 51306078457
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(orion): merge main and preserve system bars, feedback insets and upload progress coverage"
-  authors: ["0xfe10","ShuangZiMoYin","chenanshun","jiangchengze"]
+  message: "fix(print): defer hotspot refreshes and silence background template failures"
+  authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-23T10:08:30Z"
+  created_at: "2026-12-23T10:10:46Z"
