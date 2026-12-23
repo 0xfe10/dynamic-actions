@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "194121f7ecf9958aef82c91203d291a62cf7e50d"
+  sha: "6f5832af2f0b3f5f06f63195d54cea921d9c62be"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51328689083
+  run_id: 51330098604
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(account): redesign account security and verify bound contact changes (#1350)\n\nCloses #1251"
-  authors: ["0xfe10"]
+  message: "fix(editor): preserve cut preview seams and support tiled stitch exports (#1349)\n\nPreserve image content at tile boundaries and retain offline paper sizing. Support horizontal and vertical photo strips, draft restoration and tiled export while keeping stitch controls hidden by default."
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-23T12:10:00Z"
+  created_at: "2026-12-23T12:17:27Z"
