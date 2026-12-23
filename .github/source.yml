@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8bb0d75aad525d045923e250b623995a12570b65"
+  sha: "221d3b4fb528833c9e6f633d6b5a89b970e01f4a"
   ref_type: "branch"
   ref_name: "feat/orion-1346-capability-gating"
-  run_id: 51388956779
+  run_id: 51390679304
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(auth): provide enabled email in Mellow layout fixture"
+  message: "fix(shell): preserve custom navigation targets in the installed assembly"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T17:02:20Z"
+  created_at: "2026-12-23T17:10:02Z"
