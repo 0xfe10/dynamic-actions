@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e6574231db9154d44dad886d0ce6cad0ace694fd"
+  sha: "55131612dfc17b602bd00325a669ec5e9ded72fe"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51337448401
+  ref_name: "fix/app-studio-users-1109"
+  run_id: 51339161250
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): verify bound contacts and support authenticated OTP password reset (#1118)\n\nCloses #1116"
+  message: "fix(mercury): merge main and sequence the user grants after migration 273"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T12:55:49Z"
+  created_at: "2026-12-23T13:05:12Z"
