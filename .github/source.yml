@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "221d3b4fb528833c9e6f633d6b5a89b970e01f4a"
+  sha: "a88b6a0cedfa8f1f18ec4bd53b9f943bca229931"
   ref_type: "branch"
-  ref_name: "feat/orion-1346-capability-gating"
-  run_id: 51390679304
+  ref_name: "main"
+  run_id: 51392318610
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(shell): preserve custom navigation targets in the installed assembly"
+  message: "feat(runtime): gate Home and login by installed app capabilities (#1352)\n\nCloses #1346"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T17:10:02Z"
+  created_at: "2026-12-23T17:17:57Z"
