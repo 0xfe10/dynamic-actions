@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "03396aa9516e69dc3166764259d7de7c648d1f5f"
+  sha: "d120654b416acd1c18b73c4d122ee55ec331348f"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51290797788
+  run_id: 51290847120
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): match Home action gradients and spacing to Lanhu (#1342)"
+  message: "fix(rigel-platform): mount BannerScope whenever HOME is assembled\n\nCloses #1341"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T08:50:38Z"
+  created_at: "2026-12-23T08:51:08Z"
