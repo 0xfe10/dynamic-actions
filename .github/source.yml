@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e938c50a49acbdfdec90c0c7ecb99974f50d964b"
+  sha: "a867592f15d8748404d999a9067b0f443cad6d78"
   ref_type: "branch"
-  ref_name: "feat/orion-1331-ar-cover"
-  run_id: 51279391894
+  ref_name: "main"
+  run_id: 51281978957
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ar-photo): avoid duplicate tutorial labels in the empty banner"
+  message: "feat(ar-photo): show remote demo covers in Lucid and Mellow\n\nCloses #1331\nCloses #1332\n\nReviewed at e938c50a49acbdfdec90c0c7ecb99974f50d964b."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T07:47:41Z"
+  created_at: "2026-12-23T08:02:18Z"
