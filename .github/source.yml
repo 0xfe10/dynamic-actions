@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "8d0064c9399257a70e8a596c651916cfd519f8ea"
+  sha: "a82b7c17e239b07a9fc0c3ea2dd86283076e3e64"
   ref_type: "branch"
-  ref_name: "lxw6"
-  run_id: 51311989810
+  ref_name: "main"
+  run_id: 51313865296
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): match closure safe-area colors"
-  authors: ["0xfe10"]
+  message: "fix(lucid): update home and avatar UI\n\nMerge the reviewed home and avatar updates with latest main fixes and safe-area corrections."
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-23T10:41:23Z"
+  created_at: "2026-12-23T10:51:14Z"
