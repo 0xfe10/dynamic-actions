@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a507a2fe7ae762bec0b9ec233b6099a7134c8e12"
+  sha: "1d442fc62c9c3f5c9844040a462284c5ef224f1f"
   ref_type: "branch"
-  ref_name: "fix/orion-1325-offline-preview"
-  run_id: 51230743590
+  ref_name: "main"
+  run_id: 51232475344
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print-preview): preserve saved printer settings and tools offline"
+  message: "fix(print-preview): preserve saved printer settings and tools offline (#1326)\n\nCloses #1325"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T02:43:22Z"
+  created_at: "2026-12-23T02:54:28Z"
