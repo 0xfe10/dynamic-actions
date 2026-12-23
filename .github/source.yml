@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "7472147286cea8dac646427bafc6cf358f890962"
+  sha: "8a289495b19abd0cf5e751f3535868e9c6c74b89"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1116-account-security"
-  run_id: 51301090404
+  ref_name: "main"
+  run_id: 51302738093
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): add account security old-channel verification"
+  message: "feat(vega): upgrade App Studio user management and account closures (ZPT-76) (#1117)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T09:44:53Z"
+  created_at: "2026-12-23T09:53:19Z"
