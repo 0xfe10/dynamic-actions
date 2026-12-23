@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "6717f3d45feea5a167d0db3804745634e422645a"
+  sha: "5fb0b75c5d621e15fd91e4542a4d33c787175666"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1108-app-users"
-  run_id: 51264689699
+  ref_name: "main"
+  run_id: 51268160635
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): enhance app user management APIs"
+  message: "fix(vega): show an empty chat state for unconfigured agent gateways (#1113)\n\nHandle the gateway configuration response during the initial probe and agent reads. Show localized guidance without redundant requests or error reports."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T06:20:06Z"
+  created_at: "2026-12-23T06:41:07Z"
