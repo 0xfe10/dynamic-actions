@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bf53b505a02e77e0e9701d922826c8a4e3ef742d"
+  sha: "194121f7ecf9958aef82c91203d291a62cf7e50d"
   ref_type: "branch"
-  ref_name: "feat/orion-1251-account-security"
-  run_id: 51326261294
+  ref_name: "main"
+  run_id: 51328689083
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(account): load Lucid SMS channels and verify Breeze security changes"
+  message: "feat(account): redesign account security and verify bound contact changes (#1350)\n\nCloses #1251"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T11:56:59Z"
+  created_at: "2026-12-23T12:10:00Z"
