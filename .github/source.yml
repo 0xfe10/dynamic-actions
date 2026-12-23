@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "7896bd963b63d6edb5cb37a81482d409983ea193"
+  sha: "7ea0df41584d0d6e587c8ef1796575d0fa8fe3ad"
   ref_type: "branch"
-  ref_name: "fix/app-studio-users-1109"
-  run_id: 51334253946
+  ref_name: "main"
+  run_id: 51337161783
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "test(mercury): distinguish unset and disabled app user profile access"
+  message: "fix(vega): recover conversation sends when the sandbox is busy (#1120)\n\nRetry canonical sends explicitly rejected by the sandbox lock before stream acceptance. Preserve the draft and show localized guidance when contention persists."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T12:39:02Z"
+  created_at: "2026-12-23T12:54:17Z"
