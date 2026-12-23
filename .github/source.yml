@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "1fffe5be673c8148116c32cd20ac2d1793f1ea1e"
+  sha: "35f3f52ea306ee9460567df119ebf10472ff52af"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51177601291
+  ref_name: "fix/prod-tag-trigger"
+  run_id: 51215431755
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(platformfonts): add dynamic region group targeting for fonts (#1103)\n\n* feat(platformfonts): target fonts by region groups\n\n* fix(platformfonts): correct region group scans and validation\n\n* fix(platformfonts): validate font region groups on create\n\n* fix(platformfonts): enforce effective font coverage and group dependencies\n\n* fix(vega): translate font region groups in Traditional Chinese\n\n* fix(creativecatalog): preserve missing legacy font references\n\n* chore(platformfonts): align orion gitlink with main\n\n* fix(creativecatalog): support legacy font schemas"
+  message: "fix(workflow): trigger production on plain semver tags"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-22T21:44:04Z"
+  created_at: "2026-12-23T01:09:22Z"

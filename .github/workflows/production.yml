@@ -3,7 +3,7 @@ name: "[cosmos] Production"
 on:
   push:
     tags:
-      - "v*-cosmos"
+      - "v*"
 
 env:
   DOCKER_REGISTRY: ghcr.io
