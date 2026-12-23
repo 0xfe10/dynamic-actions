@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8127dfcc4f66e9f153572692bfde9cb249a613f7"
+  sha: "488e32aa754dabec4ee97b4247da007d2f2dee67"
   ref_type: "branch"
-  ref_name: "fix/app-studio-users-1109"
-  run_id: 51328804433
+  ref_name: "feat/cosmos-1116-account-security"
+  run_id: 51329930703
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): restore App Studio user lists for administrators"
+  message: "chore(orion): pin runtime account security support"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T12:10:41Z"
+  created_at: "2026-12-23T12:16:38Z"
