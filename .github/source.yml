@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c6b23b3a59573be0714b80367584d6cfc2136fe5"
+  sha: "9c991a2bbf995f6f9612fb52745621f9e6a8e85a"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 51263767184
+  ref_name: "main"
+  run_id: 51263753674
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/chenas' into chenas"
-  authors: ["0xfe10","ShuangZiMoYin","chenanshun"]
+  message: "fix(editor): align recent template search matching\n\nCloses #1330"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T06:14:31Z"
+  created_at: "2026-12-23T06:14:43Z"
