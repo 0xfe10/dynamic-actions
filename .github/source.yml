@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5e8784072e9ca6a88f2286fe6e642db4c7408737"
+  sha: "8a015d631e8b530e6b9fc2ad61577ab85c4b7b41"
   ref_type: "branch"
   ref_name: "fix/orion-1347-calling-code"
-  run_id: 51369725210
+  run_id: 51371703647
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): initialize phone calling codes from the resolved user region"
+  message: "fix(runtime): retain compact GeoIP cache keys for country-specific regions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T15:32:14Z"
+  created_at: "2026-12-23T15:41:07Z"
