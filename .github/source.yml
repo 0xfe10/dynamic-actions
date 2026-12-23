@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "5830edd08c06a2cd3a8287fe06ca3fad945b34c5"
+  sha: "c7b358f768bf65a666bad21e86b71fe02a1e6d6c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51315528352
+  ref_name: "fix/rubus-auth-boundaries"
+  run_id: 51330480414
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix\uff1a\u6dfb\u52a0\u65e0\u9700\u6821\u9a8c\u767b\u5f55\u63a5\u53e3"
-  authors: ["caiwei1"]
+  message: "fix(rubus): restore C-end vs admin auth boundaries and decouple registry"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T11:00:34Z"
+  created_at: "2026-12-23T12:19:35Z"
