@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "4725764346470b628b95b3a4effcc27e69f8a471"
+  sha: "9472c03effac186787362198a7597ba5b4fde5a2"
   ref_type: "branch"
-  ref_name: "spectra-print-location"
-  run_id: 51256339914
+  ref_name: "main"
+  run_id: 51258135877
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(spectra): add native print-location subscribe endpoint and remove proxy-legacy"
+  message: "feat(spectra): add native print-location subscribe endpoint and remove proxy-legacy (#219)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T05:27:39Z"
+  created_at: "2026-12-23T05:39:22Z"
