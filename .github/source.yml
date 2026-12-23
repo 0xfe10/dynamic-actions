@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "1c5621ee71f60a31d7198d9b18ee8390b449bdcd"
+  sha: "c10cbc0c93de10005072cae496e691253efd761f"
   ref_type: "branch"
-  ref_name: "feat/orion-1337-user-owned"
-  run_id: 51274598918
+  ref_name: "main"
+  run_id: 51274801470
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): preserve owned photo state across template history"
-  authors: ["0xfe10"]
+  message: "fix(auth): update Lucid and Mellow login and identity verification (#1327)\n\nKeep phone and email entry available in Lucid, handle unavailable carrier previews, and preserve Mellow sign-in fallbacks. Share the masked identity verification form and use the displayed calling code for phone password authentication."
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-23T07:19:03Z"
+  created_at: "2026-12-23T07:20:30Z"
