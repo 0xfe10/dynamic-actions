@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "59a8c8c8175959e89980cea01aff768d92c957c2"
+  sha: "8f545759f35aef16fbcab65e0736a465886adf6b"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 51324917364
+  ref_name: "main"
+  run_id: 51325733010
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): keep stitch layouts available while hiding default toolbar entries"
-  authors: ["0xfe10","ShuangZiMoYin"]
+  message: "fix(\u6253\u5370): \u6821\u6b63\u8bc1\u4ef6\u7167\u5c3a\u5bf8\u548c\u5c45\u4e2d\u5e76\u4f18\u5316\u6253\u5370\u63d0\u793a\n\n* fix(printers): extend iOS passive BLE discovery to eight seconds\n\n* chore(deps): pin PSDK to 93e74967 for sublimation low battery alerts\n\n* fix(lucid): center ID photos within printable stock and guard physical sizes\n\n* fix(print): defer hotspot refreshes and silence background template failures\n\n* fix(lucid): check printer availability before entering ID photos from Home"
+  authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-23T11:49:48Z"
+  created_at: "2026-12-23T11:54:50Z"
