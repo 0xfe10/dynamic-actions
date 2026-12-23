@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "91de93eb46a573eb166a689e7464ea696c843424"
+  sha: "5360c7491ffb61ec20f6702ebf65943f67b2b5e8"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1111-ar-presets"
-  run_id: 51291788913
+  ref_name: "feat/cosmos-1109-vega-users"
+  run_id: 51297749224
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(platform-api): format generated client"
+  message: "feat(vega): upgrade App Studio user management and account closures (ZPT-76)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T08:55:58Z"
+  created_at: "2026-12-23T09:27:15Z"
