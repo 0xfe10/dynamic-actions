@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8cc6747c1b1eb9b022eddcb2744dd05dbb42426e"
+  sha: "0d670f7ddec224dd0da23c23d9ca67c47f7f95d3"
   ref_type: "branch"
   ref_name: "feat/cosmos-1121-client-eligibility"
-  run_id: 51383142977
+  run_id: 51386549432
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury,vega): gate shell entries and login providers by client platform and version"
+  message: "test(mercury): require client headers in the regional shell cache assertion"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T16:34:39Z"
+  created_at: "2026-12-23T16:50:38Z"
