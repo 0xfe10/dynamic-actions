@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bd5dfdbc8ae44a676f7c96448a4e1fbfe749e6ee"
+  sha: "d4c195508c97eba7669ce73eb4431ce4272d9eaf"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51256758518
+  ref_name: "fix/fix-orion-1330-recent-search"
+  run_id: 51261749922
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(jigsaw): normalize layout delegate IDs\n\nCloses #1328"
+  message: "fix(editor): align recent template search matching"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T05:30:22Z"
+  created_at: "2026-12-23T06:02:30Z"
