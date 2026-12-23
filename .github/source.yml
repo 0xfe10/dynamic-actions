@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "bcfd543d5a6b959880b287bcddd867de12a074a0"
+  sha: "8d0064c9399257a70e8a596c651916cfd519f8ea"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 51308969598
+  ref_name: "lxw6"
+  run_id: 51311989810
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "Merge origin/main into chenas and preserve cut sheet sizes on offline previews"
-  authors: ["chenanshun"]
+  message: "fix(lucid): match closure safe-area colors"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T10:25:48Z"
+  created_at: "2026-12-23T10:41:23Z"
