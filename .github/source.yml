@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "d4f2ba6f9a19061c5aee5598d7ba831af9ab87cf"
-  ref_type: "branch"
-  ref_name: "feat/cosmos-1108-app-users"
-  run_id: 51270045921
+  sha: "89bdea91aa270ae6c3e461115ef582fbb760195a"
+  ref_type: "tag"
+  ref_name: "v0.0.3"
+  run_id: 51270761436
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): apply user filters before pagination and migrate admin consumers"
+  message: "perf(creativecatalog): index multilingual search within region-visible paths (#1112)\n\nCloses #1110"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T06:52:10Z"
+  created_at: "2026-12-23T06:56:29Z"
