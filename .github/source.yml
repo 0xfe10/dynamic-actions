@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f565615234c459f0ff4faaa414609228ed8166a8"
+  sha: "1d5d1af54a7a177bb6585d459eaae34e26bedf22"
   ref_type: "branch"
-  ref_name: "feat/orion-1331-ar-cover"
-  run_id: 51278372255
+  ref_name: "main"
+  run_id: 51279285789
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ar-photo): display runtime demo covers without interrupting playback"
+  message: "fix(editor): preserve user-owned photos across templates (#1338)\n\n* fix(editor): preserve user-owned photos across templates\n\n* test(editor): update template ownership expectations\n\n* fix(editor): preserve owned photo state across template history\n\n* fix(editor): capture photo ownership with each document edit\n\n* test(editor): verify Home and draft photos across template switches and history"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T07:41:14Z"
+  created_at: "2026-12-23T07:46:37Z"
