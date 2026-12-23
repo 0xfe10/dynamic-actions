@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d120654b416acd1c18b73c4d122ee55ec331348f"
+  sha: "20a69484446ac14513acdf04c292a84fc92fbc88"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51290847120
+  ref_name: "refactor/orion-1334-smart-toast"
+  run_id: 51291273018
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-platform): mount BannerScope whenever HOME is assembled\n\nCloses #1341"
+  message: "refactor(ui): replace top-right notices with shared SmartDialog toasts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T08:51:08Z"
+  created_at: "2026-12-23T08:53:01Z"
