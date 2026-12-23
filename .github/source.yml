@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "e6fc2371dcafbd570db4d8cdab01a976da24d712"
+  sha: "1c5621ee71f60a31d7198d9b18ee8390b449bdcd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51273704697
+  ref_name: "feat/orion-1337-user-owned"
+  run_id: 51274598918
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(printers): stabilize presence and Wi-Fi Direct and preserve photo previews on disconnect (#1336)\n\nReconnect on print and revalidate the printer and media before sending. Keep edits and preview settings through temporary disconnects and route offline entry to printer discovery."
-  authors: ["jiangchengze"]
+  message: "fix(editor): preserve owned photo state across template history"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-23T07:14:04Z"
+  created_at: "2026-12-23T07:19:03Z"
