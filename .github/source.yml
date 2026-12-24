@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "2e0fbd3cf2a2cc7f72569b49cea2c8de4ba932bd"
+  sha: "e4dbe773fbf17e30b487ad542a9dc5d77e7cf2de"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51515210196
+  run_id: 51517605378
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rubus): restore active user, API and device tracking via Spectra"
+  message: "fix(rubus): preserve group locale filtering and align public inspect tests and quality checks"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-24T05:10:00Z"
+  created_at: "2026-12-24T05:26:15Z"
