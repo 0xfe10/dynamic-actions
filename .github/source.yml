@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "5c21eaf07bfb362cc4ca2b64741335b4b7217da1"
+  sha: "19a08c17695e8f3690e323925d60063d0d976855"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51497695818
+  run_id: 51502497978
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): retry transient Android GATT setup errors within the connection deadline"
+  message: "fix(ble): bound Windows, Android Java and HarmonyOS link retries and verify miniapp retry limits"
   authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-24T03:08:49Z"
+  created_at: "2026-12-24T03:41:14Z"
