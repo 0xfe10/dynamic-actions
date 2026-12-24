@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ef335999169bab424d9354ae6114726b966b6314"
+  sha: "7d4d67f45a1ead18700fa65affa3510a510a0075"
   ref_type: "branch"
-  ref_name: "fix-ios-one-click-login"
-  run_id: 51531357000
+  ref_name: "main"
+  run_id: 51533440257
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): merge main and preserve carrier consent safe-area handling"
-  authors: ["0xfe10","ShuangZiMoYin","jiangchengze"]
+  message: "fix(auth): correct iOS one-click login consent states (#1357)\n\nKeep native and fallback submission disabled until consent, register the iOS control, and preserve safe-area handling and published legal links."
+  authors: ["fang-weiqiang"]
 dispatch:
-  created_at: "2026-12-24T06:58:27Z"
+  created_at: "2026-12-24T07:11:30Z"
