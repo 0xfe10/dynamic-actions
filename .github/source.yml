@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/opsforge"
   repository_id: 1043611710
-  sha: "df03ffa0e8dd9ad81941f6287fb454d72b023a16"
+  sha: "ea2787c4dd441619bc3f5c8dc585d55b4786952a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 49985484760
+  ref_name: "ops/mirror-quant-ux"
+  run_id: 51487425455
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "ci(dyn-ci): migrate workflows to dynamic actions (#23)"
+  message: "ops(acr): add Quant-UX frontend, backend, and websocket image mirrors for HN0"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T05:40:09Z"
+  created_at: "2026-12-24T02:00:22Z"
