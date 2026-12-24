@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/psdk"
   repository_id: 925940162
-  sha: "93e74967a13d095629104be07d3631d39414445b"
+  sha: "5c21eaf07bfb362cc4ca2b64741335b4b7217da1"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51302415857
+  run_id: 51497695818
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(sublimation): honor low battery warnings with zero charge and during paper pickup"
+  message: "fix(ble): retry transient Android GATT setup errors within the connection deadline"
   authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-23T09:52:44Z"
+  created_at: "2026-12-24T03:08:49Z"
