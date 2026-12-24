@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ded13e8f210cf3ff6d458013b17e345c430d9552"
+  sha: "3dc5a5f3bd082af36876970c6220e55d79382a4a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51597471326
+  ref_name: "fix/developer-log-async"
+  run_id: 51619912858
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): sync printer discovery with radio power and show battery status (#1360)\n\nRefresh printer availability when Wi-Fi or Bluetooth changes, discard stale scan results, and show current battery and selection indicators. Retire the separate My Devices list while keeping saved printers accessible from the connection page."
-  authors: ["jiangchengze"]
+  message: "fix(app_shell): pin the telemetry clock in developer log tests"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T13:45:37Z"
+  created_at: "2026-12-24T15:58:56Z"
