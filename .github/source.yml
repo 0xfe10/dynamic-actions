@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/coreprint-server"
   repository_id: 1411090934
-  sha: "dc92b8c80e9e5d91f496b54ac9b83ffd01792ac1"
+  sha: "226dc3838d6f43700b67702d4a5fd66d8800a700"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51538451962
+  run_id: 51544161927
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix\uff1a\u6587\u751f\u56fe\u589e\u52a0\u63d0\u793a\u8bcd\u5ba1\u6838\u548c\u751f\u6210\u56fe\u7247\u5ba1\u6838"
+  message: "fix\uff1a\u8fdd\u89c4\u5173\u952e\u5b57\u6dfb\u52a0\u7f13\u5b58"
   authors: ["caiwei1"]
 dispatch:
-  created_at: "2026-12-24T07:43:28Z"
+  created_at: "2026-12-24T08:19:29Z"
