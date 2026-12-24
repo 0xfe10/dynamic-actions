@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/opsforge"
   repository_id: 1043611710
-  sha: "55e4c8cf32f577749e97a8b8fc30c5e9c6a26531"
+  sha: "d302ec062c8728862b0d03315e981a1d1ef00b0c"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51487452078
+  run_id: 51514227106
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "ops(acr): add Quant-UX frontend, backend, and websocket image mirrors for HN0 (#24)"
+  message: "ops(acr): add Penpot 2.20.0 image mirrors for HN0 (#25)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T02:00:38Z"
+  created_at: "2026-12-24T05:03:10Z"
