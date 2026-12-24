@@ -3,15 +3,15 @@ source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
   sha: "7feab69354e12295ee5f5d00bb34254a6a2f6f6c"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 51556415131
+  ref_type: "tag"
+  ref_name: "v0.0.166"
+  run_id: 51559470194
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "Merge branch 'main' of https://github.com/prtmax/labelix"
   authors: ["caiwei1"]
 dispatch:
-  created_at: "2026-12-24T09:32:55Z"
+  created_at: "2026-12-24T09:51:45Z"
