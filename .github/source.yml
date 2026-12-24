@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "511b8fcea3a695a40d44d71524d0fa88d86f6581"
+  sha: "fd317d8738e42d84d1b2f7242aac65d4576f621f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51522005779
+  ref_name: "chenas"
+  run_id: 51529668581
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): streamline startup and authentication feedback (#1356)\n\nRestore consent before startup and defer appearance and network work. Keep localized sign-in feedback without duplicate global notices, allow variable-length numeric codes, and respect safe insets for carrier login."
-  authors: ["ShuangZiMoYin"]
+  message: "test(lucid): align image cut assertions with size title"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-24T05:56:32Z"
+  created_at: "2026-12-24T06:47:04Z"
