@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "39b16e81ec81c9803796a5987cd7de63b6e4ca35"
+  sha: "3699e5fa7282acaf765cd45aa6e2df0c58c59560"
   ref_type: "branch"
-  ref_name: "codex/printer-connection-and-lucid-actions"
-  run_id: 51508200241
+  ref_name: "main"
+  run_id: 51514522817
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): run printer maintenance on tap and unify print completion feedback"
+  message: "fix(\u6253\u5370): \u4f18\u5316 H20 \u4e0e Z11 \u8fde\u63a5\uff0c\u7b80\u5316\u8bbe\u5907\u7ef4\u62a4\u64cd\u4f5c\u5e76\u7edf\u4e00\u6253\u5370\u5b8c\u6210\u63d0\u793a (#1355)\n\n* fix(devices): stabilize Bluetooth discovery and Z11 direct connections\n\n* fix(lucid): run printer maintenance on tap and unify print completion feedback"
   authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-24T04:20:55Z"
+  created_at: "2026-12-24T05:05:16Z"
