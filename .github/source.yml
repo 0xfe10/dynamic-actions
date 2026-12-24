@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b7f66c65d5c3dc1298f4213d73304406b46b90fb"
+  sha: "b6ed9335de353979e5691d3a7db1fb0a8e8a29cd"
   ref_type: "branch"
   ref_name: "feat/cosmos-1124-dev-capabilities"
-  run_id: 51535623481
+  run_id: 51537095414
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury,vega): gate immediate account closure behind non-production capabilities"
+  message: "fix(mercury): clarify production capability error for staticcheck"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T07:25:32Z"
+  created_at: "2026-12-24T07:34:41Z"
