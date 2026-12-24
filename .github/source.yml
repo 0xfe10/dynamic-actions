@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a0483173a1398ba3a39bf9a3adf2dfae1b65ecfa"
+  sha: "a7395398418c7f32bae801e96d75b92479e540eb"
   ref_type: "branch"
   ref_name: "codex/printer-radio-and-battery"
-  run_id: 51545146614
+  run_id: 51548218827
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ios): refresh router printer availability on Wi-Fi path changes"
+  message: "fix(devices): keep direct printers visible over BLE and require Wi-Fi at connection time"
   authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-24T08:25:40Z"
+  created_at: "2026-12-24T08:44:12Z"
