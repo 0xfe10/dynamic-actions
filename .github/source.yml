@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/labelix"
   repository_id: 1110430942
-  sha: "e4dbe773fbf17e30b487ad542a9dc5d77e7cf2de"
-  ref_type: "tag"
-  ref_name: "v0.0.165"
-  run_id: 51517791594
+  sha: "7feab69354e12295ee5f5d00bb34254a6a2f6f6c"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 51556415131
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rubus): preserve group locale filtering and align public inspect tests and quality checks"
-  authors: ["mijjjj"]
+  message: "Merge branch 'main' of https://github.com/prtmax/labelix"
+  authors: ["caiwei1"]
 dispatch:
-  created_at: "2026-12-24T05:27:39Z"
+  created_at: "2026-12-24T09:32:55Z"
