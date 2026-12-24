@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "2155d97745e371b2e60a8e3cda0f9e70f660f310"
+  sha: "a0483173a1398ba3a39bf9a3adf2dfae1b65ecfa"
   ref_type: "branch"
   ref_name: "codex/printer-radio-and-battery"
-  run_id: 51543344562
+  run_id: 51545146614
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): show search immediately when reopening printer discovery"
+  message: "fix(ios): refresh router printer availability on Wi-Fi path changes"
   authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-24T08:14:41Z"
+  created_at: "2026-12-24T08:25:40Z"
