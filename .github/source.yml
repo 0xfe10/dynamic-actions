@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "777a28f398c2950286151468d34f82060012003b"
+  sha: "a033564adce2753d8917635e53c7325f29e4fe35"
   ref_type: "branch"
-  ref_name: "lxw9"
-  run_id: 51593803797
+  ref_name: "main"
+  run_id: 51594912621
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): retain checked-in support icon aliases and design provenance"
-  authors: ["0xfe10"]
+  message: "fix(rigel): refine account verification, device support and certificate photos (#1364)\n\nPreserve sign-in cooldowns across method switches, clarify account closure and maintain accessible dialog contrast. Update LUCID support icons and photo rotation, open tutorials externally, and refresh cache size safely."
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-24T13:22:36Z"
+  created_at: "2026-12-24T13:29:18Z"
