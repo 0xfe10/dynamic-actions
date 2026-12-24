@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "15760b375288cfa8c91fdf88c7a3496527ca6f28"
+  sha: "4e7d68c3139a7c3713010ffa799738385a6105a3"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1125-storage-routes"
-  run_id: 51545725525
+  ref_name: "main"
+  run_id: 51552040530
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(storage): default to native access on pre-route schemas"
+  message: "feat(storage): route profile access by usage scenario (#1127)\n\nCloses #1125"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T08:29:26Z"
+  created_at: "2026-12-24T09:07:19Z"
