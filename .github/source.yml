@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "05cd2b0c4b0697ad0924d671287888d77832bf9f"
+  sha: "a3ebed5611f006a55f6c37097294930b6f043d86"
   ref_type: "branch"
-  ref_name: "feat/scoped-admin-1128"
-  run_id: 51632200361
+  ref_name: "main"
+  run_id: 51637044145
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(orion): pin the telemetry test clock fix from Orion #1365"
+  message: "feat(mercury,vega): reset platform passwords and list assignable tenant roles (#1129)\n\nCloses #1128"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T17:13:56Z"
+  created_at: "2026-12-24T17:44:34Z"
