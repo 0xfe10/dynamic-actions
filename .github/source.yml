@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/opsforge"
   repository_id: 1043611710
-  sha: "ea2787c4dd441619bc3f5c8dc585d55b4786952a"
+  sha: "55e4c8cf32f577749e97a8b8fc30c5e9c6a26531"
   ref_type: "branch"
-  ref_name: "ops/mirror-quant-ux"
-  run_id: 51487425455
+  ref_name: "main"
+  run_id: 51487452078
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "ops(acr): add Quant-UX frontend, backend, and websocket image mirrors for HN0"
+  message: "ops(acr): add Quant-UX frontend, backend, and websocket image mirrors for HN0 (#24)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T02:00:22Z"
+  created_at: "2026-12-24T02:00:38Z"
