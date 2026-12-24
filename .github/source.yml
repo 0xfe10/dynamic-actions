@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5c6a4e9f1b833a4a7905931f619a06eec7fb4403"
+  sha: "ed88d876cdcf149dbcb581cbb227fd571f62c4ea"
   ref_type: "branch"
-  ref_name: "lxw8"
-  run_id: 51518367135
+  ref_name: "fix-ios-one-click-login"
+  run_id: 51519451010
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u4e00\u952e\u767b\u5f55\u5f39\u7a97 \u4fee\u6539"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(auth): correct iOS one-click login consent states\n\nRestore the native close control, rounded login button and complete agreement row with published App legal links. Keep native and LUCID fallback submission disabled until consent, including selected/highlighted/disabled UIKit background states.\n\nValidated with 53 carrier/LUCID/color tests, focused analysis, resource verification and the complete UIKit state matrix on iPhone 14. Installed and launched the corrected Release build. Workspace-wide check remains blocked by unrelated local colorocket formatting changes."
+  authors: ["fang-weiqiang"]
 dispatch:
-  created_at: "2026-12-24T05:31:33Z"
+  created_at: "2026-12-24T05:38:52Z"
