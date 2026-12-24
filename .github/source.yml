@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "b22462d3ef5ece3b3871289142eb265b01533bca"
+  sha: "80ab503aaaac908c05fb78a93a3e296d1d935fb2"
   ref_type: "branch"
-  ref_name: "feat/cosmos-1125-storage-routes"
-  run_id: 51541454134
+  ref_name: "main"
+  run_id: 51543302624
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): localize storage verification failures and endpoint names"
+  message: "feat(mercury,vega): gate immediate account closure behind non-production capabilities (#1126)\n\nCloses #1124"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T08:02:44Z"
+  created_at: "2026-12-24T08:14:23Z"
