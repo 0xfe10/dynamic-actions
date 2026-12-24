@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d923fcc60906456a2726fa2042bc3acce152de86"
+  sha: "d423aadbc08432e1fd28742dc5f8ce3868beff59"
   ref_type: "branch"
-  ref_name: "codex/printer-radio-and-battery"
-  run_id: 51596098123
+  ref_name: "main"
+  run_id: 51596909964
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): merge main and preserve support and printer asset mappings"
-  authors: ["0xfe10","ShuangZiMoYin"]
+  message: "fix(lucid): align image cutting with printable preview size and simplify collage title (#1358)\n\nUse the preview margins for each cut while preserving physical paper dimensions for printing. Cover asymmetric margins, borderless media and paper changes."
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-24T13:36:28Z"
+  created_at: "2026-12-24T13:41:26Z"
