@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/opsforge"
   repository_id: 1043611710
-  sha: "d767298b156c218d7e588f65d9fa04e96e74d20f"
+  sha: "e0fc0b419cbefe681502c9787bb738e54dc9da34"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51514559703
+  ref_name: "ops/mirror-openpencil-0-18-0"
+  run_id: 51514545237
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "ops(acr): add OpenPencil Cloud 0.18.0 image mirror for HN0 (#26)"
+  message: "ops(acr): add OpenPencil Cloud 0.18.0 image mirror for HN0"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T05:05:32Z"
+  created_at: "2026-12-24T05:06:02Z"
