@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/openapps"
   repository_id: 1026076912
-  sha: "c94bd77830d779b7a6872dfb1024f2ba1f20ab3c"
-  ref_type: "tag"
-  ref_name: "v0.7.81"
-  run_id: 51208814556
+  sha: "7c01694073367acfb47b45dd326a22932217939f"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 51484958710
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(landing): add C2 Japanese and Chinese video redirects"
+  message: "feat(landing): add \u7231\u5370\u4e91\u7167 download links and branded QR code"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-23T00:31:07Z"
+  created_at: "2026-12-24T01:43:34Z"
