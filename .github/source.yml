@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "7fc383326da0297ebbe7b014ee3328b3299b6f83"
+  sha: "777a28f398c2950286151468d34f82060012003b"
   ref_type: "branch"
   ref_name: "lxw9"
-  run_id: 51593587416
+  run_id: 51593803797
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): merge main and preserve dialog and security form contrast"
-  authors: ["0xfe10","fang-weiqiang"]
+  message: "fix(lucid): retain checked-in support icon aliases and design provenance"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T13:21:09Z"
+  created_at: "2026-12-24T13:22:36Z"
