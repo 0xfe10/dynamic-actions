@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "896ca91736c96edab45cc2fb28748349bd5ec509"
+  sha: "3fef72f94e6b8fad71ec80fb6136c5a6234dd04c"
   ref_type: "branch"
-  ref_name: "fix/storage-logical-region-pattern"
-  run_id: 51520866880
+  ref_name: "main"
+  run_id: 51521023395
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(storage): allow BCP-47 mixed-case logicalRegionKey in admin API"
+  message: "fix(storage): allow BCP-47 mixed-case logicalRegionKey in admin API (#1123)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T05:48:38Z"
+  created_at: "2026-12-24T05:49:45Z"
