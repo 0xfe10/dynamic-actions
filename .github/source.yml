@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d568b66edc230da397cfee7b39f845c52f55f1f4"
+  sha: "39b16e81ec81c9803796a5987cd7de63b6e4ca35"
   ref_type: "branch"
-  ref_name: "lxw8"
-  run_id: 51501781876
+  ref_name: "codex/printer-connection-and-lucid-actions"
+  run_id: 51508200241
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u542f\u52a8\u4f18\u5316 2"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(lucid): run printer maintenance on tap and unify print completion feedback"
+  authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-24T03:36:36Z"
+  created_at: "2026-12-24T04:20:55Z"
