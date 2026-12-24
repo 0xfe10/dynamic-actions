@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c52f44f22013c5ce733345530f976676c2917b6b"
+  sha: "d923fcc60906456a2726fa2042bc3acce152de86"
   ref_type: "branch"
   ref_name: "codex/printer-radio-and-battery"
-  run_id: 51595413496
+  run_id: 51596098123
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): flush Bluetooth power events before pumping the discovery test"
-  authors: ["0xfe10"]
+  message: "fix(lucid): merge main and preserve support and printer asset mappings"
+  authors: ["0xfe10","ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-24T13:32:22Z"
+  created_at: "2026-12-24T13:36:28Z"
