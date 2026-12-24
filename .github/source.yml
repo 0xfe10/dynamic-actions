@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "3dc5a5f3bd082af36876970c6220e55d79382a4a"
+  sha: "978ee3cd08fef7b15a53aab1de4bc99d5e7bbd69"
   ref_type: "branch"
-  ref_name: "fix/developer-log-async"
-  run_id: 51619912858
+  ref_name: "main"
+  run_id: 51621050047
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(app_shell): pin the telemetry clock in developer log tests"
+  message: "fix(app_shell): pin the telemetry clock in developer log tests (#1365)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T15:58:56Z"
+  created_at: "2026-12-24T16:05:44Z"
