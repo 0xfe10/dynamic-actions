@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "3cdd967fa31efe16ab8e3c25199cee9c5fe23f88"
+  sha: "e2137f1e67c14bf92a75b67c86969d079d6f8484"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51747077267
+  run_id: 51750574339
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): clear icon ZIP import navigation guard when closed or not retryable (#1135)"
+  message: "fix(vega): auto-recover creative catalog pagination on 409 CATALOG_CHANGED (#1136)\n\n* fix(vega): auto-recover creative catalog pagination on 409 CATALOG_CHANGED\n\n* style(vega): format workbench-count-query with prettier"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T07:25:19Z"
+  created_at: "2026-12-25T07:52:23Z"
