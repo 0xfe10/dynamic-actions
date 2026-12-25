@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "fafceb9dcc0b13e5ad8071bc0f65380f20cd4150"
+  sha: "472c7a77c7b3410c4c1220968f38c28cd77423ab"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51765939416
+  run_id: 51767045865
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(agents): add pr-collaboration skill and promote editor boundary rules (#1380)"
-  authors: ["0xfe10"]
+  message: "fix(lucid): show RGB paper through the H20 cover and align feed with printable travel (#1381)"
+  authors: ["jiangchengze"]
 dispatch:
-  created_at: "2026-12-25T09:51:44Z"
+  created_at: "2026-12-25T10:01:02Z"
