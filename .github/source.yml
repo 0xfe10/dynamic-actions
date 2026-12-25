@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d3f94a6f364c630db036efe7c833cf7532791de9"
+  sha: "f7ef331e4a06bbd4b6e2fcca580718f89f54da30"
   ref_type: "branch"
-  ref_name: "lxw02"
-  run_id: 51733413628
+  ref_name: "chenas-12-25-09-07"
+  run_id: 51735128166
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u610f\u89c1\u53cd\u9988 \uff0c\u5934\u50cf\u88c1\u526a\uff0c\u767b\u5f55\u754c\u9762"
-  authors: ["ShuangZiMoYin"]
+  message: "1 bug 3"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-25T05:39:24Z"
+  created_at: "2026-12-25T05:53:27Z"
