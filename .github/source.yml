@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "83421736c762828f02e8973f0b1d71b04bbd17fa"
+  sha: "2dd08c7d679f8ed326bccd6b51cce9046bfea7bc"
   ref_type: "branch"
-  ref_name: "fix/serialize-wifi-association"
-  run_id: 51738958176
+  ref_name: "lxw02"
+  run_id: 51739614016
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-platform): avoid eagerly allocating serial tail future across zones"
-  authors: ["0xfe10"]
+  message: "fix(lucid): merge main and preserve carrier document and login method navigation"
+  authors: ["0xfe10","chenanshun","fang-weiqiang"]
 dispatch:
-  created_at: "2026-12-25T06:23:08Z"
+  created_at: "2026-12-25T06:28:40Z"
