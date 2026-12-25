@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "bb07ef078cea5b2cd6b9264c53339f42c89e7b16"
+  sha: "f181b2ed2dd74bb0799104a8d5b7b4dd8cadae0b"
   ref_type: "branch"
-  ref_name: "feat/dual-release-artifacts"
-  run_id: 51723497731
+  ref_name: "main"
+  run_id: 51726926207
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): preserve the pinned runtime client contract"
+  message: "refactor(releases): unify platform build history, downloads and store submission (#1133)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T04:19:53Z"
+  created_at: "2026-12-25T04:47:39Z"
