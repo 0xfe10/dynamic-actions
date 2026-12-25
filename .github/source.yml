@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a3ebed5611f006a55f6c37097294930b6f043d86"
-  ref_type: "tag"
-  ref_name: "v0.0.5"
-  run_id: 51637419399
+  sha: "8648650e7af3a1a69c391d0cc5b3a56ca1cbbeae"
+  ref_type: "branch"
+  ref_name: "feat/dual-release-artifacts"
+  run_id: 51719061615
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury,vega): reset platform passwords and list assignable tenant roles (#1129)\n\nCloses #1128"
+  message: "feat(releases): verify ZIP bundles and stream signed packages to Pubox"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T17:46:53Z"
+  created_at: "2026-12-25T03:44:12Z"
