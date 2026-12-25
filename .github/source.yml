@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a68bd7e7241ac1bab927cd4d066ee2fc7581533d"
+  sha: "a664e12f4b0faa236cf8c03bbf1ac522e52d22c8"
   ref_type: "branch"
-  ref_name: "fix/main-ci"
-  run_id: 51768245220
+  ref_name: "main"
+  run_id: 51769255183
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): preserve mounted host context when bottom tools deselect"
+  message: "fix(ci): preserve mounted host context when bottom tools deselect (#1386)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T10:10:16Z"
+  created_at: "2026-12-25T10:18:11Z"
