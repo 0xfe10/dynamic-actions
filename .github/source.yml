@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "abef9c48b440088c523fb67d24147dfe1b6602fe"
+  sha: "b39c9ebfaeef92d568d4768ee5920436b8ea6f9d"
   ref_type: "branch"
-  ref_name: "feat/dual-release-artifacts"
-  run_id: 51727854511
+  ref_name: "main"
+  run_id: 51732912530
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(releases): merge main and regenerate the platform contract"
+  message: "feat(releases): support manifest ZIP bundles and raw signed packages (#1132)\n\nRefs #1130"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T04:55:18Z"
+  created_at: "2026-12-25T05:35:19Z"
