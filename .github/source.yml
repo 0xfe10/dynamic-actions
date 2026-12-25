@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "a4e4c4a123b0a928f55256b227cb7beed30f067a"
+  sha: "3ed2999cddc3c130ad9d40ae41742793908e2970"
   ref_type: "branch"
-  ref_name: "fix/inherited-editor-categories"
-  run_id: 51755539679
+  ref_name: "refactor/release-flow-1137"
+  run_id: 51758942105
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(creativecatalog,vega): include selected inherited categories and pin template editor"
+  message: "feat(releases): unify Platform Releases list, scalable Release Detail, and centered store modal"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T08:30:16Z"
+  created_at: "2026-12-25T08:56:54Z"
