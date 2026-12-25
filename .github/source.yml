@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "65a52df1ac134331123a97c7de9a7c511a3fb21f"
+  sha: "0998082dc294805be1986c999caa394acf1bbbc5"
   ref_type: "branch"
-  ref_name: "codex/editor-clear-tool-selection"
-  run_id: 51762161454
+  ref_name: "fix/ios-ar-scan-and-launch-screen"
+  run_id: 51762372786
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "1 bug"
-  authors: ["chenanshun"]
+  message: "fix(ios): prevent AR scan crash and correct launch artwork"
+  authors: ["fang-weiqiang"]
 dispatch:
-  created_at: "2026-12-25T09:22:20Z"
+  created_at: "2026-12-25T09:23:23Z"
