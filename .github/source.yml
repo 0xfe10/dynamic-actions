@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "dbc461ee6dd2e64649ccb7346a699edc01ad74d8"
+  sha: "ded57fbf7f51f8f2fc30820bb84b38b74b562d70"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51740407899
+  run_id: 51740927367
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel-platform): serialize SoftAP Wi-Fi joins with Android post-close cooldown (#1371)\n\n* fix(rigel-platform): serialize SoftAP Wi-Fi joins with Android post-close cooldown\n\n* fix(rigel-platform): avoid eagerly allocating serial tail future across zones"
-  authors: ["0xfe10"]
+  message: "fix(lucid): refine sign-in, feedback, avatar cropping and AR print preview (#1372)\n\nPreserve carrier legal navigation while offering alternate sign-in methods. Prefill feedback contacts and retain diagnostics until successful submission. Use shared avatar crop export and open cloud AR photos directly in print preview."
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-25T06:34:09Z"
+  created_at: "2026-12-25T06:38:03Z"
