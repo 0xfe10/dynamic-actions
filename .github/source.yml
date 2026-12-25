@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "0e051ea750e79fe4057da9606058fc168060406c"
+  sha: "be2ea1826b7a839937a3176d613ad2d5ad88aaf3"
   ref_type: "branch"
-  ref_name: "chenas"
-  run_id: 51735356727
+  ref_name: "fix/serialize-wifi-association"
+  run_id: 51736219372
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "1 \u6253\u5370\u8bb0\u5f55"
-  authors: ["chenanshun"]
+  message: "fix(rigel-platform): serialize SoftAP Wi-Fi joins with Android post-close cooldown"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T05:55:02Z"
+  created_at: "2026-12-25T06:02:06Z"
