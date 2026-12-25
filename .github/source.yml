@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ff5c89819fab2556802e43fdf42104fc63e041cc"
+  sha: "65a52df1ac134331123a97c7de9a7c511a3fb21f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51753940433
+  ref_name: "codex/editor-clear-tool-selection"
+  run_id: 51762161454
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-editor): load platform/tenant fonts and inherited creative categories (#1375)"
-  authors: ["0xfe10"]
+  message: "1 bug"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-25T08:18:09Z"
+  created_at: "2026-12-25T09:22:20Z"
