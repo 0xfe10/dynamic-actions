@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "bda05a96fafd865ed89f14d854a2d90031dfc275"
-  ref_type: "tag"
-  ref_name: "v0.0.7"
-  run_id: 51745661496
+  sha: "d1fd80a3ba413bbdf903856a19ccbd7339b2d33f"
+  ref_type: "branch"
+  ref_name: "fix/creative-catalog-changed"
+  run_id: 51746310302
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): match store sign receipts to packages inside ZIP bundles (#1134)"
+  message: "fix(vega): auto-recover creative catalog pagination on 409 CATALOG_CHANGED"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T07:14:40Z"
+  created_at: "2026-12-25T07:19:20Z"
