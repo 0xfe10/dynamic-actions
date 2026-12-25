@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "31f832bc80c8b3aeaa56c861daf5e6b77fca24a4"
+  sha: "4b33f3aec1ce9680b7c2eda40ea163abc28bfc63"
   ref_type: "branch"
   ref_name: "feat/social-provider-seed-1141"
-  run_id: 51788683735
+  run_id: 51791361410
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): include public social-provider seed in native build spec"
+  message: "fix(dalim,mercury): scope socialProviders build seed to v3 and v4 contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T12:58:26Z"
+  created_at: "2026-12-25T13:20:10Z"
