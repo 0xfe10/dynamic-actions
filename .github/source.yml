@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ded57fbf7f51f8f2fc30820bb84b38b74b562d70"
+  sha: "d5569f27d9a28d18256e8a23bfea6cf475295429"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51740927367
+  run_id: 51741357762
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): refine sign-in, feedback, avatar cropping and AR print preview (#1372)\n\nPreserve carrier legal navigation while offering alternate sign-in methods. Prefill feedback contacts and retain diagnostics until successful submission. Use shared avatar crop export and open cloud AR photos directly in print preview."
-  authors: ["ShuangZiMoYin"]
+  message: "fix(editor): stabilize image cut guides and initial text sizing (#1369)\n\nScale cut guides with the viewport, refine copywriting tab typography, and calculate initial text size from the fitted template. Cover guide rendering, text sizing, and category styles with regression tests."
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-25T06:38:03Z"
+  created_at: "2026-12-25T06:41:28Z"
