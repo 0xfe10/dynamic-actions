@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "86415e64ffaefa1658f6ad46047654943ebda92e"
+  sha: "fafceb9dcc0b13e5ad8071bc0f65380f20cd4150"
   ref_type: "branch"
-  ref_name: "codex/h20-paper-feed"
-  run_id: 51764393662
+  ref_name: "main"
+  run_id: 51765939416
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): show RGB paper through the H20 cover and align feed with printable travel"
-  authors: ["jiangchengze"]
+  message: "chore(agents): add pr-collaboration skill and promote editor boundary rules (#1380)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T09:39:17Z"
+  created_at: "2026-12-25T09:51:44Z"
