@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "da74f5194b4321d82786c321fceb826e726ce1c3"
+  sha: "83421736c762828f02e8973f0b1d71b04bbd17fa"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51737276830
+  ref_name: "fix/serialize-wifi-association"
+  run_id: 51738958176
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "1 \u6253\u5370\u8bb0\u5f55 (#1370)"
-  authors: ["chenanshun"]
+  message: "fix(rigel-platform): avoid eagerly allocating serial tail future across zones"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T06:10:21Z"
+  created_at: "2026-12-25T06:23:08Z"
