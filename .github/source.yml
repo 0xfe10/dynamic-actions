@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ed635e4a2963173b8af82b9c2c516da8392d3456"
+  sha: "1f1b50753494067036d7544b45f0cacd7e7e3b0b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51763774336
+  ref_name: "chore/repo-collaboration-skill"
+  run_id: 51763951686
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): \u6253\u5f00\u5e95\u90e8\u7f16\u8f91\u5de5\u5177\u65f6\u6e05\u7a7a\u9009\u4e2d\u72b6\u6001\uff0c\u5173\u95ed\u6587\u5b57\u9762\u677f\u540e\u53d6\u6d88\u9009\u4e2d\u6587\u5b57 (#1377)\n\n* 1 bug2\n\n* 1 bug"
-  authors: ["chenanshun"]
+  message: "chore(agents): add pr-collaboration skill and promote editor boundary rules"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T09:34:17Z"
+  created_at: "2026-12-25T09:35:45Z"
