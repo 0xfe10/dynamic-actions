@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "a63fdf536d3c703a5711a46e3b97c7b835eb8f3c"
+  sha: "a68bd7e7241ac1bab927cd4d066ee2fc7581533d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51767083329
+  ref_name: "fix/main-ci"
+  run_id: 51768245220
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ios): prevent AR scan crash and correct launch artwork (#1378)"
-  authors: ["fang-weiqiang"]
+  message: "fix(ci): preserve mounted host context when bottom tools deselect"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T10:01:27Z"
+  created_at: "2026-12-25T10:10:16Z"
