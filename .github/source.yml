@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "ffcaa849b368713a6dcb0ba585813492ce640f55"
+  sha: "08397d93ae7e5b8708de3663949516ba297965ad"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51751778869
+  ref_name: "fix/template-editor-fonts-categories"
+  run_id: 51752912440
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): \u4f18\u5316\u5728\u7ebf\u8bbe\u5907\u5e2e\u52a9\u3001AR \u6253\u5370\u9884\u89c8\u548c\u53cc\u9891 Wi-Fi \u914d\u7f51 (#1373)\n\n* fix(lucid): show online printer support and scope AR preview controls to creation\n\n* fix(lucid): list 5 GHz networks and refresh the current Wi-Fi during printer setup"
-  authors: ["jiangchengze"]
+  message: "fix(template-editor): load platform/tenant fonts and inherited creative categories"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T08:01:34Z"
+  created_at: "2026-12-25T08:10:27Z"
