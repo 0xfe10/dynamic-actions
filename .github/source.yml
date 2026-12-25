@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "64c2eb2169cb57a64f005034872b60af013e0832"
+  sha: "2f7b0d405d4e62c2c2f930caf29474022044bd0e"
   ref_type: "branch"
-  ref_name: "lxw01"
-  run_id: 51702682544
+  ref_name: "fix/carrier-login-legal-pages"
+  run_id: 51712402174
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "\u542f\u52a8"
-  authors: ["ShuangZiMoYin"]
+  message: "fix(auth): unify carrier login legal document navigation\n\nReuse the LUCID legal reader for carrier privacy and service agreements on Android and iOS, with localized labels and attempt-scoped native navigation. Open Android carrier terms through the existing platform browser to avoid the SDK web Activity crash.\n\nValidated with 66 focused Flutter tests, Android native and manifest checks, static analysis, and device acceptance. Workspace just check remains blocked by existing unrelated colorocket formatting."
+  authors: ["fang-weiqiang"]
 dispatch:
-  created_at: "2026-12-25T01:35:04Z"
+  created_at: "2026-12-25T02:51:15Z"
