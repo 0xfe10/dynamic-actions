@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "08397d93ae7e5b8708de3663949516ba297965ad"
+  sha: "d09f5a387970326ec7ea195dff6980d6b2f6167f"
   ref_type: "branch"
-  ref_name: "fix/template-editor-fonts-categories"
-  run_id: 51752912440
+  ref_name: "codex/deselect-text-after-edit"
+  run_id: 51753389966
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(template-editor): load platform/tenant fonts and inherited creative categories"
-  authors: ["0xfe10"]
+  message: "1 bug"
+  authors: ["chenanshun"]
 dispatch:
-  created_at: "2026-12-25T08:10:27Z"
+  created_at: "2026-12-25T08:13:45Z"
