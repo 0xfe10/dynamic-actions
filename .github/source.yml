@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8648650e7af3a1a69c391d0cc5b3a56ca1cbbeae"
+  sha: "aca66b4763f8e24e6a4fb300de3fd2bc156f9bd7"
   ref_type: "branch"
-  ref_name: "feat/dual-release-artifacts"
-  run_id: 51719061615
+  ref_name: "refactor/platform-release-lifecycle"
+  run_id: 51721982149
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(releases): verify ZIP bundles and stream signed packages to Pubox"
+  message: "refactor(releases): unify platform build history, downloads and store submission"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T03:44:12Z"
+  created_at: "2026-12-25T04:07:52Z"
