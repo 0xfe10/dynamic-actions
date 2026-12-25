@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "388ed06a59a06128531ebe987be36ebc9116f037"
+  sha: "877783ddc9d5c58d8aba11be3fbc96102eac8038"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51796201262
+  ref_name: "fix/storage-readsigner-disabled-profile"
+  run_id: 51807262322
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(mercury): include public social-provider seed in native build spec (#1142)\n\n* feat(mercury): include public social-provider seed in native build spec\n\n* fix(dalim,mercury): scope socialProviders build seed to v3 and v4 contracts"
+  message: "fix(storage): allow reading objects from disabled historical profile versions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T14:01:00Z"
+  created_at: "2026-12-25T15:29:32Z"
