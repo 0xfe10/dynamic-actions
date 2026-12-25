@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "d1c8988c45d9cf7df2dad37081fb8af390abe42d"
+  sha: "5255af3007e6457eb2f32529a40e7b8898f2a8a1"
   ref_type: "branch"
-  ref_name: "fix/print-keep-alive-immediate-notification"
-  run_id: 51742900802
+  ref_name: "main"
+  run_id: 51743728895
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): show print keep-alive notification immediately on Android 12+"
-  authors: ["0xfe10"]
+  message: "feat(rigel): reuse home startup snapshot and move developer access to LUCID Settings (#1366)\n\nReuse the cached home snapshot for the first render, refresh silently, and replace the Mine gesture with a Settings long press in all build modes. Verify accessible destructive dialog colors at both text scales."
+  authors: ["ShuangZiMoYin"]
 dispatch:
-  created_at: "2026-12-25T06:53:16Z"
+  created_at: "2026-12-25T07:00:37Z"
