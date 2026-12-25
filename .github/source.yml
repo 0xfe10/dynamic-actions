@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "4d567a00b84adf468859a2ea128705ab97be8fa3"
+  sha: "d1c8988c45d9cf7df2dad37081fb8af390abe42d"
   ref_type: "branch"
-  ref_name: "lxw01"
-  run_id: 51741648045
+  ref_name: "fix/print-keep-alive-immediate-notification"
+  run_id: 51742900802
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(rigel): merge main and retain both capability notes"
-  authors: ["0xfe10","ShuangZiMoYin","chenanshun","fang-weiqiang"]
+  message: "fix(rigel): show print keep-alive notification immediately on Android 12+"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T06:43:33Z"
+  created_at: "2026-12-25T06:53:16Z"
