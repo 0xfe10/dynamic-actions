@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "5255af3007e6457eb2f32529a40e7b8898f2a8a1"
+  sha: "ad98f52dfdb3ff8bd5d715e16e5a0a282c0ed08c"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51743728895
+  run_id: 51744593496
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rigel): reuse home startup snapshot and move developer access to LUCID Settings (#1366)\n\nReuse the cached home snapshot for the first render, refresh silently, and replace the Mine gesture with a Settings long press in all build modes. Verify accessible destructive dialog colors at both text scales."
-  authors: ["ShuangZiMoYin"]
+  message: "fix(rigel): show print keep-alive notification immediately on Android 12+ (#1374)"
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T07:00:37Z"
+  created_at: "2026-12-25T07:06:22Z"
