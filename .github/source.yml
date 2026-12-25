@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "401cacbd0a9604e19f1abc461a143373994afef0"
+  sha: "bda05a96fafd865ed89f14d854a2d90031dfc275"
   ref_type: "branch"
-  ref_name: "fix/icon-group-dirty-guard"
-  run_id: 51743244730
+  ref_name: "main"
+  run_id: 51745625742
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(vega): clear icon ZIP import navigation guard when closed or not retryable"
+  message: "fix(mercury): match store sign receipts to packages inside ZIP bundles (#1134)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T06:56:03Z"
+  created_at: "2026-12-25T07:14:13Z"
