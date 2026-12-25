@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "f6865730f5b39916a37e4dd426b8f13dd58782cd"
+  sha: "4d567a00b84adf468859a2ea128705ab97be8fa3"
   ref_type: "branch"
-  ref_name: "codex/lucid-printer-support-ar-preview"
-  run_id: 51741450165
+  ref_name: "lxw01"
+  run_id: 51741648045
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(lucid): show online printer support and scope AR preview controls to creation"
-  authors: ["jiangchengze"]
+  message: "chore(rigel): merge main and retain both capability notes"
+  authors: ["0xfe10","ShuangZiMoYin","chenanshun","fang-weiqiang"]
 dispatch:
-  created_at: "2026-12-25T06:42:10Z"
+  created_at: "2026-12-25T06:43:33Z"
