@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f73b12fe4f65257c5f35be37f5069c5be06c811c"
+  sha: "3cdd967fa31efe16ab8e3c25199cee9c5fe23f88"
   ref_type: "branch"
-  ref_name: "fix/creative-catalog-changed"
-  run_id: 51746897009
+  ref_name: "main"
+  run_id: 51747077267
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "style(vega): format workbench-count-query with prettier"
+  message: "fix(vega): clear icon ZIP import navigation guard when closed or not retryable (#1135)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T07:24:04Z"
+  created_at: "2026-12-25T07:25:19Z"
