@@ -7,7 +7,6 @@ on:
 env:
   DOCKER_REGISTRY: ghcr.io
   DOCKER_REGISTRY_ALI: crpi-uhy920dintikwpn3.cn-shenzhen.personal.cr.aliyuncs.com
-  FUNASR_IMAGES_ENABLE: "false"
 
 permissions:
   actions: write
@@ -102,6 +101,8 @@ jobs:
   build-upstream-services:
     name: Build upstream services
     runs-on: ubuntu-latest
+    env:
+      FUNASR_IMAGES_ENABLE: ${{ matrix.package.enabled }}
     needs:
       - ensure-main
     if: needs.ensure-main.outputs.ENSURE_MAIN == 'true'
@@ -109,8 +110,10 @@ jobs:
       matrix:
         package:
           - name: funasr-mlt-gguf
+            enabled: "true"
             dockerfile: services/funasr-mlt-gguf/Dockerfile
           - name: funasr-sensevoice
+            enabled: "false"
             dockerfile: services/funasr-sensevoice/Dockerfile
     steps:
       - name: Skip FunASR image build
