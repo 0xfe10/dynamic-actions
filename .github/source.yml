@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "e116f7cae6811b705236f49ebddce246e92c765e"
+  sha: "8c69119dc3925893dfe8115514fa8ec3ea0cf804"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51812008135
+  ref_name: "chore/oidc-pin-macos-26-intel"
+  run_id: 51884187401
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(storage): allow reading objects from disabled historical profile versions (#1144)"
+  message: "chore(mercury): cut over default OIDC stage pins to 6566112744a9"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T16:07:56Z"
+  created_at: "2026-12-26T02:30:13Z"
