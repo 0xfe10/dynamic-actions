@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fdb3daebfbd7fdedc635af7a70aee0a89465809c"
+  sha: "25602b941d68c58f8b8f8221da27d03fcb4bf4ca"
   ref_type: "branch"
-  ref_name: "fix/ios-sign-dual-pin-2126"
-  run_id: 51919713469
+  ref_name: "main"
+  run_id: 51923338248
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): allow both runall iOS signing workflow revisions"
+  message: "fix(mercury): allow both runall iOS signing workflow revisions (#1151)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T08:08:52Z"
+  created_at: "2026-12-26T08:42:38Z"
