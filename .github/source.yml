@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "36d24a719401f77b30dc2acffaaa790298cd1e36"
+  sha: "15a71ce3db9188cbb67529d34d8c3a91398772d4"
   ref_type: "branch"
-  ref_name: "fix/mercury-picker-1150"
-  run_id: 51928040291
+  ref_name: "main"
+  run_id: 51932074189
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(orion): pin the updated printer discovery location explanation"
+  message: "fix(mercury): use the Android photo picker and pin Orion permission fixes (#1153)\n\nPreserve iOS photo library purposes and unrelated Android permissions. Pin Orion permission prompts and the updated printer discovery location explanation.\n\nCloses #1150\nCloses #1152"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T09:26:50Z"
+  created_at: "2026-12-26T10:04:31Z"
