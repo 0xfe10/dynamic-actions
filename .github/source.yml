@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "8c69119dc3925893dfe8115514fa8ec3ea0cf804"
+  sha: "14f36ac9bc3553ddc0536b1d9787cad3de88ae54"
   ref_type: "branch"
-  ref_name: "chore/oidc-pin-macos-26-intel"
-  run_id: 51884187401
+  ref_name: "main"
+  run_id: 51888555012
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(mercury): cut over default OIDC stage pins to 6566112744a9"
+  message: "chore(mercury): cut over default OIDC stage pins to 6566112744a9 (#1145)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T02:30:13Z"
+  created_at: "2026-12-26T03:11:03Z"
