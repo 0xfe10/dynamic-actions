@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "25602b941d68c58f8b8f8221da27d03fcb4bf4ca"
+  sha: "36d24a719401f77b30dc2acffaaa790298cd1e36"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51923338248
+  ref_name: "fix/mercury-picker-1150"
+  run_id: 51928040291
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mercury): allow both runall iOS signing workflow revisions (#1151)"
+  message: "fix(orion): pin the updated printer discovery location explanation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T08:42:38Z"
+  created_at: "2026-12-26T09:26:50Z"
