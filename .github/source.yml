@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "f369ed8716242eb708b495ab7d55242218b01429"
+  sha: "4f402dcf8394d6985e740e16f7600d3a257c65ab"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51901738019
+  ref_name: "feat/release-artifacts-popover-1146"
+  run_id: 51902110779
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(vega): standardize multi-item table columns to single-line hover-popover (#1149)"
+  message: "fix(mercury): keep runtime BuildSpec OpenAPI schema aligned with Orion client"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T05:16:32Z"
+  created_at: "2026-12-26T05:19:58Z"
