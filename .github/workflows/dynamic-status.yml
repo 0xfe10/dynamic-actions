@@ -24,6 +24,7 @@ on:
 permissions:
   contents: read
   actions: read
+  id-token: write
 jobs:
   reconcile:
     # First starts already have source dispatch pending; reruns must reset
@@ -62,4 +63,5 @@ jobs:
           config: .github/dynamic-status.yml
           credential-group: ${{ steps.route.outputs.group }}
           execution-token: ${{ github.token }}
-          source-token: ${{ secrets[steps.route.outputs.secret_name] }}
+          relay-url: https://tsugeru.iprtapp.com
+          relay-audience: tsugeru-status
