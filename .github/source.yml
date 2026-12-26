@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "75d68758fa597e75e19f842f3874c73449d312ff"
+  sha: "f369ed8716242eb708b495ab7d55242218b01429"
   ref_type: "branch"
-  ref_name: "refactor/vega-table-popover-1147"
-  run_id: 51898694562
+  ref_name: "main"
+  run_id: 51901738019
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(vega): standardize multi-item table columns to single-line hover-popover"
+  message: "refactor(vega): standardize multi-item table columns to single-line hover-popover (#1149)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T04:47:09Z"
+  created_at: "2026-12-26T05:16:32Z"
