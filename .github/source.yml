@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "fd64fc890ae8d86e7fa3fbc102e0a78c566b91f5"
+  sha: "75d68758fa597e75e19f842f3874c73449d312ff"
   ref_type: "branch"
-  ref_name: "feat/release-artifacts-popover-1146"
-  run_id: 51898269807
+  ref_name: "refactor/vega-table-popover-1147"
+  run_id: 51898694562
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(vega,mercury): unify release build artifacts popover and app-code filenames"
+  message: "refactor(vega): standardize multi-item table columns to single-line hover-popover"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T04:42:50Z"
+  created_at: "2026-12-26T04:47:09Z"
