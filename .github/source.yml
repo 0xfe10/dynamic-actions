@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "83c25f8bc247f36bc39f6f5163baacb87e09717a"
+  sha: "9807dd1b8919465d2f22f05f3b96436e7012e53b"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51923423016
+  ref_name: "fix/prtmax-2128/location-purpose"
+  run_id: 51927010780
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(rigel): explain feature permissions and remove broad Android media reads (#1391)\n\nGate native prompts behind feature-specific explanations and explicit retries. Filter broad media reads from Android manifests while retaining system picking and iOS descriptions. Refs https://github.com/prtmax/cosmos/issues/1150"
+  message: "fix(localization): explain location access for printer discovery and Wi-Fi setup"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T08:43:31Z"
+  created_at: "2026-12-26T09:17:01Z"
