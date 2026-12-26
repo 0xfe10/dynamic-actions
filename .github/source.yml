@@ -3,15 +3,15 @@ source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
   sha: "734988ffbe979b60abc247745726fe662adb41ee"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 51929217763
+  ref_type: "tag"
+  ref_name: "v0.7.73"
+  run_id: 51940392707
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
   message: "fix(asr): \u4fdd\u7559 DashScope \u6587\u4ef6\u4e0e\u6d41\u5f0f\u8bc6\u522b\u9519\u8bef\u5e76\u8131\u654f\u8fd4\u56de"
-  authors: ["mijjjj"]
+  authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T09:37:29Z"
+  created_at: "2026-12-26T11:21:15Z"
