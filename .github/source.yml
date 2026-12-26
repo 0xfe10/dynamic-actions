@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "9807dd1b8919465d2f22f05f3b96436e7012e53b"
+  sha: "8ea49910fd784b71842c88368420c560c8cf84d8"
   ref_type: "branch"
-  ref_name: "fix/prtmax-2128/location-purpose"
-  run_id: 51927010780
+  ref_name: "main"
+  run_id: 51927747125
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(localization): explain location access for printer discovery and Wi-Fi setup"
+  message: "fix(localization): explain location access for printer discovery and Wi-Fi setup (#1392)\n\nRefs https://github.com/prtmax/cosmos/issues/1152"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T09:17:01Z"
+  created_at: "2026-12-26T09:23:51Z"
