@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/openapps"
   repository_id: 1026076912
-  sha: "47e87483d7e2c00c19d22a97cb90f8300ac9b59c"
+  sha: "c5680a76a119e84bbbfebb7a98bd61703f5d53cf"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 51927710193
+  run_id: 51940499758
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "docs: \u8865\u5145\u4e91\u6253\u5370\u96c6\u7fa4\u90e8\u7f72\u3001\u5b58\u91cf\u8fc1\u79fb\u548c\u6d88\u8d39\u7ec4\u9a8c\u6536\u6b65\u9aa4"
+  message: "docs: \u66f4\u65b0 Core \u81ea\u52a8\u5e76\u53d1\u3001\u96c6\u7fa4\u8d44\u6e90\u9650\u5236\u548c\u8bbe\u5907 MQTT \u914d\u7f6e\u8bf4\u660e"
   authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-26T09:23:25Z"
+  created_at: "2026-12-26T11:22:09Z"
