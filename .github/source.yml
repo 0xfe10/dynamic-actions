@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/byteone"
   repository_id: 1036077198
-  sha: "734988ffbe979b60abc247745726fe662adb41ee"
-  ref_type: "tag"
-  ref_name: "v0.7.73"
-  run_id: 51940392707
+  sha: "54117466eb93331a9dc0683d32e8ac8b2a2e5c43"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 51940586072
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "fix(asr): \u4fdd\u7559 DashScope \u6587\u4ef6\u4e0e\u6d41\u5f0f\u8bc6\u522b\u9519\u8bef\u5e76\u8131\u654f\u8fd4\u56de"
-  authors: ["0xfe10"]
+  message: "feat(core): \u6309\u5bb9\u5668\u8d44\u6e90\u914d\u7f6e Kafka \u548c MQTT \u5e76\u53d1\u5e76\u6062\u590d Bootstrap \u7cfb\u7edf\u53c2\u6570\n\n\u5171\u4eab\u6309\u8bbe\u5907\u4e32\u884c\u7684\u6d88\u8d39\u6c60\u5e76\u9650\u5236\u672a\u63d0\u4ea4\u6d88\u606f\u3001\u540c\u6b65\u5199\u5165\u548c\u8c03\u5ea6\u5e76\u53d1\u3002\u652f\u6301\u591a\u4e2a Bridge\u3001\u5355\u5bb9\u5668\u8d44\u6e90\u9650\u5236\u53ca\u6309\u9700\u8986\u76d6\uff0c\u66f4\u65b0\u90e8\u7f72\u6a21\u677f\u548c\u5728\u7ebf\u6587\u6863\u5f15\u7528\u3002"
+  authors: ["mijjjj"]
 dispatch:
-  created_at: "2026-12-26T11:21:15Z"
+  created_at: "2026-12-26T11:23:00Z"
