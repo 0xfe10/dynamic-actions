@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/orion"
   repository_id: 1329504130
-  sha: "c5b0ce654f838c5ec835b95b7aa405e2b6608b19"
+  sha: "e535eacb30a53b9eeb6eeb1e025278cfcdf9790f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51794661832
+  ref_name: "fix/vividprint-permissions-1150"
+  run_id: 51922527212
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "feat(auth): unify social-provider config (Build Seed -> L2 Cache -> Live Refresh) and pre-warm Aliyun one-click login (#1390)\n\n* feat(auth): add social-provider seed, L2 cache, and carrier pre-warm\n\n* feat(auth,rigel_build): align socialProviders v3/v4 seed contract and startup hydration test"
+  message: "fix(lucid): keep Bluetooth discovery available when location is off"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T13:47:13Z"
+  created_at: "2026-12-26T08:35:00Z"
