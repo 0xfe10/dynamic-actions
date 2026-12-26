@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "prtmax/cosmos"
   repository_id: 1329498630
-  sha: "14f36ac9bc3553ddc0536b1d9787cad3de88ae54"
-  ref_type: "tag"
-  ref_name: "v0.0.9"
-  run_id: 51888563713
+  sha: "fd64fc890ae8d86e7fa3fbc102e0a78c566b91f5"
+  ref_type: "branch"
+  ref_name: "feat/release-artifacts-popover-1146"
+  run_id: 51898269807
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "0xfe10/dynamic-actions"
 policy: null
 commit:
-  message: "chore(mercury): cut over default OIDC stage pins to 6566112744a9 (#1145)"
+  message: "feat(vega,mercury): unify release build artifacts popover and app-code filenames"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T03:11:08Z"
+  created_at: "2026-12-26T04:42:50Z"
