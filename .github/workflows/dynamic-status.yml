@@ -7,14 +7,13 @@ run-name: >-
           github.event.workflow_run.name,
           github.event.action == 'completed'
             && format('Completed ({0})', github.event.workflow_run.conclusion)
-            || (github.event.workflow_run.run_attempt > 1
-                && format('Rerun #{0}', github.event.workflow_run.run_attempt)
-                || 'Initial start (skipped)')) }}
+            || (github.event.action == 'requested' && 'Queued'
+                || format('Started (attempt {0})', github.event.workflow_run.run_attempt))) }}
 on:
   workflow_run:
     workflows: ['**']
     branches-ignore: ['main']
-    types: [in_progress, completed]
+    types: [requested, in_progress, completed]
   workflow_dispatch:
     inputs:
       execution_sha:
@@ -27,21 +26,17 @@ permissions:
   id-token: write
 jobs:
   reconcile:
-    # First starts already have source dispatch pending; reruns must reset
-    # the previous result. Receipt completion also closes upload/event races.
     if: >-
       github.event_name == 'workflow_dispatch' ||
       github.event.action == 'completed' ||
-      (github.event.action == 'in_progress' &&
-       github.event.workflow_run.run_attempt > 1)
+      ((github.event.action == 'requested' || github.event.action == 'in_progress') &&
+       github.event.workflow_run.path != '.github/workflows/dyn-receipt.yml')
     runs-on: ubuntu-latest
     # Missing required workflows retain their configured grace (up to 1 hour).
     # Ordinary results return immediately; no periodic scan is installed.
     timeout-minutes: 75
     concurrency:
-      # A newer event for the same immutable batch can replace a pending one;
-      # every invocation reconciles the whole batch. Other batches cannot.
-      group: dynamic-status-${{ github.event.workflow_run.head_sha || inputs.execution_sha }}
+      group: dynamic-status-${{ github.event.workflow_run.id || inputs.execution_sha }}
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
